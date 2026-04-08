@@ -1,0 +1,109 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Managed blog hosting illustration</title>
+  <desc id="desc">Abstract dashboard-like illustration showing branded managed blog hosting, custom domains, and a publish queue.</desc>
+  <defs>
+    <linearGradient id="bg" x1="84" y1="52" x2="1108" y2="606" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101722"/>
+      <stop offset="0.55" stop-color="#152334"/>
+      <stop offset="1" stop-color="#0C1118"/>
+    </linearGradient>
+    <radialGradient id="glowLime" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(238 164) rotate(50.4222) scale(308 267)">
+      <stop stop-color="#C4F82A" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#C4F82A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBlue" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(946 470) rotate(131.92) scale(296 246)">
+      <stop stop-color="#3B82F6" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardDark" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#1D2838"/>
+      <stop offset="1" stop-color="#131B27"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#C4F82A"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="1200" height="630" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="28" stdDeviation="26" flood-color="#05080D" flood-opacity="0.35"/>
+    </filter>
+    <filter id="noise" x="0" y="0" width="1200" height="630" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" seed="7"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 0.06"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="630" rx="40" fill="url(#bg)"/>
+  <rect width="1200" height="630" rx="40" fill="url(#glowLime)"/>
+  <rect width="1200" height="630" rx="40" fill="url(#glowBlue)"/>
+
+  <g opacity="0.13">
+    <path d="M94 94H1106" stroke="#EAF2FF" stroke-width="1" stroke-dasharray="3 13"/>
+    <path d="M94 166H1106" stroke="#EAF2FF" stroke-width="1" stroke-dasharray="3 13"/>
+    <path d="M94 238H1106" stroke="#EAF2FF" stroke-width="1" stroke-dasharray="3 13"/>
+    <path d="M94 310H1106" stroke="#EAF2FF" stroke-width="1" stroke-dasharray="3 13"/>
+    <path d="M94 382H1106" stroke="#EAF2FF" stroke-width="1" stroke-dasharray="3 13"/>
+    <path d="M94 454H1106" stroke="#EAF2FF" stroke-width="1" stroke-dasharray="3 13"/>
+    <path d="M94 526H1106" stroke="#EAF2FF" stroke-width="1" stroke-dasharray="3 13"/>
+    <path d="M168 74V556" stroke="#EAF2FF" stroke-width="1" stroke-dasharray="3 13"/>
+    <path d="M312 74V556" stroke="#EAF2FF" stroke-width="1" stroke-dasharray="3 13"/>
+    <path d="M456 74V556" stroke="#EAF2FF" stroke-width="1" stroke-dasharray="3 13"/>
+    <path d="M600 74V556" stroke="#EAF2FF" stroke-width="1" stroke-dasharray="3 13"/>
+    <path d="M744 74V556" stroke="#EAF2FF" stroke-width="1" stroke-dasharray="3 13"/>
+    <path d="M888 74V556" stroke="#EAF2FF" stroke-width="1" stroke-dasharray="3 13"/>
+    <path d="M1032 74V556" stroke="#EAF2FF" stroke-width="1" stroke-dasharray="3 13"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="114" y="108" width="430" height="290" rx="28" fill="url(#cardDark)" stroke="rgba(255,255,255,0.1)"/>
+    <rect x="140" y="136" width="118" height="30" rx="15" fill="rgba(196,248,42,0.14)" stroke="rgba(196,248,42,0.38)"/>
+    <text x="161" y="156" fill="#C4F82A" font-family="Space Mono, monospace" font-size="12" letter-spacing="2">HOSTED BLOG</text>
+    <text x="140" y="213" fill="#F6FAFF" font-family="Space Grotesk, sans-serif" font-size="38" font-weight="700">blog.northstar.com</text>
+    <text x="140" y="250" fill="#9EB0C8" font-family="Manrope, sans-serif" font-size="18">Managed publishing surface with theme, SEO structure, and delivery already live.</text>
+    <rect x="140" y="290" width="378" height="72" rx="18" fill="rgba(255,255,255,0.04)"/>
+    <circle cx="176" cy="326" r="15" fill="#C4F82A" fill-opacity="0.16"/>
+    <path d="M170 326H182" stroke="#C4F82A" stroke-width="2.4" stroke-linecap="round"/>
+    <text x="208" y="319" fill="#F2F7FF" font-family="Space Grotesk, sans-serif" font-size="19" font-weight="700">DNS mapped</text>
+    <text x="208" y="342" fill="#96A9C2" font-family="Manrope, sans-serif" font-size="15">Custom domain connected after theme approval</text>
+
+    <rect x="594" y="92" width="494" height="208" rx="30" fill="#EEF4FF"/>
+    <rect x="594" y="92" width="494" height="208" rx="30" fill="url(#glowBlue)" fill-opacity="0.28"/>
+    <rect x="630" y="124" width="142" height="30" rx="15" fill="#111827"/>
+    <text x="651" y="144" fill="#E8F0FF" font-family="Space Mono, monospace" font-size="12" letter-spacing="2">PUBLISH QUEUE</text>
+    <text x="630" y="190" fill="#111827" font-family="Space Grotesk, sans-serif" font-size="35" font-weight="700">Ship content and hosting from one queue.</text>
+    <rect x="632" y="228" width="178" height="16" rx="8" fill="#D9E4F8"/>
+    <rect x="632" y="260" width="250" height="16" rx="8" fill="#D9E4F8"/>
+    <rect x="910" y="126" width="142" height="132" rx="24" fill="#111827"/>
+    <text x="938" y="160" fill="#9FB0C8" font-family="Space Mono, monospace" font-size="11" letter-spacing="2">READY</text>
+    <text x="940" y="206" fill="#F5F9FF" font-family="Space Grotesk, sans-serif" font-size="46" font-weight="700">12</text>
+    <text x="940" y="230" fill="#9FB0C8" font-family="Manrope, sans-serif" font-size="15">queued articles</text>
+
+    <rect x="472" y="366" width="372" height="166" rx="30" fill="#131B27" stroke="rgba(255,255,255,0.08)"/>
+    <text x="504" y="411" fill="#F5FAFF" font-family="Space Grotesk, sans-serif" font-size="28" font-weight="700">Theme layer</text>
+    <rect x="504" y="435" width="146" height="14" rx="7" fill="#31435A"/>
+    <rect x="504" y="463" width="222" height="14" rx="7" fill="#31435A"/>
+    <rect x="504" y="491" width="188" height="14" rx="7" fill="#31435A"/>
+    <rect x="704" y="422" width="106" height="86" rx="22" fill="#F7FAE8"/>
+    <rect x="720" y="438" width="74" height="10" rx="5" fill="#3D5A45" fill-opacity="0.22"/>
+    <rect x="720" y="458" width="58" height="10" rx="5" fill="#3D5A45" fill-opacity="0.22"/>
+    <rect x="720" y="478" width="66" height="10" rx="5" fill="#3D5A45" fill-opacity="0.22"/>
+
+    <rect x="862" y="338" width="236" height="218" rx="30" fill="#111827" stroke="rgba(196,248,42,0.18)"/>
+    <text x="894" y="384" fill="#C4F82A" font-family="Space Mono, monospace" font-size="11" letter-spacing="2">OPERATIONS</text>
+    <path d="M894 422H1064" stroke="url(#accentLine)" stroke-width="8" stroke-linecap="round"/>
+    <path d="M894 456H1034" stroke="#31435A" stroke-width="8" stroke-linecap="round"/>
+    <path d="M894 490H1012" stroke="#31435A" stroke-width="8" stroke-linecap="round"/>
+    <text x="894" y="534" fill="#F5FAFF" font-family="Space Grotesk, sans-serif" font-size="24" font-weight="700">+2.4k</text>
+    <text x="972" y="534" fill="#9FB0C8" font-family="Manrope, sans-serif" font-size="15">rank gains</text>
+  </g>
+
+  <g opacity="0.22">
+    <text x="936" y="74" fill="#EAF2FF" font-family="Space Mono, monospace" font-size="14">+2.4k</text>
+    <text x="140" y="548" fill="#EAF2FF" font-family="Space Mono, monospace" font-size="14">auto publish</text>
+    <text x="560" y="72" fill="#EAF2FF" font-family="Space Mono, monospace" font-size="14">rank #1</text>
+  </g>
+
+  <rect width="1200" height="630" rx="40" filter="url(#noise)" opacity="0.9"/>
+</svg>

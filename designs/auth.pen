@@ -1,0 +1,3486 @@
+{
+  "version": "2.9",
+  "children": [
+    {
+      "type": "frame",
+      "id": "k74EI",
+      "x": 0,
+      "y": 0,
+      "name": "Screen 1 — Sign In",
+      "width": 1440,
+      "height": 900,
+      "children": [
+        {
+          "type": "frame",
+          "id": "Z9tjH",
+          "name": "LeftPanel",
+          "width": 560,
+          "height": "fill_container",
+          "fill": "#111114",
+          "layout": "vertical",
+          "padding": [
+            64,
+            48
+          ],
+          "justifyContent": "space_between",
+          "children": [
+            {
+              "type": "frame",
+              "id": "7Qoe5",
+              "name": "UpperBlock",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 40,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "rmbgl",
+                  "name": "LogoRow",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "FPrdt",
+                      "name": "LogoBadge",
+                      "width": 34,
+                      "height": 34,
+                      "fill": "#6D28D9",
+                      "cornerRadius": 8,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "HXCpp",
+                          "name": "Mark",
+                          "fill": "#c4f82a",
+                          "content": "AP",
+                          "fontFamily": "Space Mono",
+                          "fontSize": 11,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "y2xgK",
+                      "name": "Wordmark",
+                      "fill": "#FFFFFF",
+                      "content": "AutoPublish AI",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ggHtb",
+                  "name": "HeroBlock",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 18,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "IH2Ys",
+                      "name": "Eyebrow",
+                      "fill": "#c4f82a",
+                      "content": "AI CONTENT ENGINE",
+                      "fontFamily": "Space Mono",
+                      "fontSize": 10,
+                      "fontWeight": "600",
+                      "letterSpacing": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "LwBQa",
+                      "name": "Headline",
+                      "fill": "#FFFFFF",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Publish smarter.\nRank higher.",
+                      "lineHeight": 1.1,
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 46,
+                      "fontWeight": "800"
+                    },
+                    {
+                      "type": "text",
+                      "id": "UplVW",
+                      "name": "Subtext",
+                      "fill": "#9CA3AF",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Research, write and auto-publish content that ranks on Google and AI search.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Manrope",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "pbZBw",
+              "name": "FeaturesBlock",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 14,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Uoatm",
+                  "name": "Feature1",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "3QtXe",
+                      "name": "Dot",
+                      "width": 6,
+                      "height": 6,
+                      "fill": "#c4f82a",
+                      "cornerRadius": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "LPho8",
+                      "name": "Text",
+                      "fill": "#D1D5DB",
+                      "content": "Auto-publish to managed blog, WordPress & Shopify",
+                      "fontFamily": "Manrope",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Z50M0",
+                  "name": "Feature2",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "um9aR",
+                      "name": "Dot",
+                      "width": 6,
+                      "height": 6,
+                      "fill": "#c4f82a",
+                      "cornerRadius": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "cWMiN",
+                      "name": "Text",
+                      "fill": "#D1D5DB",
+                      "content": "AI-optimized for Google and ChatGPT ranked results",
+                      "fontFamily": "Manrope",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "crNFc",
+                  "name": "Feature3",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "C1gcV",
+                      "name": "Dot",
+                      "width": 6,
+                      "height": 6,
+                      "fill": "#c4f82a",
+                      "cornerRadius": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "7lwVK",
+                      "name": "Text",
+                      "fill": "#D1D5DB",
+                      "content": "Manage 20+ client sites from a single dashboard",
+                      "fontFamily": "Manrope",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "G5moN",
+              "name": "TestimonialCard",
+              "width": "fill_container",
+              "fill": "#1D1D21",
+              "cornerRadius": 12,
+              "layout": "vertical",
+              "gap": 14,
+              "padding": 20,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "ufxAK",
+                  "name": "Quote",
+                  "fill": "#D1D5DB",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "\"Grew from 2 to 18 client sites in 90 days. AutoPublish AI makes agency-scale economics work.\"",
+                  "lineHeight": 1.6,
+                  "fontFamily": "Manrope",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "lSeHQ",
+                  "name": "AuthorRow",
+                  "gap": 10,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "YexIL",
+                      "name": "AuthorBadge",
+                      "width": 28,
+                      "height": 28,
+                      "fill": "#6D28D9",
+                      "cornerRadius": 14,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "voxot",
+                          "name": "Initial",
+                          "fill": "#FFFFFF",
+                          "content": "S",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "sMuj0",
+                      "name": "AuthorInfo",
+                      "layout": "vertical",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "kViBg",
+                          "name": "Name",
+                          "fill": "#FFFFFF",
+                          "content": "Sarah Chen",
+                          "fontFamily": "Manrope",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "9gXIl",
+                          "name": "Role",
+                          "fill": "#9CA3AF",
+                          "content": "Founder, ContentScale Agency",
+                          "fontFamily": "Manrope",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Q8DOl",
+          "name": "RightPanel",
+          "width": "fill_container",
+          "height": "fill_container",
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "MZJ4x",
+              "name": "FormWrap",
+              "width": 440,
+              "layout": "vertical",
+              "gap": 28,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "fKMjV",
+                  "name": "FormHeader",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Tugbx",
+                      "name": "Title",
+                      "fill": "#111111",
+                      "content": "Welcome back",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 28,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "wUEK7",
+                      "name": "Subtitle",
+                      "fill": "#6B7280",
+                      "content": "Sign in to your AutoPublish AI account.",
+                      "fontFamily": "Manrope",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "OWrae",
+                  "name": "OAuthSection",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "BaBv2",
+                      "name": "GoogleBtn",
+                      "width": "fill_container",
+                      "height": 44,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 8,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#E4E4E7"
+                      },
+                      "gap": 10,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "MKlJ0",
+                          "name": "GoogleBadge",
+                          "width": 18,
+                          "height": 18,
+                          "fill": "#4285F4",
+                          "cornerRadius": 4,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "j2XlN",
+                              "name": "G",
+                              "fill": "#FFFFFF",
+                              "content": "G",
+                              "fontFamily": "Space Grotesk",
+                              "fontSize": 10,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "4ZH6P",
+                          "name": "Label",
+                          "fill": "#374151",
+                          "content": "Continue with Google",
+                          "fontFamily": "Manrope",
+                          "fontSize": 14,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "2XJsJ",
+                      "name": "GitHubBtn",
+                      "width": "fill_container",
+                      "height": 44,
+                      "fill": "#111114",
+                      "cornerRadius": 8,
+                      "gap": 10,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "V23hn",
+                          "name": "GithubIcon",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "github",
+                          "iconFontFamily": "lucide",
+                          "fill": "#FFFFFF"
+                        },
+                        {
+                          "type": "text",
+                          "id": "fYIW0",
+                          "name": "Label",
+                          "fill": "#FFFFFF",
+                          "content": "Continue with GitHub",
+                          "fontFamily": "Manrope",
+                          "fontSize": 14,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "3JQ0F",
+                  "name": "DividerRow",
+                  "width": "fill_container",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "jMs2P",
+                      "name": "Line1",
+                      "width": "fill_container",
+                      "height": 1,
+                      "fill": "#E4E4E7"
+                    },
+                    {
+                      "type": "text",
+                      "id": "gFE51",
+                      "name": "Or",
+                      "fill": "#9CA3AF",
+                      "content": "or",
+                      "fontFamily": "Manrope",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "wbG9i",
+                      "name": "Line2",
+                      "width": "fill_container",
+                      "height": 1,
+                      "fill": "#E4E4E7"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "hn8RW",
+                  "name": "FormFields",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "bSaby",
+                      "name": "EmailGroup",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "y28Dk",
+                          "name": "Label",
+                          "fill": "#374151",
+                          "content": "Email address",
+                          "fontFamily": "Manrope",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "S0NA5",
+                          "name": "Input",
+                          "width": "fill_container",
+                          "height": 44,
+                          "fill": "#F9F9FB",
+                          "cornerRadius": 8,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "#E4E4E7"
+                          },
+                          "padding": [
+                            0,
+                            14
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "TQKYN",
+                              "name": "Placeholder",
+                              "fill": "#9CA3AF",
+                              "content": "you@company.com",
+                              "fontFamily": "Manrope",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "AA0fi",
+                      "name": "PasswordGroup",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "pWkYD",
+                          "name": "LabelRow",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "AvLZ8",
+                              "name": "Label",
+                              "fill": "#374151",
+                              "content": "Password",
+                              "fontFamily": "Manrope",
+                              "fontSize": 13,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "aMWzf",
+                              "name": "ForgotLink",
+                              "fill": "#6D28D9",
+                              "content": "Forgot password?",
+                              "fontFamily": "Manrope",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "fqEsT",
+                          "name": "Input",
+                          "width": "fill_container",
+                          "height": 44,
+                          "fill": "#F9F9FB",
+                          "cornerRadius": 8,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "#E4E4E7"
+                          },
+                          "padding": [
+                            0,
+                            14
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "g6gxD",
+                              "name": "Dots",
+                              "fill": "#111111",
+                              "content": "••••••••••",
+                              "fontFamily": "Manrope",
+                              "fontSize": 16,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "kV6eZ",
+                  "name": "SignInBtn",
+                  "width": "fill_container",
+                  "height": 44,
+                  "fill": "#6D28D9",
+                  "cornerRadius": 8,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "bOvhH",
+                      "name": "BtnText",
+                      "fill": "#FFFFFF",
+                      "content": "Sign in",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "7osgV",
+                  "name": "MagicLinkRow",
+                  "width": "fill_container",
+                  "gap": 4,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "tEZXk",
+                      "name": "Text",
+                      "fill": "#6B7280",
+                      "content": "Prefer passwordless?",
+                      "fontFamily": "Manrope",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "jlyMe",
+                      "name": "Link",
+                      "fill": "#6D28D9",
+                      "content": "Send a magic link →",
+                      "fontFamily": "Manrope",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "5RBPO",
+                  "name": "FooterRow",
+                  "width": "fill_container",
+                  "gap": 4,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "lKBrI",
+                      "name": "Text",
+                      "fill": "#6B7280",
+                      "content": "Don't have an account?",
+                      "fontFamily": "Manrope",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "UYRcf",
+                      "name": "Link",
+                      "fill": "#6D28D9",
+                      "content": "Create account →",
+                      "fontFamily": "Manrope",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "as6EY",
+      "x": 1560,
+      "y": 0,
+      "name": "Screen 2 — Create Account",
+      "width": 1440,
+      "height": 900,
+      "children": [
+        {
+          "type": "frame",
+          "id": "FxSRK",
+          "name": "s2Left",
+          "width": 560,
+          "height": "fill_container",
+          "fill": "#111114",
+          "layout": "vertical",
+          "padding": [
+            64,
+            48
+          ],
+          "justifyContent": "space_between",
+          "children": [
+            {
+              "type": "frame",
+              "id": "Hg4Mw",
+              "name": "UpperBlock",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 40,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "IZ00Z",
+                  "name": "LogoRow",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ZZfs9",
+                      "name": "LogoBadge",
+                      "width": 34,
+                      "height": 34,
+                      "fill": "#6D28D9",
+                      "cornerRadius": 8,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "MlSj4",
+                          "name": "Mark",
+                          "fill": "#c4f82a",
+                          "content": "AP",
+                          "fontFamily": "Space Mono",
+                          "fontSize": 11,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "PdR1p",
+                      "name": "Wordmark",
+                      "fill": "#FFFFFF",
+                      "content": "AutoPublish AI",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "0Lh2g",
+                  "name": "HeroBlock",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 18,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ZOXX7",
+                      "name": "Eyebrow",
+                      "fill": "#c4f82a",
+                      "content": "AI CONTENT ENGINE",
+                      "fontFamily": "Space Mono",
+                      "fontSize": 10,
+                      "fontWeight": "600",
+                      "letterSpacing": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "OHET9",
+                      "name": "Headline",
+                      "fill": "#FFFFFF",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Publish smarter.\nRank higher.",
+                      "lineHeight": 1.1,
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 46,
+                      "fontWeight": "800"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Kl7T8",
+                      "name": "Subtext",
+                      "fill": "#9CA3AF",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Research, write and auto-publish content that ranks on Google and AI search.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Manrope",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "jDvfA",
+              "name": "FeaturesBlock",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 14,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "GSRxX",
+                  "name": "Feature1",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "2NhfQ",
+                      "name": "Dot",
+                      "width": 6,
+                      "height": 6,
+                      "fill": "#c4f82a",
+                      "cornerRadius": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "2nch2",
+                      "name": "Text",
+                      "fill": "#D1D5DB",
+                      "content": "Auto-publish to managed blog, WordPress & Shopify",
+                      "fontFamily": "Manrope",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "hUtEF",
+                  "name": "Feature2",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "0liaS",
+                      "name": "Dot",
+                      "width": 6,
+                      "height": 6,
+                      "fill": "#c4f82a",
+                      "cornerRadius": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "bKwda",
+                      "name": "Text",
+                      "fill": "#D1D5DB",
+                      "content": "AI-optimized for Google and ChatGPT ranked results",
+                      "fontFamily": "Manrope",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "UWkTi",
+                  "name": "Feature3",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "PSLoz",
+                      "name": "Dot",
+                      "width": 6,
+                      "height": 6,
+                      "fill": "#c4f82a",
+                      "cornerRadius": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "SOQ56",
+                      "name": "Text",
+                      "fill": "#D1D5DB",
+                      "content": "Manage 20+ client sites from a single dashboard",
+                      "fontFamily": "Manrope",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "mFiuj",
+              "name": "TestimonialCard",
+              "width": "fill_container",
+              "fill": "#1D1D21",
+              "cornerRadius": 12,
+              "layout": "vertical",
+              "gap": 14,
+              "padding": 20,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "busZf",
+                  "name": "Quote",
+                  "fill": "#D1D5DB",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "\"Grew from 2 to 18 client sites in 90 days. AutoPublish AI makes agency-scale economics work.\"",
+                  "lineHeight": 1.6,
+                  "fontFamily": "Manrope",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "QT1TG",
+                  "name": "AuthorRow",
+                  "gap": 10,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Thxy4",
+                      "name": "AuthorBadge",
+                      "width": 28,
+                      "height": 28,
+                      "fill": "#6D28D9",
+                      "cornerRadius": 14,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ki3m9",
+                          "name": "Initial",
+                          "fill": "#FFFFFF",
+                          "content": "S",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "AzO0I",
+                      "name": "AuthorInfo",
+                      "layout": "vertical",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "wVtZu",
+                          "name": "Name",
+                          "fill": "#FFFFFF",
+                          "content": "Sarah Chen",
+                          "fontFamily": "Manrope",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "NUEe1",
+                          "name": "Role",
+                          "fill": "#9CA3AF",
+                          "content": "Founder, ContentScale Agency",
+                          "fontFamily": "Manrope",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "GbeHL",
+          "name": "RightPanel",
+          "width": "fill_container",
+          "height": "fill_container",
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "nEPBL",
+              "name": "FormWrap",
+              "width": 440,
+              "layout": "vertical",
+              "gap": 28,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "iOArW",
+                  "name": "FormHeader",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "e946o",
+                      "name": "Title",
+                      "fill": "#111111",
+                      "content": "Create your account",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 28,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "OOSCq",
+                      "name": "Subtitle",
+                      "fill": "#6B7280",
+                      "content": "Start for free — no credit card required.",
+                      "fontFamily": "Manrope",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "E14Kl",
+                  "name": "OAuthSection",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "4gDqo",
+                      "name": "GoogleBtn",
+                      "width": "fill_container",
+                      "height": 44,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 8,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#E4E4E7"
+                      },
+                      "gap": 10,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "VrFze",
+                          "name": "GoogleBadge",
+                          "width": 18,
+                          "height": 18,
+                          "fill": "#4285F4",
+                          "cornerRadius": 4,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "FnS65",
+                              "name": "G",
+                              "fill": "#FFFFFF",
+                              "content": "G",
+                              "fontFamily": "Space Grotesk",
+                              "fontSize": 10,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "Pb0Up",
+                          "name": "Label",
+                          "fill": "#374151",
+                          "content": "Sign up with Google",
+                          "fontFamily": "Manrope",
+                          "fontSize": 14,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "VxDkA",
+                      "name": "GitHubBtn",
+                      "width": "fill_container",
+                      "height": 44,
+                      "fill": "#111114",
+                      "cornerRadius": 8,
+                      "gap": 10,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "8Swcs",
+                          "name": "GithubIcon",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "github",
+                          "iconFontFamily": "lucide",
+                          "fill": "#FFFFFF"
+                        },
+                        {
+                          "type": "text",
+                          "id": "aHTXg",
+                          "name": "Label",
+                          "fill": "#FFFFFF",
+                          "content": "Sign up with GitHub",
+                          "fontFamily": "Manrope",
+                          "fontSize": 14,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "vrCZh",
+                  "name": "DividerRow",
+                  "width": "fill_container",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "TgRyw",
+                      "name": "Line1",
+                      "width": "fill_container",
+                      "height": 1,
+                      "fill": "#E4E4E7"
+                    },
+                    {
+                      "type": "text",
+                      "id": "FhKmE",
+                      "name": "Or",
+                      "fill": "#9CA3AF",
+                      "content": "or",
+                      "fontFamily": "Manrope",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "tVb4A",
+                      "name": "Line2",
+                      "width": "fill_container",
+                      "height": 1,
+                      "fill": "#E4E4E7"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "IlJ0o",
+                  "name": "FormFields",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "FoOEO",
+                      "name": "NameGroup",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "hsP6C",
+                          "name": "Label",
+                          "fill": "#374151",
+                          "content": "Full name",
+                          "fontFamily": "Manrope",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "pCu74",
+                          "name": "Input",
+                          "width": "fill_container",
+                          "height": 44,
+                          "fill": "#F9F9FB",
+                          "cornerRadius": 8,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "#E4E4E7"
+                          },
+                          "padding": [
+                            0,
+                            14
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "9CgH8",
+                              "name": "Placeholder",
+                              "fill": "#9CA3AF",
+                              "content": "Jane Smith",
+                              "fontFamily": "Manrope",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "OGAzl",
+                      "name": "EmailGroup",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ERUox",
+                          "name": "Label",
+                          "fill": "#374151",
+                          "content": "Email address",
+                          "fontFamily": "Manrope",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "eOskf",
+                          "name": "Input",
+                          "width": "fill_container",
+                          "height": 44,
+                          "fill": "#F9F9FB",
+                          "cornerRadius": 8,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "#E4E4E7"
+                          },
+                          "padding": [
+                            0,
+                            14
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "sNFZi",
+                              "name": "Placeholder",
+                              "fill": "#9CA3AF",
+                              "content": "you@company.com",
+                              "fontFamily": "Manrope",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "aCkoQ",
+                      "name": "PasswordGroup",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "8HnmV",
+                          "name": "Label",
+                          "fill": "#374151",
+                          "content": "Password",
+                          "fontFamily": "Manrope",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Za0nM",
+                          "name": "Input",
+                          "width": "fill_container",
+                          "height": 44,
+                          "fill": "#F9F9FB",
+                          "cornerRadius": 8,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "#E4E4E7"
+                          },
+                          "padding": [
+                            0,
+                            14
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "OCVcN",
+                              "name": "Placeholder",
+                              "fill": "#9CA3AF",
+                              "content": "Min. 8 characters",
+                              "fontFamily": "Manrope",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "W2xFk",
+                  "name": "CreateAccountBtn",
+                  "width": "fill_container",
+                  "height": 44,
+                  "fill": "#6D28D9",
+                  "cornerRadius": 8,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "468t2",
+                      "name": "BtnText",
+                      "fill": "#FFFFFF",
+                      "content": "Create account",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "rrWD8",
+                  "name": "Terms",
+                  "fill": "#9CA3AF",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "By creating an account you agree to our Terms of Service and Privacy Policy.",
+                  "lineHeight": 1.5,
+                  "textAlign": "center",
+                  "fontFamily": "Manrope",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "mL9a9",
+                  "name": "FooterRow",
+                  "width": "fill_container",
+                  "gap": 4,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "KYJXM",
+                      "name": "Text",
+                      "fill": "#6B7280",
+                      "content": "Already have an account?",
+                      "fontFamily": "Manrope",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "xhUks",
+                      "name": "Link",
+                      "fill": "#6D28D9",
+                      "content": "Sign in →",
+                      "fontFamily": "Manrope",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "flcp6",
+      "x": 3120,
+      "y": 0,
+      "name": "Screen 3 — Forgot Password",
+      "width": 1440,
+      "height": 900,
+      "children": [
+        {
+          "type": "frame",
+          "id": "uZib8",
+          "name": "s3Left",
+          "width": 560,
+          "height": "fill_container",
+          "fill": "#111114",
+          "layout": "vertical",
+          "padding": [
+            64,
+            48
+          ],
+          "justifyContent": "space_between",
+          "children": [
+            {
+              "type": "frame",
+              "id": "cJMes",
+              "name": "UpperBlock",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 40,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "v8YoP",
+                  "name": "LogoRow",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "md1Bw",
+                      "name": "LogoBadge",
+                      "width": 34,
+                      "height": 34,
+                      "fill": "#6D28D9",
+                      "cornerRadius": 8,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "JL8GC",
+                          "name": "Mark",
+                          "fill": "#c4f82a",
+                          "content": "AP",
+                          "fontFamily": "Space Mono",
+                          "fontSize": 11,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "jgKUy",
+                      "name": "Wordmark",
+                      "fill": "#FFFFFF",
+                      "content": "AutoPublish AI",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "QHW7Q",
+                  "name": "HeroBlock",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 18,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "HyAn0",
+                      "name": "Eyebrow",
+                      "fill": "#c4f82a",
+                      "content": "AI CONTENT ENGINE",
+                      "fontFamily": "Space Mono",
+                      "fontSize": 10,
+                      "fontWeight": "600",
+                      "letterSpacing": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "m4BNz",
+                      "name": "Headline",
+                      "fill": "#FFFFFF",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Publish smarter.\nRank higher.",
+                      "lineHeight": 1.1,
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 46,
+                      "fontWeight": "800"
+                    },
+                    {
+                      "type": "text",
+                      "id": "nr4wb",
+                      "name": "Subtext",
+                      "fill": "#9CA3AF",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Research, write and auto-publish content that ranks on Google and AI search.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Manrope",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "00aOO",
+              "name": "FeaturesBlock",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 14,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "LGF8G",
+                  "name": "Feature1",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "cxwuh",
+                      "name": "Dot",
+                      "width": 6,
+                      "height": 6,
+                      "fill": "#c4f82a",
+                      "cornerRadius": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "qo346",
+                      "name": "Text",
+                      "fill": "#D1D5DB",
+                      "content": "Auto-publish to managed blog, WordPress & Shopify",
+                      "fontFamily": "Manrope",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "QMemT",
+                  "name": "Feature2",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "vMJbN",
+                      "name": "Dot",
+                      "width": 6,
+                      "height": 6,
+                      "fill": "#c4f82a",
+                      "cornerRadius": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "wnmee",
+                      "name": "Text",
+                      "fill": "#D1D5DB",
+                      "content": "AI-optimized for Google and ChatGPT ranked results",
+                      "fontFamily": "Manrope",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "7UFIj",
+                  "name": "Feature3",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "BV4Os",
+                      "name": "Dot",
+                      "width": 6,
+                      "height": 6,
+                      "fill": "#c4f82a",
+                      "cornerRadius": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "4hhT4",
+                      "name": "Text",
+                      "fill": "#D1D5DB",
+                      "content": "Manage 20+ client sites from a single dashboard",
+                      "fontFamily": "Manrope",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "NcNrD",
+              "name": "TestimonialCard",
+              "width": "fill_container",
+              "fill": "#1D1D21",
+              "cornerRadius": 12,
+              "layout": "vertical",
+              "gap": 14,
+              "padding": 20,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "VjWzh",
+                  "name": "Quote",
+                  "fill": "#D1D5DB",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "\"Grew from 2 to 18 client sites in 90 days. AutoPublish AI makes agency-scale economics work.\"",
+                  "lineHeight": 1.6,
+                  "fontFamily": "Manrope",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "iTFRT",
+                  "name": "AuthorRow",
+                  "gap": 10,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "hy4g3",
+                      "name": "AuthorBadge",
+                      "width": 28,
+                      "height": 28,
+                      "fill": "#6D28D9",
+                      "cornerRadius": 14,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "UCRUm",
+                          "name": "Initial",
+                          "fill": "#FFFFFF",
+                          "content": "S",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "kOruR",
+                      "name": "AuthorInfo",
+                      "layout": "vertical",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "xTzIx",
+                          "name": "Name",
+                          "fill": "#FFFFFF",
+                          "content": "Sarah Chen",
+                          "fontFamily": "Manrope",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "xeOcA",
+                          "name": "Role",
+                          "fill": "#9CA3AF",
+                          "content": "Founder, ContentScale Agency",
+                          "fontFamily": "Manrope",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "iSIsh",
+          "name": "RightPanel",
+          "width": "fill_container",
+          "height": "fill_container",
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "qpytk",
+              "name": "FormWrap",
+              "width": 440,
+              "layout": "vertical",
+              "gap": 32,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "rdgtx",
+                  "name": "IconArea",
+                  "width": 52,
+                  "height": 52,
+                  "fill": "#F3F0FF",
+                  "cornerRadius": 12,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "nKyR4",
+                      "name": "LockIcon",
+                      "width": 24,
+                      "height": 24,
+                      "iconFontName": "key-round",
+                      "iconFontFamily": "lucide",
+                      "fill": "#6D28D9"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ndeyo",
+                  "name": "FormHeader",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "jpwFu",
+                      "name": "Title",
+                      "fill": "#111111",
+                      "content": "Reset your password",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 28,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "zLhJv",
+                      "name": "Subtitle",
+                      "fill": "#6B7280",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Enter your email and we'll send a secure link to reset your password.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Manrope",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Gr8OY",
+                  "name": "FormFields",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "zVBtO",
+                      "name": "EmailGroup",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "IFeZJ",
+                          "name": "Label",
+                          "fill": "#374151",
+                          "content": "Email address",
+                          "fontFamily": "Manrope",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "FYVvY",
+                          "name": "Input",
+                          "width": "fill_container",
+                          "height": 44,
+                          "fill": "#F9F9FB",
+                          "cornerRadius": 8,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "#E4E4E7"
+                          },
+                          "padding": [
+                            0,
+                            14
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "B4F4s",
+                              "name": "Placeholder",
+                              "fill": "#9CA3AF",
+                              "content": "you@company.com",
+                              "fontFamily": "Manrope",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "DbuIR",
+                  "name": "SendResetBtn",
+                  "width": "fill_container",
+                  "height": 44,
+                  "fill": "#6D28D9",
+                  "cornerRadius": 8,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "F04Jj",
+                      "name": "BtnText",
+                      "fill": "#FFFFFF",
+                      "content": "Send reset link",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "gMcfK",
+                  "name": "BackRow",
+                  "width": "fill_container",
+                  "gap": 6,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "oqQf7",
+                      "name": "BackIcon",
+                      "width": 14,
+                      "height": 14,
+                      "iconFontName": "arrow-left",
+                      "iconFontFamily": "lucide",
+                      "fill": "#6B7280"
+                    },
+                    {
+                      "type": "text",
+                      "id": "jXhiO",
+                      "name": "BackText",
+                      "fill": "#6B7280",
+                      "content": "Back to sign in",
+                      "fontFamily": "Manrope",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "Ulu6z",
+      "x": 4680,
+      "y": 0,
+      "name": "Screen 4 — Check Your Email",
+      "width": 1440,
+      "height": 900,
+      "children": [
+        {
+          "type": "frame",
+          "id": "1nc8b",
+          "name": "s4Left",
+          "width": 560,
+          "height": "fill_container",
+          "fill": "#111114",
+          "layout": "vertical",
+          "padding": [
+            64,
+            48
+          ],
+          "justifyContent": "space_between",
+          "children": [
+            {
+              "type": "frame",
+              "id": "1b2IQ",
+              "name": "UpperBlock",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 40,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "MbqWM",
+                  "name": "LogoRow",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "8dJM8",
+                      "name": "LogoBadge",
+                      "width": 34,
+                      "height": 34,
+                      "fill": "#6D28D9",
+                      "cornerRadius": 8,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "wGYaT",
+                          "name": "Mark",
+                          "fill": "#c4f82a",
+                          "content": "AP",
+                          "fontFamily": "Space Mono",
+                          "fontSize": 11,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "otJqd",
+                      "name": "Wordmark",
+                      "fill": "#FFFFFF",
+                      "content": "AutoPublish AI",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "gm3mP",
+                  "name": "HeroBlock",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 18,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "QAG4D",
+                      "name": "Eyebrow",
+                      "fill": "#c4f82a",
+                      "content": "AI CONTENT ENGINE",
+                      "fontFamily": "Space Mono",
+                      "fontSize": 10,
+                      "fontWeight": "600",
+                      "letterSpacing": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "uAmhk",
+                      "name": "Headline",
+                      "fill": "#FFFFFF",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Publish smarter.\nRank higher.",
+                      "lineHeight": 1.1,
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 46,
+                      "fontWeight": "800"
+                    },
+                    {
+                      "type": "text",
+                      "id": "EePZY",
+                      "name": "Subtext",
+                      "fill": "#9CA3AF",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Research, write and auto-publish content that ranks on Google and AI search.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Manrope",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "BTSIL",
+              "name": "FeaturesBlock",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 14,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "F0nB3",
+                  "name": "Feature1",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "nVhN7",
+                      "name": "Dot",
+                      "width": 6,
+                      "height": 6,
+                      "fill": "#c4f82a",
+                      "cornerRadius": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "ECYul",
+                      "name": "Text",
+                      "fill": "#D1D5DB",
+                      "content": "Auto-publish to managed blog, WordPress & Shopify",
+                      "fontFamily": "Manrope",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "e0ViZ",
+                  "name": "Feature2",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "pgt3f",
+                      "name": "Dot",
+                      "width": 6,
+                      "height": 6,
+                      "fill": "#c4f82a",
+                      "cornerRadius": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "HNJnR",
+                      "name": "Text",
+                      "fill": "#D1D5DB",
+                      "content": "AI-optimized for Google and ChatGPT ranked results",
+                      "fontFamily": "Manrope",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "J7FJ5",
+                  "name": "Feature3",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "EACoy",
+                      "name": "Dot",
+                      "width": 6,
+                      "height": 6,
+                      "fill": "#c4f82a",
+                      "cornerRadius": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "ucyGF",
+                      "name": "Text",
+                      "fill": "#D1D5DB",
+                      "content": "Manage 20+ client sites from a single dashboard",
+                      "fontFamily": "Manrope",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "H0Azm",
+              "name": "TestimonialCard",
+              "width": "fill_container",
+              "fill": "#1D1D21",
+              "cornerRadius": 12,
+              "layout": "vertical",
+              "gap": 14,
+              "padding": 20,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "pAHpU",
+                  "name": "Quote",
+                  "fill": "#D1D5DB",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "\"Grew from 2 to 18 client sites in 90 days. AutoPublish AI makes agency-scale economics work.\"",
+                  "lineHeight": 1.6,
+                  "fontFamily": "Manrope",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "xKk3n",
+                  "name": "AuthorRow",
+                  "gap": 10,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "BlyQE",
+                      "name": "AuthorBadge",
+                      "width": 28,
+                      "height": 28,
+                      "fill": "#6D28D9",
+                      "cornerRadius": 14,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "3aveM",
+                          "name": "Initial",
+                          "fill": "#FFFFFF",
+                          "content": "S",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ftgXe",
+                      "name": "AuthorInfo",
+                      "layout": "vertical",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "I7SlW",
+                          "name": "Name",
+                          "fill": "#FFFFFF",
+                          "content": "Sarah Chen",
+                          "fontFamily": "Manrope",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "IQm7T",
+                          "name": "Role",
+                          "fill": "#9CA3AF",
+                          "content": "Founder, ContentScale Agency",
+                          "fontFamily": "Manrope",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "2ZD0T",
+          "name": "RightPanel",
+          "width": "fill_container",
+          "height": "fill_container",
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "2zsbO",
+              "name": "FormWrap",
+              "width": 440,
+              "layout": "vertical",
+              "gap": 32,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "vULsZ",
+                  "name": "IconOuter",
+                  "width": 80,
+                  "height": 80,
+                  "fill": "#F0FDF4",
+                  "cornerRadius": 40,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "vGyp4",
+                      "name": "IconInner",
+                      "width": 52,
+                      "height": 52,
+                      "fill": "#D1FAE5",
+                      "cornerRadius": 26,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "BWmqr",
+                          "name": "MailIcon",
+                          "width": 24,
+                          "height": 24,
+                          "iconFontName": "mail-check",
+                          "iconFontFamily": "lucide",
+                          "fill": "#10B981"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "iKC12",
+                  "name": "Header",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "viqGb",
+                      "name": "Title",
+                      "fill": "#111111",
+                      "content": "Check your email",
+                      "textAlign": "center",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 28,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "xcSU4",
+                      "name": "Subtitle",
+                      "fill": "#6B7280",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "We've sent a link to your email address. Click it to continue. The link is valid for 15 minutes.",
+                      "lineHeight": 1.6,
+                      "textAlign": "center",
+                      "fontFamily": "Manrope",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Q4Fji",
+                  "name": "EmailTag",
+                  "fill": "#F9F9FB",
+                  "cornerRadius": 8,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "#E4E4E7"
+                  },
+                  "gap": 8,
+                  "padding": [
+                    10,
+                    16
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "tIxsi",
+                      "name": "MailIcon",
+                      "width": 14,
+                      "height": 14,
+                      "iconFontName": "mail",
+                      "iconFontFamily": "lucide",
+                      "fill": "#9CA3AF"
+                    },
+                    {
+                      "type": "text",
+                      "id": "jqjSi",
+                      "name": "Email",
+                      "fill": "#374151",
+                      "content": "you@company.com",
+                      "fontFamily": "Manrope",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "pDgvf",
+                  "name": "ResendBtn",
+                  "width": "fill_container",
+                  "height": 44,
+                  "fill": "#F9F9FB",
+                  "cornerRadius": 8,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "#E4E4E7"
+                  },
+                  "gap": 8,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "PsIff",
+                      "name": "RefreshIcon",
+                      "width": 14,
+                      "height": 14,
+                      "iconFontName": "refresh-cw",
+                      "iconFontFamily": "lucide",
+                      "fill": "#6B7280"
+                    },
+                    {
+                      "type": "text",
+                      "id": "F2NUb",
+                      "name": "BtnText",
+                      "fill": "#374151",
+                      "content": "Resend email",
+                      "fontFamily": "Manrope",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "sS4Ni",
+                  "name": "SpamNote",
+                  "fill": "#9CA3AF",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Didn't get it? Check your spam folder or try a different email.",
+                  "lineHeight": 1.5,
+                  "textAlign": "center",
+                  "fontFamily": "Manrope",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "5oe3d",
+                  "name": "BackRow",
+                  "width": "fill_container",
+                  "gap": 6,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "etlLs",
+                      "name": "BackIcon",
+                      "width": 14,
+                      "height": 14,
+                      "iconFontName": "arrow-left",
+                      "iconFontFamily": "lucide",
+                      "fill": "#6B7280"
+                    },
+                    {
+                      "type": "text",
+                      "id": "hO7ja",
+                      "name": "BackText",
+                      "fill": "#6B7280",
+                      "content": "Back to sign in",
+                      "fontFamily": "Manrope",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "KDFgA",
+      "x": 6240,
+      "y": 0,
+      "name": "Screen 5 — Set New Password",
+      "width": 1440,
+      "height": 900,
+      "children": [
+        {
+          "type": "frame",
+          "id": "ShE65",
+          "name": "s5Left",
+          "width": 560,
+          "height": "fill_container",
+          "fill": "#111114",
+          "layout": "vertical",
+          "padding": [
+            64,
+            48
+          ],
+          "justifyContent": "space_between",
+          "children": [
+            {
+              "type": "frame",
+              "id": "ee7t1",
+              "name": "UpperBlock",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 40,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "SGaNb",
+                  "name": "LogoRow",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "kh4dA",
+                      "name": "LogoBadge",
+                      "width": 34,
+                      "height": 34,
+                      "fill": "#6D28D9",
+                      "cornerRadius": 8,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "f7twU",
+                          "name": "Mark",
+                          "fill": "#c4f82a",
+                          "content": "AP",
+                          "fontFamily": "Space Mono",
+                          "fontSize": 11,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "Orrlr",
+                      "name": "Wordmark",
+                      "fill": "#FFFFFF",
+                      "content": "AutoPublish AI",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "SF8O5",
+                  "name": "HeroBlock",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 18,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "AdR1s",
+                      "name": "Eyebrow",
+                      "fill": "#c4f82a",
+                      "content": "AI CONTENT ENGINE",
+                      "fontFamily": "Space Mono",
+                      "fontSize": 10,
+                      "fontWeight": "600",
+                      "letterSpacing": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "zISbP",
+                      "name": "Headline",
+                      "fill": "#FFFFFF",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Publish smarter.\nRank higher.",
+                      "lineHeight": 1.1,
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 46,
+                      "fontWeight": "800"
+                    },
+                    {
+                      "type": "text",
+                      "id": "QNNPA",
+                      "name": "Subtext",
+                      "fill": "#9CA3AF",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Research, write and auto-publish content that ranks on Google and AI search.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Manrope",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "VbPfp",
+              "name": "FeaturesBlock",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 14,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "lKJOu",
+                  "name": "Feature1",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "XWZDq",
+                      "name": "Dot",
+                      "width": 6,
+                      "height": 6,
+                      "fill": "#c4f82a",
+                      "cornerRadius": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "N4390",
+                      "name": "Text",
+                      "fill": "#D1D5DB",
+                      "content": "Auto-publish to managed blog, WordPress & Shopify",
+                      "fontFamily": "Manrope",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "vKb8T",
+                  "name": "Feature2",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "SilGG",
+                      "name": "Dot",
+                      "width": 6,
+                      "height": 6,
+                      "fill": "#c4f82a",
+                      "cornerRadius": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "jBwOB",
+                      "name": "Text",
+                      "fill": "#D1D5DB",
+                      "content": "AI-optimized for Google and ChatGPT ranked results",
+                      "fontFamily": "Manrope",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "0Sbix",
+                  "name": "Feature3",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "OONkD",
+                      "name": "Dot",
+                      "width": 6,
+                      "height": 6,
+                      "fill": "#c4f82a",
+                      "cornerRadius": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "rEsAw",
+                      "name": "Text",
+                      "fill": "#D1D5DB",
+                      "content": "Manage 20+ client sites from a single dashboard",
+                      "fontFamily": "Manrope",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "5eVVC",
+              "name": "TestimonialCard",
+              "width": "fill_container",
+              "fill": "#1D1D21",
+              "cornerRadius": 12,
+              "layout": "vertical",
+              "gap": 14,
+              "padding": 20,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "NMjfe",
+                  "name": "Quote",
+                  "fill": "#D1D5DB",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "\"Grew from 2 to 18 client sites in 90 days. AutoPublish AI makes agency-scale economics work.\"",
+                  "lineHeight": 1.6,
+                  "fontFamily": "Manrope",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "rolc1",
+                  "name": "AuthorRow",
+                  "gap": 10,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "YFGNZ",
+                      "name": "AuthorBadge",
+                      "width": 28,
+                      "height": 28,
+                      "fill": "#6D28D9",
+                      "cornerRadius": 14,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "8VzwV",
+                          "name": "Initial",
+                          "fill": "#FFFFFF",
+                          "content": "S",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "UHndl",
+                      "name": "AuthorInfo",
+                      "layout": "vertical",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "8bdsD",
+                          "name": "Name",
+                          "fill": "#FFFFFF",
+                          "content": "Sarah Chen",
+                          "fontFamily": "Manrope",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "XvU0e",
+                          "name": "Role",
+                          "fill": "#9CA3AF",
+                          "content": "Founder, ContentScale Agency",
+                          "fontFamily": "Manrope",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "47isv",
+          "name": "RightPanel",
+          "width": "fill_container",
+          "height": "fill_container",
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "USEEe",
+              "name": "FormWrap",
+              "width": 440,
+              "layout": "vertical",
+              "gap": 28,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "NoebR",
+                  "name": "IconArea",
+                  "width": 52,
+                  "height": 52,
+                  "fill": "#F3F0FF",
+                  "cornerRadius": 12,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "fQwWF",
+                      "name": "LockIcon",
+                      "width": 24,
+                      "height": 24,
+                      "iconFontName": "lock",
+                      "iconFontFamily": "lucide",
+                      "fill": "#6D28D9"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Efdvg",
+                  "name": "FormHeader",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "qOWzv",
+                      "name": "Title",
+                      "fill": "#111111",
+                      "content": "Set new password",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 28,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ZtPDK",
+                      "name": "Subtitle",
+                      "fill": "#6B7280",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Your reset link is valid. Choose a strong new password for your account.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Manrope",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "C7f5J",
+                  "name": "FormFields",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "nVOT4",
+                      "name": "NewPasswordGroup",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ylKaq",
+                          "name": "Label",
+                          "fill": "#374151",
+                          "content": "New password",
+                          "fontFamily": "Manrope",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "HrujB",
+                          "name": "Input",
+                          "width": "fill_container",
+                          "height": 44,
+                          "fill": "#F9F9FB",
+                          "cornerRadius": 8,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "#E4E4E7"
+                          },
+                          "padding": [
+                            0,
+                            14
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "e6zZt",
+                              "name": "Placeholder",
+                              "fill": "#9CA3AF",
+                              "content": "Min. 8 characters",
+                              "fontFamily": "Manrope",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "VNFic",
+                      "name": "ConfirmPasswordGroup",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "BMniR",
+                          "name": "Label",
+                          "fill": "#374151",
+                          "content": "Confirm new password",
+                          "fontFamily": "Manrope",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "UBEcy",
+                          "name": "Input",
+                          "width": "fill_container",
+                          "height": 44,
+                          "fill": "#F9F9FB",
+                          "cornerRadius": 8,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "#E4E4E7"
+                          },
+                          "padding": [
+                            0,
+                            14
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "tmPaX",
+                              "name": "Placeholder",
+                              "fill": "#9CA3AF",
+                              "content": "Re-enter your password",
+                              "fontFamily": "Manrope",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "p84GG",
+                  "name": "UpdatePasswordBtn",
+                  "width": "fill_container",
+                  "height": 44,
+                  "fill": "#6D28D9",
+                  "cornerRadius": 8,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "oAF5u",
+                      "name": "BtnText",
+                      "fill": "#FFFFFF",
+                      "content": "Update password",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "5phWm",
+                  "name": "BackRow",
+                  "width": "fill_container",
+                  "gap": 6,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "R3qcT",
+                      "name": "BackIcon",
+                      "width": 14,
+                      "height": 14,
+                      "iconFontName": "arrow-left",
+                      "iconFontFamily": "lucide",
+                      "fill": "#6B7280"
+                    },
+                    {
+                      "type": "text",
+                      "id": "EP6gY",
+                      "name": "BackText",
+                      "fill": "#6B7280",
+                      "content": "Back to sign in",
+                      "fontFamily": "Manrope",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "f0QTC",
+      "x": 7800,
+      "y": 0,
+      "name": "Screen 6 — Password Updated",
+      "width": 1440,
+      "height": 900,
+      "children": [
+        {
+          "type": "frame",
+          "id": "7OQSC",
+          "name": "s6Left",
+          "width": 560,
+          "height": "fill_container",
+          "fill": "#111114",
+          "layout": "vertical",
+          "padding": [
+            64,
+            48
+          ],
+          "justifyContent": "space_between",
+          "children": [
+            {
+              "type": "frame",
+              "id": "E4taY",
+              "name": "UpperBlock",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 40,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "VWjo5",
+                  "name": "LogoRow",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "3NXBP",
+                      "name": "LogoBadge",
+                      "width": 34,
+                      "height": 34,
+                      "fill": "#6D28D9",
+                      "cornerRadius": 8,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "u4EMV",
+                          "name": "Mark",
+                          "fill": "#c4f82a",
+                          "content": "AP",
+                          "fontFamily": "Space Mono",
+                          "fontSize": 11,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "mFsIX",
+                      "name": "Wordmark",
+                      "fill": "#FFFFFF",
+                      "content": "AutoPublish AI",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "AnOJp",
+                  "name": "HeroBlock",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 18,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "gLNoi",
+                      "name": "Eyebrow",
+                      "fill": "#c4f82a",
+                      "content": "AI CONTENT ENGINE",
+                      "fontFamily": "Space Mono",
+                      "fontSize": 10,
+                      "fontWeight": "600",
+                      "letterSpacing": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "UEpmB",
+                      "name": "Headline",
+                      "fill": "#FFFFFF",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Publish smarter.\nRank higher.",
+                      "lineHeight": 1.1,
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 46,
+                      "fontWeight": "800"
+                    },
+                    {
+                      "type": "text",
+                      "id": "esw1R",
+                      "name": "Subtext",
+                      "fill": "#9CA3AF",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Research, write and auto-publish content that ranks on Google and AI search.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Manrope",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Pwb3r",
+              "name": "FeaturesBlock",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 14,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "bsMgf",
+                  "name": "Feature1",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ruIqw",
+                      "name": "Dot",
+                      "width": 6,
+                      "height": 6,
+                      "fill": "#c4f82a",
+                      "cornerRadius": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "kqWyD",
+                      "name": "Text",
+                      "fill": "#D1D5DB",
+                      "content": "Auto-publish to managed blog, WordPress & Shopify",
+                      "fontFamily": "Manrope",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "mxdol",
+                  "name": "Feature2",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "hp9En",
+                      "name": "Dot",
+                      "width": 6,
+                      "height": 6,
+                      "fill": "#c4f82a",
+                      "cornerRadius": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "62GHu",
+                      "name": "Text",
+                      "fill": "#D1D5DB",
+                      "content": "AI-optimized for Google and ChatGPT ranked results",
+                      "fontFamily": "Manrope",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "eFISV",
+                  "name": "Feature3",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "suaUr",
+                      "name": "Dot",
+                      "width": 6,
+                      "height": 6,
+                      "fill": "#c4f82a",
+                      "cornerRadius": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "hgGvH",
+                      "name": "Text",
+                      "fill": "#D1D5DB",
+                      "content": "Manage 20+ client sites from a single dashboard",
+                      "fontFamily": "Manrope",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "FdLac",
+              "name": "TestimonialCard",
+              "width": "fill_container",
+              "fill": "#1D1D21",
+              "cornerRadius": 12,
+              "layout": "vertical",
+              "gap": 14,
+              "padding": 20,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "jGJpi",
+                  "name": "Quote",
+                  "fill": "#D1D5DB",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "\"Grew from 2 to 18 client sites in 90 days. AutoPublish AI makes agency-scale economics work.\"",
+                  "lineHeight": 1.6,
+                  "fontFamily": "Manrope",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "tLvLW",
+                  "name": "AuthorRow",
+                  "gap": 10,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "BT1ld",
+                      "name": "AuthorBadge",
+                      "width": 28,
+                      "height": 28,
+                      "fill": "#6D28D9",
+                      "cornerRadius": 14,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "xaOwT",
+                          "name": "Initial",
+                          "fill": "#FFFFFF",
+                          "content": "S",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "0HLLI",
+                      "name": "AuthorInfo",
+                      "layout": "vertical",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "86WL0",
+                          "name": "Name",
+                          "fill": "#FFFFFF",
+                          "content": "Sarah Chen",
+                          "fontFamily": "Manrope",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "WQASx",
+                          "name": "Role",
+                          "fill": "#9CA3AF",
+                          "content": "Founder, ContentScale Agency",
+                          "fontFamily": "Manrope",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "gO0xV",
+          "name": "RightPanel",
+          "width": "fill_container",
+          "height": "fill_container",
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "JGLYp",
+              "name": "ContentWrap",
+              "width": 440,
+              "layout": "vertical",
+              "gap": 32,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "fOzJJ",
+                  "name": "IconOuter",
+                  "width": 80,
+                  "height": 80,
+                  "fill": "#F0FDF4",
+                  "cornerRadius": 40,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "YqA1A",
+                      "name": "IconInner",
+                      "width": 52,
+                      "height": 52,
+                      "fill": "#D1FAE5",
+                      "cornerRadius": 26,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "z4VcI",
+                          "name": "CheckIcon",
+                          "width": 24,
+                          "height": 24,
+                          "iconFontName": "check",
+                          "iconFontFamily": "lucide",
+                          "fill": "#10B981"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "vOHwD",
+                  "name": "Header",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "wvrn9",
+                      "name": "Title",
+                      "fill": "#111111",
+                      "content": "Password updated!",
+                      "textAlign": "center",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 28,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "VKseD",
+                      "name": "Subtitle",
+                      "fill": "#6B7280",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Your password has been updated successfully. Sign in with your new password to continue.",
+                      "lineHeight": 1.6,
+                      "textAlign": "center",
+                      "fontFamily": "Manrope",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "yPuLN",
+                  "name": "SignInBtn",
+                  "width": "fill_container",
+                  "height": 44,
+                  "fill": "#6D28D9",
+                  "cornerRadius": 8,
+                  "gap": 8,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "OMBj7",
+                      "name": "ArrowIcon",
+                      "width": 16,
+                      "height": 16,
+                      "iconFontName": "arrow-right",
+                      "iconFontFamily": "lucide",
+                      "fill": "#FFFFFF"
+                    },
+                    {
+                      "type": "text",
+                      "id": "b8wQX",
+                      "name": "BtnText",
+                      "fill": "#FFFFFF",
+                      "content": "Sign in now",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ruD37",
+                  "name": "SecurityTip",
+                  "width": "fill_container",
+                  "fill": "#FFFBEB",
+                  "cornerRadius": 8,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "#FDE68A"
+                  },
+                  "gap": 10,
+                  "padding": [
+                    12,
+                    14
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "rLMcp",
+                      "name": "TipIcon",
+                      "width": 16,
+                      "height": 16,
+                      "iconFontName": "shield",
+                      "iconFontFamily": "lucide",
+                      "fill": "#D97706"
+                    },
+                    {
+                      "type": "text",
+                      "id": "f7Ona",
+                      "name": "TipText",
+                      "fill": "#92400E",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Keep your account secure — never share your password with anyone.",
+                      "lineHeight": 1.5,
+                      "fontFamily": "Manrope",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

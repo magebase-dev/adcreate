@@ -1,0 +1,23 @@
+{
+  "name": "autopublishai-takumi-og-worker",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
+    "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
+    "cf-typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts",
+    "test": "node --test src/*.test.mjs"
+  },
+  "dependencies": {
+    "@opennextjs/cloudflare": "1.18.0",
+    "next": "16.1.5",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "takumi-js": "1.0.0-rc.8"
+  },
+  "devDependencies": {
+    "wrangler": "4.78.0"
+  }
+}

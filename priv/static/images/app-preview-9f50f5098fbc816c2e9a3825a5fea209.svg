@@ -1,0 +1,284 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 580" width="600" height="580" aria-hidden="true" focusable="false">
+  <defs>
+    <filter id="ap-noise" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="4" seed="12" stitchTiles="stitch" result="n"/>
+      <feColorMatrix type="saturate" values="0" in="n" result="g"/>
+      <feBlend in="SourceGraphic" in2="g" mode="soft-light" result="b"/>
+      <feComposite in="b" in2="SourceGraphic" operator="in"/>
+    </filter>
+    <filter id="ap-glow-lg"><feGaussianBlur stdDeviation="22"/></filter>
+    <filter id="ap-glow-md"><feGaussianBlur stdDeviation="10"/></filter>
+    <filter id="ap-glow-sm"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="ap-shadow"><feDropShadow dx="0" dy="12" stdDeviation="28" flood-color="#01000a" flood-opacity="0.75"/></filter>
+    <filter id="ap-shadow-sm"><feDropShadow dx="0" dy="4" stdDeviation="10" flood-color="#000" flood-opacity="0.45"/></filter>
+    <radialGradient id="ap-bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#1a1630"/>
+      <stop offset="60%" stop-color="#0e0c1e"/>
+      <stop offset="100%" stop-color="#07060f"/>
+    </radialGradient>
+    <linearGradient id="ap-win" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e1c33"/>
+      <stop offset="100%" stop-color="#131224"/>
+    </linearGradient>
+    <linearGradient id="ap-header" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#201e38"/>
+      <stop offset="100%" stop-color="#1a1830"/>
+    </linearGradient>
+    <linearGradient id="ap-sidebar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#130f24"/>
+      <stop offset="100%" stop-color="#1a1830"/>
+    </linearGradient>
+    <linearGradient id="ap-lime" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#86c70a"/>
+      <stop offset="100%" stop-color="#c4f82a"/>
+    </linearGradient>
+    <linearGradient id="ap-violet" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6d28d9"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="ap-blue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="ap-amber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="ap-stat1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1c2a1a"/>
+      <stop offset="100%" stop-color="#141d13"/>
+    </linearGradient>
+    <linearGradient id="ap-stat2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e1a2e"/>
+      <stop offset="100%" stop-color="#161328"/>
+    </linearGradient>
+    <linearGradient id="ap-stat3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1a1e2e"/>
+      <stop offset="100%" stop-color="#121528"/>
+    </linearGradient>
+    <linearGradient id="ap-chart-area" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#c4f82a" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#c4f82a" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="ap-chart-v" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.02"/>
+    </linearGradient>
+    <clipPath id="ap-clip"><rect width="600" height="580"/></clipPath>
+    <clipPath id="ap-win-clip"><rect x="28" y="26" width="544" height="520" rx="16"/></clipPath>
+    <clipPath id="ap-chart-clip"><rect x="0" y="0" width="216" height="80"/></clipPath>
+  </defs>
+  <g clip-path="url(#ap-clip)">
+    <!-- Ambient glow -->
+    <rect width="600" height="580" fill="url(#ap-bg)"/>
+    <ellipse cx="300" cy="290" rx="280" ry="240" fill="#7c3aed" opacity="0.06" filter="url(#ap-glow-lg)"/>
+    <ellipse cx="520" cy="500" rx="180" ry="150" fill="#c4f82a" opacity="0.09" filter="url(#ap-glow-lg)"/>
+    <ellipse cx="80" cy="120" rx="150" ry="120" fill="#8b5cf6" opacity="0.1" filter="url(#ap-glow-lg)"/>
+
+    <!-- Window chrome -->
+    <g filter="url(#ap-shadow)">
+      <rect x="28" y="26" width="544" height="520" rx="16" fill="url(#ap-win)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+    </g>
+
+    <!-- Top bar -->
+    <rect x="28" y="26" width="544" height="40" rx="16" fill="url(#ap-header)"/>
+    <rect x="28" y="50" width="544" height="16" fill="url(#ap-header)"/>
+    <!-- Traffic lights -->
+    <circle cx="52" cy="46" r="5.5" fill="#ff5f56"/>
+    <circle cx="68" cy="46" r="5.5" fill="#febc2e"/>
+    <circle cx="84" cy="46" r="5.5" fill="#27c840"/>
+    <!-- URL bar -->
+    <rect x="200" y="39" width="200" height="14" rx="7" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.08)" stroke-width="0.7"/>
+    <rect x="210" y="43" width="70" height="5" rx="2.5" fill="rgba(255,255,255,0.15)"/>
+    <!-- action icons right -->
+    <rect x="490" y="41" width="10" height="10" rx="2" fill="rgba(255,255,255,0.1)"/>
+    <rect x="506" y="41" width="10" height="10" rx="2" fill="rgba(255,255,255,0.1)"/>
+    <rect x="522" y="41" width="10" height="10" rx="2" fill="rgba(255,255,255,0.1)"/>
+    <rect x="550" y="41" width="16" height="10" rx="5" fill="rgba(196,248,42,0.2)" stroke="rgba(196,248,42,0.3)" stroke-width="0.5"/>
+
+    <!-- Sidebar -->
+    <rect x="28" y="66" width="68" height="480" fill="url(#ap-sidebar)"/>
+    <!-- Sidebar logo mark -->
+    <rect x="42" y="78" width="26" height="26" rx="8" fill="rgba(196,248,42,0.15)" stroke="rgba(196,248,42,0.3)" stroke-width="1"/>
+    <rect x="49" y="85" width="12" height="12" rx="3" fill="#c4f82a" opacity="0.7"/>
+    <!-- Nav items -->
+    <g opacity="0.9">
+      <rect x="42" y="118" width="28" height="28" rx="8" fill="rgba(196,248,42,0.18)" stroke="rgba(196,248,42,0.3)" stroke-width="0.8"/>
+      <rect x="50" y="126" width="12" height="2.5" rx="1.5" fill="#c4f82a" opacity="0.8"/>
+      <rect x="50" y="131" width="8" height="2.5" rx="1.5" fill="#c4f82a" opacity="0.6"/>
+      <rect x="50" y="136" width="10" height="2.5" rx="1.5" fill="#c4f82a" opacity="0.5"/>
+    </g>
+    <g opacity="0.5">
+      <rect x="42" y="156" width="28" height="28" rx="8" fill="rgba(255,255,255,0.05)"/>
+      <rect x="50" y="164" width="12" height="2.5" rx="1.5" fill="rgba(255,255,255,0.4)"/>
+      <rect x="50" y="169" width="8" height="2.5" rx="1.5" fill="rgba(255,255,255,0.25)"/>
+      <rect x="50" y="174" width="10" height="2.5" rx="1.5" fill="rgba(255,255,255,0.2)"/>
+    </g>
+    <g opacity="0.45">
+      <rect x="42" y="194" width="28" height="28" rx="8" fill="rgba(255,255,255,0.04)"/>
+      <path d="M 53 205 L 60 205 L 60 214 L 53 214 Z" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M 56 202 L 56 208" stroke="rgba(255,255,255,0.3)" stroke-width="1.5" stroke-linecap="round"/>
+    </g>
+    <g opacity="0.4">
+      <rect x="42" y="232" width="28" height="28" rx="8" fill="rgba(255,255,255,0.04)"/>
+      <circle cx="56" cy="246" r="5" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"/>
+    </g>
+    <g opacity="0.4">
+      <rect x="42" y="270" width="28" height="28" rx="8" fill="rgba(255,255,255,0.04)"/>
+      <rect x="49" y="278" width="14" height="10" rx="2" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"/>
+      <line x1="56" y1="278" x2="56" y2="275" stroke="rgba(255,255,255,0.3)" stroke-width="1.5" stroke-linecap="round"/>
+    </g>
+    <!-- Avatar at bottom of sidebar -->
+    <circle cx="56" cy="512" r="12" fill="url(#ap-violet)" opacity="0.7"/>
+    <circle cx="56" cy="508" r="5" fill="rgba(255,255,255,0.25)"/>
+
+    <!-- Main content area -->
+    <!-- Page title row -->
+    <rect x="106" y="80" width="90" height="8" rx="4" fill="rgba(255,255,255,0.25)"/>
+    <rect x="106" y="93" width="60" height="5" rx="2.5" fill="rgba(255,255,255,0.1)"/>
+    <!-- New article button -->
+    <rect x="462" y="78" width="96" height="28" rx="8" fill="url(#ap-lime)" opacity="0.9"/>
+    <rect x="476" y="87" width="68" height="8" rx="4" fill="rgba(0,0,0,0.35)"/>
+
+    <!-- Stat cards row -->
+    <g transform="translate(106 118)">
+      <!-- Stat 1: Articles -->
+      <rect x="0" y="0" width="106" height="64" rx="10" fill="url(#ap-stat1)" stroke="rgba(196,248,42,0.14)" stroke-width="0.8"/>
+      <rect x="10" y="10" width="7" height="7" rx="2" fill="#c4f82a" opacity="0.7"/>
+      <rect x="10" y="22" width="48" height="7" rx="3.5" fill="rgba(255,255,255,0.22)"/>
+      <rect x="10" y="34" width="28" height="20" rx="4"/>
+      <text x="10" y="50" font-family="-apple-system,system-ui,sans-serif" font-size="16" font-weight="700" fill="#c4f82a" opacity="0.9">142</text>
+      <rect x="10" y="53" width="38" height="4" rx="2" fill="rgba(255,255,255,0.1)"/>
+      <!-- mini sparkline -->
+      <path d="M 70 48 L 78 42 L 86 44 L 94 36 L 102 30" fill="none" stroke="#c4f82a" stroke-width="1.2" stroke-linecap="round" opacity="0.6"/>
+
+      <!-- Stat 2: Rank -->
+      <rect x="116" y="0" width="106" height="64" rx="10" fill="url(#ap-stat2)" stroke="rgba(139,92,246,0.14)" stroke-width="0.8"/>
+      <rect x="126" y="10" width="7" height="7" rx="2" fill="#a78bfa" opacity="0.7"/>
+      <rect x="126" y="22" width="44" height="7" rx="3.5" fill="rgba(255,255,255,0.22)"/>
+      <text x="126" y="50" font-family="-apple-system,system-ui,sans-serif" font-size="16" font-weight="700" fill="#a78bfa" opacity="0.9">#4</text>
+      <rect x="126" y="53" width="38" height="4" rx="2" fill="rgba(255,255,255,0.1)"/>
+      <path d="M 186 48 L 194 44 L 202 38 L 208 30 L 216 24" fill="none" stroke="#8b5cf6" stroke-width="1.2" stroke-linecap="round" opacity="0.6"/>
+
+      <!-- Stat 3: Clicks -->
+      <rect x="232" y="0" width="106" height="64" rx="10" fill="url(#ap-stat3)" stroke="rgba(59,130,246,0.14)" stroke-width="0.8"/>
+      <rect x="242" y="10" width="7" height="7" rx="2" fill="#60a5fa" opacity="0.7"/>
+      <rect x="242" y="22" width="52" height="7" rx="3.5" fill="rgba(255,255,255,0.22)"/>
+      <text x="242" y="50" font-family="-apple-system,system-ui,sans-serif" font-size="16" font-weight="700" fill="#60a5fa" opacity="0.9">8.4k</text>
+      <rect x="242" y="53" width="38" height="4" rx="2" fill="rgba(255,255,255,0.1)"/>
+      <path d="M 302 48 L 310 44 L 318 40 L 326 34 L 334 26" fill="none" stroke="#3b82f6" stroke-width="1.2" stroke-linecap="round" opacity="0.6"/>
+
+      <!-- Stat 4: Score -->
+      <rect x="348" y="0" width="106" height="64" rx="10" fill="url(#ap-stat1)" stroke="rgba(245,158,11,0.14)" stroke-width="0.8"/>
+      <rect x="358" y="10" width="7" height="7" rx="2" fill="#fbbf24" opacity="0.65"/>
+      <rect x="358" y="22" width="40" height="7" rx="3.5" fill="rgba(255,255,255,0.22)"/>
+      <text x="358" y="50" font-family="-apple-system,system-ui,sans-serif" font-size="16" font-weight="700" fill="#fbbf24" opacity="0.9">87/100</text>
+      <rect x="358" y="53" width="38" height="4" rx="2" fill="rgba(255,255,255,0.1)"/>
+    </g>
+
+    <!-- Article list panel -->
+    <rect x="106" y="208" width="300" height="290" rx="12" fill="rgba(255,255,255,0.025)" stroke="rgba(255,255,255,0.07)" stroke-width="0.8"/>
+    <!-- panel header -->
+    <rect x="120" y="221" width="80" height="6" rx="3" fill="rgba(255,255,255,0.22)"/>
+    <rect x="120" y="231" width="50" height="4" rx="2" fill="rgba(255,255,255,0.1)"/>
+    <rect x="362" y="218" width="32" height="18" rx="6" fill="rgba(196,248,42,0.12)" stroke="rgba(196,248,42,0.2)"/>
+    <rect x="368" y="223" width="20" height="8" rx="4" fill="#c4f82a" opacity="0.35"/>
+    <!-- article rows -->
+    <g transform="translate(120 252)">
+      <!-- Row 1 active -->
+      <rect x="-4" y="0" width="278" height="44" rx="8" fill="rgba(196,248,42,0.06)" stroke="rgba(196,248,42,0.14)" stroke-width="0.7"/>
+      <rect x="6" y="8" width="3" height="28" rx="1.5" fill="#c4f82a"/>
+      <rect x="16" y="8" width="160" height="6" rx="3" fill="rgba(255,255,255,0.28)"/>
+      <rect x="16" y="19" width="110" height="5" rx="2.5" fill="rgba(255,255,255,0.12)"/>
+      <rect x="16" y="28" width="80" height="4" rx="2" fill="rgba(255,255,255,0.07)"/>
+      <rect x="216" y="8" width="48" height="16" rx="8" fill="rgba(34,197,94,0.18)" stroke="rgba(34,197,94,0.25)" stroke-width="0.6"/>
+      <rect x="221" y="13" width="38" height="5" rx="2.5" fill="#4ade80" opacity="0.65"/>
+      <!-- Row 2 -->
+      <rect x="-4" y="52" width="278" height="44" rx="8" fill="rgba(255,255,255,0.02)"/>
+      <rect x="6" y="60" width="3" height="28" rx="1.5" fill="#8b5cf6" opacity="0.7"/>
+      <rect x="16" y="60" width="140" height="6" rx="3" fill="rgba(255,255,255,0.18)"/>
+      <rect x="16" y="71" width="100" height="5" rx="2.5" fill="rgba(255,255,255,0.09)"/>
+      <rect x="16" y="80" width="70" height="4" rx="2" fill="rgba(255,255,255,0.05)"/>
+      <rect x="216" y="60" width="48" height="16" rx="8" fill="rgba(245,158,11,0.15)" stroke="rgba(245,158,11,0.22)" stroke-width="0.6"/>
+      <rect x="221" y="65" width="38" height="5" rx="2.5" fill="#fbbf24" opacity="0.55"/>
+      <!-- Row 3 -->
+      <rect x="-4" y="104" width="278" height="44" rx="8" fill="rgba(255,255,255,0.015)"/>
+      <rect x="6" y="112" width="3" height="28" rx="1.5" fill="#3b82f6" opacity="0.65"/>
+      <rect x="16" y="112" width="150" height="6" rx="3" fill="rgba(255,255,255,0.14)"/>
+      <rect x="16" y="123" width="95" height="5" rx="2.5" fill="rgba(255,255,255,0.07)"/>
+      <rect x="16" y="132" width="65" height="4" rx="2" fill="rgba(255,255,255,0.04)"/>
+      <rect x="216" y="112" width="48" height="16" rx="8" fill="rgba(34,197,94,0.15)" stroke="rgba(34,197,94,0.2)" stroke-width="0.6"/>
+      <rect x="221" y="117" width="38" height="5" rx="2.5" fill="#4ade80" opacity="0.5"/>
+      <!-- Row 4 -->
+      <rect x="-4" y="156" width="278" height="44" rx="8" fill="rgba(255,255,255,0.012)"/>
+      <rect x="6" y="164" width="3" height="28" rx="1.5" fill="#c4f82a" opacity="0.5"/>
+      <rect x="16" y="164" width="130" height="6" rx="3" fill="rgba(255,255,255,0.11)"/>
+      <rect x="16" y="175" width="85" height="5" rx="2.5" fill="rgba(255,255,255,0.06)"/>
+      <rect x="218" y="162" width="48" height="16" rx="8" fill="rgba(139,92,246,0.12)"/>
+      <rect x="223" y="167" width="38" height="5" rx="2.5" fill="#a78bfa" opacity="0.45"/>
+      <!-- Row 5 -->
+      <rect x="-4" y="206" width="278" height="44" rx="8" fill="rgba(255,255,255,0.01)"/>
+      <rect x="6" y="214" width="3" height="28" rx="1.5" fill="#c4f82a" opacity="0.3"/>
+      <rect x="16" y="214" width="120" height="6" rx="3" fill="rgba(255,255,255,0.08)"/>
+      <rect x="16" y="225" width="78" height="5" rx="2.5" fill="rgba(255,255,255,0.04)"/>
+      <rect x="218" y="212" width="48" height="16" rx="8" fill="rgba(255,255,255,0.05)"/>
+      <rect x="223" y="217" width="38" height="5" rx="2.5" fill="rgba(255,255,255,0.2)"/>
+    </g>
+
+    <!-- Analytics panel -->
+    <rect x="416" y="208" width="156" height="290" rx="12" fill="rgba(255,255,255,0.022)" stroke="rgba(255,255,255,0.055)" stroke-width="0.8"/>
+    <rect x="430" y="221" width="64" height="6" rx="3" fill="rgba(255,255,255,0.2)"/>
+    <rect x="430" y="231" width="44" height="4" rx="2" fill="rgba(255,255,255,0.1)"/>
+    <!-- Chart area fill -->
+    <g transform="translate(418 252)" clip-path="url(#ap-chart-clip)">
+      <path d="M 0 80 L 0 56 C 10 40, 26 60, 36 44 C 46 28, 60 36, 72 22 C 82 10, 100 16, 112 8 C 124 0, 140 4, 152 2 L 152 80 Z" fill="url(#ap-chart-area)"/>
+      <path d="M 0 56 C 10 40, 26 60, 36 44 C 46 28, 60 36, 72 22 C 82 10, 100 16, 112 8 C 124 0, 140 4, 152 2" fill="none" stroke="#c4f82a" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M 0 68 C 14 62, 30 70, 44 60 C 58 50, 76 54, 92 46 C 108 38, 128 42, 152 36" fill="none" stroke="#8b5cf6" stroke-width="1.2" stroke-dasharray="3 5" stroke-linecap="round" opacity="0.5"/>
+    </g>
+    <!-- Keyword pills -->
+    <g transform="translate(430 348)">
+      <rect x="0" y="0" width="50" height="16" rx="8" fill="rgba(196,248,42,0.14)" stroke="rgba(196,248,42,0.2)" stroke-width="0.5"/>
+      <rect x="4" y="5" width="42" height="5" rx="2.5" fill="#c4f82a" opacity="0.45"/>
+      <rect x="56" y="0" width="40" height="16" rx="8" fill="rgba(139,92,246,0.12)" stroke="rgba(139,92,246,0.18)" stroke-width="0.5"/>
+      <rect x="60" y="5" width="32" height="5" rx="2.5" fill="#a78bfa" opacity="0.45"/>
+    </g>
+    <g transform="translate(430 372)">
+      <rect x="0" y="0" width="44" height="16" rx="8" fill="rgba(59,130,246,0.12)"/>
+      <rect x="4" y="5" width="36" height="5" rx="2.5" fill="#60a5fa" opacity="0.4"/>
+      <rect x="50" y="0" width="52" height="16" rx="8" fill="rgba(255,255,255,0.05)"/>
+      <rect x="54" y="5" width="44" height="5" rx="2.5" fill="rgba(255,255,255,0.2)"/>
+    </g>
+    <!-- Workflow pills -->
+    <g transform="translate(430 406)">
+      <rect x="0" y="0" width="128" height="22" rx="6" fill="rgba(196,248,42,0.08)" stroke="rgba(196,248,42,0.15)" stroke-width="0.6"/>
+      <circle cx="12" cy="11" r="4" fill="#c4f82a" opacity="0.6"/>
+      <rect x="22" y="6" width="74" height="5" rx="2.5" fill="rgba(255,255,255,0.2)"/>
+      <rect x="22" y="14" width="50" height="4" rx="2" fill="rgba(255,255,255,0.1)"/>
+    </g>
+    <g transform="translate(430 434)">
+      <rect x="0" y="0" width="128" height="22" rx="6" fill="rgba(139,92,246,0.07)" stroke="rgba(139,92,246,0.12)" stroke-width="0.6"/>
+      <circle cx="12" cy="11" r="4" fill="#8b5cf6" opacity="0.55"/>
+      <rect x="22" y="6" width="60" height="5" rx="2.5" fill="rgba(255,255,255,0.16)"/>
+      <rect x="22" y="14" width="44" height="4" rx="2" fill="rgba(255,255,255,0.08)"/>
+    </g>
+    <g transform="translate(430 462)">
+      <rect x="0" y="0" width="128" height="22" rx="6" fill="rgba(59,130,246,0.07)"/>
+      <circle cx="12" cy="11" r="4" fill="#3b82f6" opacity="0.5"/>
+      <rect x="22" y="6" width="68" height="5" rx="2.5" fill="rgba(255,255,255,0.12)"/>
+      <rect x="22" y="14" width="48" height="4" rx="2" fill="rgba(255,255,255,0.07)"/>
+    </g>
+
+    <!-- Bottom status bar -->
+    <rect x="28" y="526" width="544" height="20" rx="10" fill="rgba(255,255,255,0.03)"/>
+    <rect x="28" y="526" width="544" height="8" rx="0" fill="rgba(255,255,255,0.02)"/>
+    <circle cx="46" cy="536" r="3" fill="#c4f82a" opacity="0.5"/>
+    <rect x="56" y="533" width="60" height="5" rx="2.5" fill="rgba(255,255,255,0.12)"/>
+    <rect x="490" y="533" width="60" height="5" rx="2.5" fill="rgba(255,255,255,0.08)"/>
+
+    <!-- Glow overlay on window edge -->
+    <ellipse cx="300" cy="300" rx="220" ry="200" fill="#c4f82a" opacity="0.025" filter="url(#ap-glow-md)"/>
+
+    <!-- Grain -->
+    <rect width="600" height="580" fill="transparent" filter="url(#ap-noise)" opacity="0.38"/>
+  </g>
+</svg>

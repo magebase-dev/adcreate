@@ -1,0 +1,27 @@
+name = "autopublishai-edge"
+main = "src/index.ts"
+compatibility_date = "2026-03-25"
+workers_dev = false
+
+[[routes]]
+pattern = "autopublishai.com/*"
+zone_name = "autopublishai.com"
+
+[[routes]]
+pattern = "www.autopublishai.com/*"
+zone_name = "autopublishai.com"
+
+[[routes]]
+pattern = "*.autopublishai.com/*"
+zone_name = "autopublishai.com"
+
+[[r2_buckets]]
+binding = "ASSETS"
+bucket_name = "autopublishai-assets"
+
+[vars]
+PRIMARY_HOST = "autopublishai.com"
+ORIGIN_URL = "https://autopublishai.fly.dev"
+STATIC_PREFIX = "/cdn/"
+DYNAMIC_CACHE_SECONDS = "120"
+STATIC_CACHE_SECONDS = "86400"

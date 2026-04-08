@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none" role="img" aria-label="AutoPublish AI: 90-day keyword ranking chart, publishing queue, and multi-site dashboard">
+  <defs>
+    <linearGradient id="rank-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.01"/>
+    </linearGradient>
+    <radialGradient id="amb1" cx="18%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#6246EA" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#6246EA" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="amb2" cx="86%" cy="84%" r="48%">
+      <stop offset="0%" stop-color="#c4f82a" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#c4f82a" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" x="0" y="0" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.8" fill="rgba(255,255,255,0.06)"/>
+    </pattern>
+    <clipPath id="chart-clip">
+      <rect x="50" y="88" width="340" height="164"/>
+    </clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect width="640" height="420" fill="#030a14"/>
+  <rect width="640" height="420" fill="url(#amb1)"/>
+  <rect width="640" height="420" fill="url(#amb2)"/>
+  <rect width="640" height="420" fill="url(#dots)"/>
+
+  <!-- ─── Header bar ───────────────────────────────────────────────────── -->
+  <rect width="640" height="50" fill="rgba(255,255,255,0.025)"/>
+  <line x1="0" y1="50" x2="640" y2="50" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+  <circle cx="20" cy="25" r="5" fill="#ff5f57"/>
+  <circle cx="36" cy="25" r="5" fill="#ffbd2e"/>
+  <circle cx="52" cy="25" r="5" fill="#28c840"/>
+  <rect x="74" y="14" width="300" height="22" rx="11" fill="rgba(255,255,255,0.06)"/>
+  <text x="224" y="29" text-anchor="middle" font-family="ui-monospace,monospace" font-size="10" fill="rgba(255,255,255,0.35)">blog.agencyname.io — AutoPublish AI</text>
+  <rect x="550" y="14" width="78" height="22" rx="11" fill="rgba(196,248,42,0.12)" stroke="rgba(196,248,42,0.22)" stroke-width="1"/>
+  <circle cx="564" cy="25" r="4" fill="#22c55e"/>
+  <text x="573" y="29" font-family="Space Grotesk,system-ui,sans-serif" font-size="10" font-weight="600" fill="#c4f82a">8 sites ↑</text>
+
+  <!-- ─── LEFT: Ranking chart ──────────────────────────────────────────── -->
+  <text x="18" y="70" font-family="ui-monospace,monospace" font-size="9" font-weight="700" fill="rgba(255,255,255,0.28)" letter-spacing="0.12em">KEYWORD RANKINGS · 90 DAYS</text>
+  <rect x="18" y="76" width="378" height="170" rx="12" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+
+  <!-- grid lines (at ranks #1, #5, #10, #20, #35, #50) -->
+  <line x1="50" y1="95"  x2="390" y2="95"  stroke="rgba(255,255,255,0.06)" stroke-width="1" stroke-dasharray="3 5"/>
+  <line x1="50" y1="120" x2="390" y2="120" stroke="rgba(255,255,255,0.06)" stroke-width="1" stroke-dasharray="3 5"/>
+  <line x1="50" y1="145" x2="390" y2="145" stroke="rgba(255,255,255,0.06)" stroke-width="1" stroke-dasharray="3 5"/>
+  <line x1="50" y1="170" x2="390" y2="170" stroke="rgba(255,255,255,0.06)" stroke-width="1" stroke-dasharray="3 5"/>
+  <line x1="50" y1="195" x2="390" y2="195" stroke="rgba(255,255,255,0.06)" stroke-width="1" stroke-dasharray="3 5"/>
+  <line x1="50" y1="220" x2="390" y2="220" stroke="rgba(255,255,255,0.06)" stroke-width="1" stroke-dasharray="3 5"/>
+
+  <text x="45" y="99"  text-anchor="end" font-family="ui-monospace,monospace" font-size="8" fill="rgba(255,255,255,0.25)">#1</text>
+  <text x="45" y="124" text-anchor="end" font-family="ui-monospace,monospace" font-size="8" fill="rgba(255,255,255,0.25)">#5</text>
+  <text x="45" y="149" text-anchor="end" font-family="ui-monospace,monospace" font-size="8" fill="rgba(255,255,255,0.25)">#10</text>
+  <text x="45" y="174" text-anchor="end" font-family="ui-monospace,monospace" font-size="8" fill="rgba(255,255,255,0.25)">#20</text>
+  <text x="45" y="199" text-anchor="end" font-family="ui-monospace,monospace" font-size="8" fill="rgba(255,255,255,0.25)">#35</text>
+  <text x="45" y="224" text-anchor="end" font-family="ui-monospace,monospace" font-size="8" fill="rgba(255,255,255,0.25)">#50</text>
+
+  <!-- x-axis labels -->
+  <text x="62"  y="254" font-family="ui-monospace,monospace" font-size="8" fill="rgba(255,255,255,0.2)">Jan</text>
+  <text x="143" y="254" font-family="ui-monospace,monospace" font-size="8" fill="rgba(255,255,255,0.2)">Feb</text>
+  <text x="223" y="254" font-family="ui-monospace,monospace" font-size="8" fill="rgba(255,255,255,0.2)">Mar</text>
+  <text x="302" y="254" font-family="ui-monospace,monospace" font-size="8" fill="rgba(255,255,255,0.2)">Apr</text>
+  <text x="363" y="254" font-family="ui-monospace,monospace" font-size="8" fill="rgba(255,255,255,0.18)">Now</text>
+
+  <!-- chart fill + line (rank 48 → rank 2) -->
+  <g clip-path="url(#chart-clip)">
+    <path d="M 62 219 C 80 216 96 213 112 209 C 128 204 143 197 158 189 C 172 181 184 171 197 160 C 209 149 220 138 232 128 C 244 118 255 111 267 106 C 280 101 291 98 304 96 C 316 95 327 95 338 95 C 350 95 360 95 372 95 L 372 248 L 62 248 Z" fill="url(#rank-fill)"/>
+    <path d="M 62 219 C 80 216 96 213 112 209 C 128 204 143 197 158 189 C 172 181 184 171 197 160 C 209 149 220 138 232 128 C 244 118 255 111 267 106 C 280 101 291 98 304 96 C 316 95 327 95 338 95 C 350 95 360 95 372 95" fill="none" stroke="#8b5cf6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- endpoint glow + badge -->
+  <circle cx="372" cy="95" r="10" fill="rgba(196,248,42,0.16)"/>
+  <circle cx="372" cy="95" r="5"  fill="#c4f82a"/>
+  <rect x="378" y="82" width="38" height="18" rx="9" fill="#c4f82a"/>
+  <text x="397" y="95" text-anchor="middle" font-family="Space Grotesk,system-ui,sans-serif" font-size="10" font-weight="800" fill="#111111">#2</text>
+
+  <!-- ─── KPI row ───────────────────────────────────────────────────────── -->
+  <rect x="18"  y="266" width="118" height="66" rx="12" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+  <text x="30"  y="286" font-family="ui-monospace,monospace" font-size="8" fill="rgba(255,255,255,0.28)" letter-spacing="0.06em">ARTICLES/MO</text>
+  <text x="30"  y="311" font-family="Space Grotesk,system-ui,sans-serif" font-size="24" font-weight="800" fill="#c4f82a" letter-spacing="-0.04em">847</text>
+  <text x="30"  y="325" font-family="system-ui,sans-serif" font-size="9" fill="#22c55e">↑ +312 this month</text>
+
+  <rect x="146" y="266" width="118" height="66" rx="12" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+  <text x="158" y="286" font-family="ui-monospace,monospace" font-size="8" fill="rgba(255,255,255,0.28)" letter-spacing="0.06em">AVG RANK</text>
+  <text x="158" y="311" font-family="Space Grotesk,system-ui,sans-serif" font-size="24" font-weight="800" fill="#ffffff" letter-spacing="-0.04em">#3.2</text>
+  <text x="158" y="325" font-family="system-ui,sans-serif" font-size="9" fill="#22c55e">↑ was #18.6</text>
+
+  <rect x="274" y="266" width="122" height="66" rx="12" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+  <text x="286" y="286" font-family="ui-monospace,monospace" font-size="8" fill="rgba(255,255,255,0.28)" letter-spacing="0.06em">ORGANIC/MO</text>
+  <text x="286" y="311" font-family="Space Grotesk,system-ui,sans-serif" font-size="24" font-weight="800" fill="#3b82f6" letter-spacing="-0.04em">24k</text>
+  <text x="286" y="325" font-family="system-ui,sans-serif" font-size="9" fill="#22c55e">↑ +8.4k visitors</text>
+
+  <!-- ─── RIGHT: Publish queue ─────────────────────────────────────────── -->
+  <text x="413" y="70" font-family="ui-monospace,monospace" font-size="9" font-weight="700" fill="rgba(255,255,255,0.28)" letter-spacing="0.12em">PUBLISHING QUEUE</text>
+
+  <!-- Item 1: Published -->
+  <rect x="413" y="76" width="211" height="64" rx="12" fill="rgba(255,255,255,0.025)" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+  <rect x="413" y="76" width="4"   height="64" rx="2" fill="#22c55e"/>
+  <text x="429" y="98"  font-family="Space Grotesk,system-ui,sans-serif" font-size="11.5" font-weight="600" fill="rgba(255,255,255,0.88)" letter-spacing="-0.02em">Agency Blog Audit</text>
+  <text x="429" y="115" font-family="system-ui,sans-serif" font-size="10" fill="rgba(255,255,255,0.38)">SEO guide · 2,100 words</text>
+  <rect x="516" y="83" width="96" height="18" rx="9" fill="rgba(34,197,94,0.15)"/>
+  <circle cx="527" cy="92" r="3.5" fill="#22c55e"/>
+  <text x="533" y="96" font-family="system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#22c55e">Published ✓</text>
+
+  <!-- Item 2: Drafting -->
+  <rect x="413" y="150" width="211" height="64" rx="12" fill="rgba(255,255,255,0.025)" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+  <rect x="413" y="150" width="4"   height="64" rx="2" fill="#8b5cf6"/>
+  <text x="429" y="172" font-family="Space Grotesk,system-ui,sans-serif" font-size="11.5" font-weight="600" fill="rgba(255,255,255,0.88)" letter-spacing="-0.02em">E-com SEO in 2026</text>
+  <text x="429" y="189" font-family="system-ui,sans-serif" font-size="10" fill="rgba(255,255,255,0.38)">AI draft · 1,840 words</text>
+  <rect x="516" y="157" width="96" height="18" rx="9" fill="rgba(139,92,246,0.18)"/>
+  <text x="564" y="171" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#a78bfa">Drafting…</text>
+
+  <!-- Item 3: Scheduled -->
+  <rect x="413" y="224" width="211" height="64" rx="12" fill="rgba(255,255,255,0.025)" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+  <rect x="413" y="224" width="4"   height="64" rx="2" fill="#3b82f6"/>
+  <text x="429" y="246" font-family="Space Grotesk,system-ui,sans-serif" font-size="11.5" font-weight="600" fill="rgba(255,255,255,0.88)" letter-spacing="-0.02em">Shopify SEO Guide</text>
+  <text x="429" y="263" font-family="system-ui,sans-serif" font-size="10" fill="rgba(255,255,255,0.38)">Scheduled · Tomorrow</text>
+  <rect x="516" y="231" width="96" height="18" rx="9" fill="rgba(59,130,246,0.14)"/>
+  <text x="564" y="245" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#60a5fa">Scheduled</text>
+
+  <!-- Item 4: Research (dimmed) -->
+  <rect x="413" y="298" width="211" height="50" rx="12" fill="rgba(255,255,255,0.015)" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+  <rect x="413" y="298" width="4"   height="50" rx="2" fill="rgba(245,158,11,0.65)"/>
+  <text x="429" y="320" font-family="Space Grotesk,system-ui,sans-serif" font-size="11.5" font-weight="600" fill="rgba(255,255,255,0.45)" letter-spacing="-0.02em">Google Ads for SaaS</text>
+  <text x="429" y="337" font-family="system-ui,sans-serif" font-size="10" fill="rgba(255,255,255,0.22)">Researching · 6 keywords</text>
+
+  <!-- ─── Site selector (bottom) ───────────────────────────────────────── -->
+  <line x1="18" y1="346" x2="395" y2="346" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+  <text x="18" y="363" font-family="ui-monospace,monospace" font-size="8.5" fill="rgba(255,255,255,0.24)" letter-spacing="0.1em">CONNECTED SITES</text>
+
+  <rect x="18"  y="371" width="98" height="28" rx="14" fill="rgba(196,248,42,0.12)" stroke="rgba(196,248,42,0.28)" stroke-width="1"/>
+  <circle cx="33" cy="385" r="4"  fill="#22c55e"/>
+  <text x="42"  y="389" font-family="Space Grotesk,system-ui,sans-serif" font-size="10" font-weight="600" fill="#d4ff46">agency.io</text>
+
+  <rect x="126" y="371" width="90" height="28" rx="14" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+  <text x="171" y="389" text-anchor="middle" font-family="Space Grotesk,system-ui,sans-serif" font-size="10" fill="rgba(255,255,255,0.42)">client-a.co</text>
+
+  <rect x="226" y="371" width="76" height="28" rx="14" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+  <text x="264" y="389" text-anchor="middle" font-family="Space Grotesk,system-ui,sans-serif" font-size="10" fill="rgba(255,255,255,0.42)">shop-b.io</text>
+
+  <rect x="312" y="371" width="70" height="28" rx="14" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+  <text x="347" y="389" text-anchor="middle" font-family="Space Grotesk,system-ui,sans-serif" font-size="10" fill="rgba(255,255,255,0.42)">saas.dev</text>
+
+  <rect x="392" y="371" width="62" height="28" rx="14" fill="rgba(255,255,255,0.06)"/>
+  <text x="423" y="389" text-anchor="middle" font-family="Space Grotesk,system-ui,sans-serif" font-size="10" font-weight="600" fill="rgba(255,255,255,0.35)">+4 more</text>
+</svg>

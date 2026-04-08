@@ -1,0 +1,37 @@
+import { ImageResponse } from "@takumi-rs/image-response";
+import { generate as DefaultImage } from "fumadocs-ui/og/takumi";
+import { notFound } from "next/navigation";
+
+import { getPageImage, source } from "@/lib/source";
+
+export const revalidate = false;
+
+export async function GET(
+  _req: Request,
+  { params }: { params: Promise<{ lang: string; slug: string[] }> },
+) {
+  const { lang, slug } = await params;
+  const page = source.getPage(slug.slice(0, -1), lang);
+
+  if (!page) notFound();
+
+  return new ImageResponse(
+    <DefaultImage
+      title={page.data.title}
+      description={page.data.description}
+      site="AutoPublish AI Help Center"
+    />,
+    {
+      width: 1200,
+      height: 630,
+      format: "webp",
+    },
+  );
+}
+
+export function generateStaticParams() {
+  return source.getPages().map((page) => ({
+    lang: page.locale,
+    slug: getPageImage(page).segments,
+  }));
+}

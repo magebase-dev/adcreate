@@ -1,0 +1,64 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "phx-server",
+			"type": "shell",
+			"command": "mix",
+			"args": [
+				"phx.server"
+			],
+			"isBackground": true,
+			"group": "build"
+		},
+		{
+			"label": "phx-server-pinned",
+			"type": "shell",
+			"command": "ERL_LIBS=/tmp/autopublishai-otp-headers MIX_BUILD_ROOT=/tmp/autopublishai-mix-build-1173 mise exec elixir@1.17.3-otp-25 -- mix phx.server",
+			"isBackground": true,
+			"group": "build"
+		},
+		{
+			"label": "phx-server-http",
+			"type": "shell",
+			"command": "ERL_LIBS=/tmp/autopublishai-otp-headers MIX_BUILD_ROOT=/tmp/autopublishai-mix-build-1173 mise exec elixir@1.17.3-otp-25 -- mix phx.server",
+			"isBackground": true,
+			"group": "build"
+		},
+		{
+			"label": "phx-server-fixed",
+			"type": "shell",
+			"command": "ERL_LIBS=/tmp/autopublishai-otp-headers MIX_BUILD_ROOT=/tmp/autopublishai-mix-build-1173 mise exec elixir@1.17.3-otp-25 -- mix phx.server",
+			"isBackground": true,
+			"group": "build"
+		},
+		{
+			"label": "phx-server-final",
+			"type": "shell",
+			"command": "ERL_LIBS=/tmp/autopublishai-otp-headers MIX_BUILD_ROOT=/tmp/autopublishai-mix-build-1173 mise exec elixir@1.17.3-otp-25 -- mix phx.server",
+			"isBackground": true,
+			"group": "build"
+		},
+		{
+			"label": "knowledge-center-start",
+			"type": "shell",
+			"command": "cd infra/cloudflare/knowledge-center && npm run dev -- --port 4100",
+			"isBackground": true,
+			"group": "build"
+		},
+		{
+			"label": "knowledge-center-preview",
+			"type": "shell",
+			"command": "cd infra/cloudflare/knowledge-center && npm run preview",
+			"isBackground": true,
+			"group": "build"
+		},
+		{
+			"label": "knowledge-center-next-start",
+			"type": "shell",
+			"command": "cd infra/cloudflare/knowledge-center && npx next start -p 4100",
+			"isBackground": true,
+			"group": "build"
+		}
+	]
+}

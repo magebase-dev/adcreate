@@ -1,0 +1,18 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "can't be blank"
+msgstr "no puede estar en blanco"
+
+msgid "does not match confirmation"
+msgstr "no coincide con la confirmacion"
+
+msgid "must be a valid email address"
+msgstr "debe ser un correo electronico valido"
+
+msgid "should be at least %{count} character(s)"
+msgid_plural "should be at least %{count} character(s)"
+msgstr[0] "debe tener al menos %{count} caracter"
+msgstr[1] "debe tener al menos %{count} caracteres"

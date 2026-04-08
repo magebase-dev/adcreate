@@ -1,0 +1,55 @@
+name: Cloudflare Bootstrap
+
+'on':
+  workflow_dispatch:
+    inputs:
+      r2_bucket:
+        description: R2 bucket name to create
+        required: true
+        default: autopublishai-assets
+      root_cname_target:
+        description: Fly hostname for the apex CNAME record
+        required: true
+        default: autopublishai.fly.dev
+
+jobs:
+  bootstrap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6.0.2
+
+      - name: Setup Node
+        uses: actions/setup-node@v6.3.0
+        with:
+          node-version: 22
+
+      - name: Ensure R2 bucket exists
+        run: |
+          set -eu
+
+          if npx --yes wrangler@4.78.0 r2 bucket info ${{ inputs.r2_bucket }} >/dev/null 2>&1; then
+            exit 0
+          fi
+
+          npx --yes wrangler@4.78.0 r2 bucket create ${{ inputs.r2_bucket }}
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+
+      - name: Verify Cloudflare auth
+        run: npx --yes wrangler@4.78.0 whoami
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+
+      - name: Ensure Cloudflare DNS records
+        run: node scripts/cloudflare/ensure_dns_records.mjs
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ZONE_ID: ${{ secrets.CLOUDFLARE_ZONE_ID }}
+          CLOUDFLARE_DOMAIN: autopublishai.com
+          CLOUDFLARE_ROOT_CNAME_TARGET: ${{ inputs.root_cname_target }}
+          CLOUDFLARE_VALIDATE_ZONE: "true"
+          CLOUDFLARE_DNS_MAX_CREATE_ATTEMPTS: "8"
+          CLOUDFLARE_ENABLE_WILDCARD_RECORD: "true"

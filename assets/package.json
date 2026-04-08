@@ -1,0 +1,43 @@
+{
+  "name": "autopublish_ai_assets",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --strictPort",
+    "build": "vite build",
+    "emails:render": "node ../scripts/emails/render-svelte-email.cjs"
+  },
+  "dependencies": {
+    "@lucide/svelte": "^1.7.0",
+    "@sveltejs/vite-plugin-svelte": "^5.1.1",
+    "@tiptap/core": "^3.7.4",
+    "@tiptap/extension-image": "^3.7.4",
+    "@tiptap/extension-link": "^3.7.4",
+    "@tiptap/extension-placeholder": "^3.7.4",
+    "@tiptap/extension-table-of-contents": "^3.21.0",
+    "@tiptap/pm": "^3.7.4",
+    "@tiptap/starter-kit": "^3.7.4",
+    "country-flag-icons": "^1.6.15",
+    "edra": "^2.4.1",
+    "instantsearch.js": "^4.93.0",
+    "live_svelte": "file:./vendor/live_svelte",
+    "phoenix": "^1.8.0",
+    "phoenix_html": "file:../vendor/deps/phoenix_html",
+    "phoenix_live_view": "^1.1.28",
+    "svelte": "^5.0.0",
+    "svelte-email": "^0.0.4",
+    "svelte-sonner": "^1.1.0",
+    "turndown": "^7.2.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/typography": "^0.5.19",
+    "autoprefixer": "^10.4.21",
+    "lefthook": "^2.1.4",
+    "postcss": "^8.5.8",
+    "prettier": "^3.8.1",
+    "prettier-plugin-svelte": "^3.5.1",
+    "tailwindcss": "^3.4.17",
+    "vite": "^6.0.0",
+    "vite-plugin-pwa": "^1.2.0"
+  }
+}

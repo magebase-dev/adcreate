@@ -1,0 +1,198 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" aria-hidden="true" focusable="false">
+  <defs>
+    <filter id="av-noise" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.68" numOctaves="4" seed="17" stitchTiles="stitch" result="n"/>
+      <feColorMatrix type="saturate" values="0" in="n" result="g"/>
+      <feBlend in="SourceGraphic" in2="g" mode="soft-light" result="b"/>
+      <feComposite in="b" in2="SourceGraphic" operator="in"/>
+    </filter>
+    <filter id="av-glow-xl"><feGaussianBlur stdDeviation="55"/></filter>
+    <filter id="av-glow-lg"><feGaussianBlur stdDeviation="28"/></filter>
+    <filter id="av-glow-md"><feGaussianBlur stdDeviation="14"/></filter>
+    <filter id="av-glow-sm"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="av-shadow"><feDropShadow dx="0" dy="10" stdDeviation="24" flood-color="#000" flood-opacity="0.6"/></filter>
+    <filter id="av-shadow-sm"><feDropShadow dx="0" dy="4" stdDeviation="10" flood-color="#000" flood-opacity="0.4"/></filter>
+    <radialGradient id="av-bg" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#101430"/>
+      <stop offset="55%" stop-color="#090c22"/>
+      <stop offset="100%" stop-color="#060510"/>
+    </radialGradient>
+    <radialGradient id="av-lime-src" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c4f82a" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#c4f82a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="av-violet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="av-lime-g" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#86c70a"/>
+      <stop offset="100%" stop-color="#c4f82a"/>
+    </linearGradient>
+    <linearGradient id="av-card-g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#181b38"/>
+      <stop offset="100%" stop-color="#111226"/>
+    </linearGradient>
+    <linearGradient id="av-gpt-g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a3d2e"/>
+      <stop offset="100%" stop-color="#0f2a1e"/>
+    </linearGradient>
+    <linearGradient id="av-ppx-g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f2f3d"/>
+      <stop offset="100%" stop-color="#0a1e28"/>
+    </linearGradient>
+    <linearGradient id="av-gem-g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1d2e10"/>
+      <stop offset="100%" stop-color="#131e0a"/>
+    </linearGradient>
+    <linearGradient id="av-cld-g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2d1c10"/>
+      <stop offset="100%" stop-color="#1e1208"/>
+    </linearGradient>
+    <linearGradient id="av-bing-g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f1a3d"/>
+      <stop offset="100%" stop-color="#090f28"/>
+    </linearGradient>
+    <marker id="av-arrow-lime" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+      <polygon points="0,0 8,4 0,8" fill="#c4f82a" opacity="0.65"/>
+    </marker>
+    <marker id="av-arrow-in" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+      <polygon points="0,0 8,4 0,8" fill="#8b5cf6" opacity="0.5"/>
+    </marker>
+    <clipPath id="av-clip"><rect width="1200" height="630"/></clipPath>
+  </defs>
+  <g clip-path="url(#av-clip)">
+    <rect width="1200" height="630" fill="url(#av-bg)"/>
+    <ellipse cx="600" cy="315" rx="380" ry="320" fill="url(#av-lime-src)" filter="url(#av-glow-xl)" opacity="0.12"/>
+    <ellipse cx="250" cy="180" rx="280" ry="220" fill="url(#av-violet)" filter="url(#av-glow-xl)" opacity="0.22"/>
+    <ellipse cx="950" cy="460" rx="260" ry="200" fill="url(#av-lime-src)" filter="url(#av-glow-xl)" opacity="0.18"/>
+    <!-- dot grid -->
+    <pattern id="av-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.8" fill="#8b5cf6" opacity="1"/>
+    </pattern>
+    <rect width="1200" height="630" fill="url(#av-dots)" opacity="0.06"/>
+    <!-- Signal wave rings from hub -->
+    <circle cx="600" cy="315" r="130" fill="none" stroke="#c4f82a" stroke-width="1" stroke-dasharray="4 8" opacity="0.16"/>
+    <circle cx="600" cy="315" r="200" fill="none" stroke="#c4f82a" stroke-width="0.7" stroke-dasharray="3 10" opacity="0.1"/>
+    <circle cx="600" cy="315" r="270" fill="none" stroke="#8b5cf6" stroke-width="0.5" stroke-dasharray="2 12" opacity="0.08"/>
+
+    <!-- ══ Connection lines (engine -> hub) ══ -->
+    <!-- ChatGPT top-left ~(210,120) to hub(600,315) -->
+    <line x1="295" y1="147" x2="556" y2="295" stroke="#4ade80" stroke-width="1.2" stroke-dasharray="5 7" marker-end="url(#av-arrow-in)" opacity="0.42"/>
+    <!-- Perplexity left ~(80,310) to hub(600,315) -->
+    <line x1="180" y1="315" x2="514" y2="315" stroke="#22d3ee" stroke-width="1.2" stroke-dasharray="5 7" marker-end="url(#av-arrow-in)" opacity="0.38"/>
+    <!-- Gemini bottom-left ~(200,490) to hub(600,315) -->
+    <line x1="280" y1="467" x2="554" y2="333" stroke="#86efac" stroke-width="1.2" stroke-dasharray="5 7" marker-end="url(#av-arrow-in)" opacity="0.35"/>
+    <!-- Claude top-right ~(910,120) to hub(600,315) -->
+    <line x1="908" y1="147" x2="644" y2="295" stroke="#fb923c" stroke-width="1.2" stroke-dasharray="5 7" marker-end="url(#av-arrow-in)" opacity="0.42"/>
+    <!-- Bing bottom-right ~(940,490) to hub(600,315) -->
+    <line x1="932" y1="467" x2="646" y2="333" stroke="#60a5fa" stroke-width="1.2" stroke-dasharray="5 7" marker-end="url(#av-arrow-in)" opacity="0.38"/>
+
+    <!-- ══ Central hub: Your Brand ══ -->
+    <g transform="translate(600 315)" filter="url(#av-shadow)">
+      <circle r="90" fill="#15183a" stroke="rgba(196,248,42,0.3)" stroke-width="1.5"/>
+      <circle r="75" fill="none" stroke="rgba(196,248,42,0.1)" stroke-width="0.8"/>
+      <circle r="90" fill="#c4f82a" filter="url(#av-glow-sm)" opacity="0.07"/>
+      <!-- Brand icon: stylised 'A' letterform -->
+      <path d="M -14 18 L 0 -18 L 14 18 M -8 6 L 8 6" fill="none" stroke="#c4f82a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+      <rect x="-38" y="26" width="76" height="10" rx="5" fill="rgba(196,248,42,0.15)"/>
+      <rect x="-24" y="28" width="48" height="6" rx="3" fill="#c4f82a" opacity="0.5"/>
+    </g>
+
+    <!-- ══ AI Engine nodes (120×90 rounded cards) ══ -->
+    <!-- ChatGPT: top-left -->
+    <g transform="translate(160 102)" filter="url(#av-shadow-sm)">
+      <rect x="0" y="0" width="140" height="90" rx="16" fill="url(#av-gpt-g)" stroke="rgba(74,222,128,0.25)" stroke-width="1"/>
+      <circle cx="24" cy="24" r="10" fill="rgba(74,222,128,0.25)"/>
+      <circle cx="24" cy="24" r="6" fill="#4ade80" opacity="0.7"/>
+      <rect x="40" y="17" width="60" height="5" rx="2.5" fill="rgba(255,255,255,0.25)"/>
+      <rect x="40" y="26" width="42" height="4" rx="2" fill="rgba(255,255,255,0.12)"/>
+      <rect x="14" y="50" width="112" height="6" rx="3" fill="rgba(74,222,128,0.1)"/>
+      <rect x="14" y="62" width="80" height="5" rx="2.5" fill="rgba(255,255,255,0.1)"/>
+      <rect x="14" y="73" width="60" height="4" rx="2" fill="rgba(255,255,255,0.07)"/>
+      <!-- citation badge -->
+      <text x="106" y="24" font-family="-apple-system,system-ui,sans-serif" font-size="9" font-weight="700" fill="#4ade80" text-anchor="middle" opacity="0.8">cited</text>
+    </g>
+    <!-- Perplexity: left -->
+    <g transform="translate(26 270)" filter="url(#av-shadow-sm)">
+      <rect x="0" y="0" width="140" height="90" rx="16" fill="url(#av-ppx-g)" stroke="rgba(34,211,238,0.22)" stroke-width="1"/>
+      <circle cx="24" cy="24" r="10" fill="rgba(34,211,238,0.2)"/>
+      <circle cx="24" cy="24" r="6" fill="#22d3ee" opacity="0.65"/>
+      <rect x="40" y="17" width="60" height="5" rx="2.5" fill="rgba(255,255,255,0.22)"/>
+      <rect x="40" y="26" width="42" height="4" rx="2" fill="rgba(255,255,255,0.1)"/>
+      <rect x="14" y="50" width="112" height="6" rx="3" fill="rgba(34,211,238,0.1)"/>
+      <rect x="14" y="62" width="80" height="5" rx="2.5" fill="rgba(255,255,255,0.1)"/>
+      <rect x="14" y="73" width="60" height="4" rx="2" fill="rgba(255,255,255,0.07)"/>
+    </g>
+    <!-- Gemini: bottom-left -->
+    <g transform="translate(140 435)" filter="url(#av-shadow-sm)">
+      <rect x="0" y="0" width="140" height="90" rx="16" fill="url(#av-gem-g)" stroke="rgba(134,239,172,0.2)" stroke-width="1"/>
+      <circle cx="24" cy="24" r="10" fill="rgba(134,239,172,0.18)"/>
+      <circle cx="24" cy="24" r="6" fill="#86efac" opacity="0.6"/>
+      <rect x="40" y="17" width="60" height="5" rx="2.5" fill="rgba(255,255,255,0.22)"/>
+      <rect x="40" y="26" width="42" height="4" rx="2" fill="rgba(255,255,255,0.1)"/>
+      <rect x="14" y="50" width="112" height="6" rx="3" fill="rgba(134,239,172,0.09)"/>
+      <rect x="14" y="62" width="80" height="5" rx="2.5" fill="rgba(255,255,255,0.1)"/>
+      <rect x="14" y="73" width="60" height="4" rx="2" fill="rgba(255,255,255,0.07)"/>
+    </g>
+    <!-- Claude: top-right -->
+    <g transform="translate(896 102)" filter="url(#av-shadow-sm)">
+      <rect x="0" y="0" width="140" height="90" rx="16" fill="url(#av-cld-g)" stroke="rgba(251,146,60,0.22)" stroke-width="1"/>
+      <circle cx="24" cy="24" r="10" fill="rgba(251,146,60,0.2)"/>
+      <circle cx="24" cy="24" r="6" fill="#fb923c" opacity="0.7"/>
+      <rect x="40" y="17" width="60" height="5" rx="2.5" fill="rgba(255,255,255,0.22)"/>
+      <rect x="40" y="26" width="42" height="4" rx="2" fill="rgba(255,255,255,0.1)"/>
+      <rect x="14" y="50" width="112" height="6" rx="3" fill="rgba(251,146,60,0.09)"/>
+      <rect x="14" y="62" width="80" height="5" rx="2.5" fill="rgba(255,255,255,0.1)"/>
+      <rect x="14" y="73" width="60" height="4" rx="2" fill="rgba(255,255,255,0.07)"/>
+      <text x="118" y="24" font-family="-apple-system,system-ui,sans-serif" font-size="9" font-weight="700" fill="#fb923c" text-anchor="middle" opacity="0.8">cited</text>
+    </g>
+    <!-- Bing AI: bottom-right -->
+    <g transform="translate(1012 435)" filter="url(#av-shadow-sm)">
+      <rect x="0" y="0" width="140" height="90" rx="16" fill="url(#av-bing-g)" stroke="rgba(96,165,250,0.2)" stroke-width="1"/>
+      <circle cx="24" cy="24" r="10" fill="rgba(96,165,250,0.18)"/>
+      <circle cx="24" cy="24" r="6" fill="#60a5fa" opacity="0.65"/>
+      <rect x="40" y="17" width="60" height="5" rx="2.5" fill="rgba(255,255,255,0.22)"/>
+      <rect x="40" y="26" width="42" height="4" rx="2" fill="rgba(255,255,255,0.1)"/>
+      <rect x="14" y="50" width="112" height="6" rx="3" fill="rgba(96,165,250,0.09)"/>
+      <rect x="14" y="62" width="80" height="5" rx="2.5" fill="rgba(255,255,255,0.1)"/>
+      <rect x="14" y="73" width="60" height="4" rx="2" fill="rgba(255,255,255,0.07)"/>
+    </g>
+
+    <!-- ══ AI Citation result panel (top-center) ══ -->
+    <g transform="translate(430 18)" filter="url(#av-shadow-sm)">
+      <rect x="0" y="0" width="340" height="66" rx="14" fill="rgba(20,22,48,0.92)" stroke="rgba(196,248,42,0.18)" stroke-width="1"/>
+      <rect x="14" y="14" width="8" height="8" rx="2" fill="#c4f82a" opacity="0.8"/>
+      <rect x="28" y="15" width="120" height="5" rx="2.5" fill="rgba(255,255,255,0.2)"/>
+      <rect x="28" y="24" width="80" height="4" rx="2" fill="rgba(255,255,255,0.1)"/>
+      <rect x="14" y="38" width="240" height="5" rx="2.5" fill="rgba(196,248,42,0.12)"/>
+      <rect x="14" y="47" width="160" height="4" rx="2" fill="rgba(255,255,255,0.07)"/>
+      <rect x="280" y="24" width="44" height="18" rx="9" fill="rgba(196,248,42,0.18)" stroke="rgba(196,248,42,0.25)" stroke-width="0.8"/>
+      <text x="302" y="36" font-family="-apple-system,system-ui,sans-serif" font-size="8" font-weight="700" fill="#c4f82a" text-anchor="middle" opacity="0.85">#1</text>
+    </g>
+
+    <!-- ══ Stat badges (bottom row) ══ -->
+    <g transform="translate(80 556)">
+      <rect x="0" y="0" width="148" height="48" rx="12" fill="rgba(196,248,42,0.08)" stroke="rgba(196,248,42,0.18)" stroke-width="0.8"/>
+      <text x="74" y="22" font-family="-apple-system,system-ui,sans-serif" font-size="17" font-weight="800" fill="#c4f82a" text-anchor="middle" opacity="0.85">5 engines</text>
+      <rect x="30" y="32" width="88" height="5" rx="2.5" fill="rgba(255,255,255,0.12)"/>
+    </g>
+    <g transform="translate(272 556)">
+      <rect x="0" y="0" width="148" height="48" rx="12" fill="rgba(139,92,246,0.08)" stroke="rgba(139,92,246,0.18)" stroke-width="0.8"/>
+      <text x="74" y="22" font-family="-apple-system,system-ui,sans-serif" font-size="17" font-weight="800" fill="#a78bfa" text-anchor="middle" opacity="0.85">Real-time</text>
+      <rect x="30" y="32" width="88" height="5" rx="2.5" fill="rgba(255,255,255,0.1)"/>
+    </g>
+    <g transform="translate(786 556)">
+      <rect x="0" y="0" width="148" height="48" rx="12" fill="rgba(59,130,246,0.08)" stroke="rgba(59,130,246,0.18)" stroke-width="0.8"/>
+      <text x="74" y="22" font-family="-apple-system,system-ui,sans-serif" font-size="17" font-weight="800" fill="#60a5fa" text-anchor="middle" opacity="0.85">+380%</text>
+      <rect x="30" y="32" width="88" height="5" rx="2.5" fill="rgba(255,255,255,0.1)"/>
+    </g>
+    <g transform="translate(980 556)">
+      <rect x="0" y="0" width="148" height="48" rx="12" fill="rgba(245,158,11,0.08)" stroke="rgba(245,158,11,0.15)" stroke-width="0.8"/>
+      <text x="74" y="22" font-family="-apple-system,system-ui,sans-serif" font-size="17" font-weight="800" fill="#fbbf24" text-anchor="middle" opacity="0.8">AI visibility</text>
+      <rect x="30" y="32" width="88" height="5" rx="2.5" fill="rgba(255,255,255,0.1)"/>
+    </g>
+
+    <rect width="1200" height="630" fill="transparent" filter="url(#av-noise)" opacity="0.38"/>
+  </g>
+</svg>

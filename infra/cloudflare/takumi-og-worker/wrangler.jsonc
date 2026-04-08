@@ -1,0 +1,29 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "main": ".open-next/worker.js",
+  "name": "autopublishai-takumi-og",
+  "compatibility_date": "2026-03-30",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "workers_dev": false,
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "observability": {
+    "enabled": true
+  },
+  "routes": [
+    {
+      "pattern": "autopublishai.com/og/*",
+      "zone_name": "autopublishai.com"
+    },
+    {
+      "pattern": "www.autopublishai.com/og/*",
+      "zone_name": "autopublishai.com"
+    },
+    {
+      "pattern": "*.autopublishai.com/og/*",
+      "zone_name": "autopublishai.com"
+    }
+  ]
+}

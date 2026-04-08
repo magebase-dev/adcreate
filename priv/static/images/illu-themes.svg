@@ -1,0 +1,107 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Theme gallery illustration</title>
+  <desc id="desc">Abstract illustration showing two managed blog themes, one warm editorial and one dark operations-focused.</desc>
+  <defs>
+    <linearGradient id="bg2" x1="80" y1="58" x2="1112" y2="590" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6F1E8"/>
+      <stop offset="0.56" stop-color="#F3F5FB"/>
+      <stop offset="1" stop-color="#EEF3F9"/>
+    </linearGradient>
+    <radialGradient id="greenGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(228 150) rotate(54.167) scale(298 244)">
+      <stop stop-color="#3D5A45" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#3D5A45" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orangeGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(984 426) rotate(135.824) scale(286 250)">
+      <stop stop-color="#F97316" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#F97316" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow2" x="0" y="0" width="1200" height="630" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="26" stdDeviation="24" flood-color="#111827" flood-opacity="0.16"/>
+    </filter>
+    <filter id="noise2" x="0" y="0" width="1200" height="630" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" seed="13"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 0.05"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="630" rx="40" fill="url(#bg2)"/>
+  <rect width="1200" height="630" rx="40" fill="url(#greenGlow)"/>
+  <rect width="1200" height="630" rx="40" fill="url(#orangeGlow)"/>
+
+  <g opacity="0.08">
+    <circle cx="158" cy="112" r="3" fill="#111827"/>
+    <circle cx="206" cy="112" r="3" fill="#111827"/>
+    <circle cx="254" cy="112" r="3" fill="#111827"/>
+    <circle cx="302" cy="112" r="3" fill="#111827"/>
+    <circle cx="350" cy="112" r="3" fill="#111827"/>
+    <circle cx="398" cy="112" r="3" fill="#111827"/>
+    <circle cx="446" cy="112" r="3" fill="#111827"/>
+    <circle cx="494" cy="112" r="3" fill="#111827"/>
+    <circle cx="542" cy="112" r="3" fill="#111827"/>
+    <circle cx="590" cy="112" r="3" fill="#111827"/>
+    <circle cx="638" cy="112" r="3" fill="#111827"/>
+    <circle cx="686" cy="112" r="3" fill="#111827"/>
+    <circle cx="734" cy="112" r="3" fill="#111827"/>
+    <circle cx="782" cy="112" r="3" fill="#111827"/>
+    <circle cx="830" cy="112" r="3" fill="#111827"/>
+    <circle cx="878" cy="112" r="3" fill="#111827"/>
+    <circle cx="926" cy="112" r="3" fill="#111827"/>
+    <circle cx="974" cy="112" r="3" fill="#111827"/>
+    <circle cx="1022" cy="112" r="3" fill="#111827"/>
+    <circle cx="1070" cy="112" r="3" fill="#111827"/>
+    <circle cx="158" cy="160" r="3" fill="#111827"/>
+    <circle cx="206" cy="160" r="3" fill="#111827"/>
+    <circle cx="254" cy="160" r="3" fill="#111827"/>
+    <circle cx="302" cy="160" r="3" fill="#111827"/>
+    <circle cx="350" cy="160" r="3" fill="#111827"/>
+    <circle cx="398" cy="160" r="3" fill="#111827"/>
+    <circle cx="446" cy="160" r="3" fill="#111827"/>
+    <circle cx="494" cy="160" r="3" fill="#111827"/>
+    <circle cx="542" cy="160" r="3" fill="#111827"/>
+    <circle cx="590" cy="160" r="3" fill="#111827"/>
+  </g>
+
+  <g filter="url(#shadow2)">
+    <g transform="rotate(-5 350 322)">
+      <rect x="122" y="122" width="424" height="392" rx="34" fill="#F8F4ED" stroke="#D7CEC0"/>
+      <rect x="152" y="154" width="156" height="28" rx="14" fill="#E4DDD1"/>
+      <text x="176" y="173" fill="#3D5A45" font-family="Space Mono, monospace" font-size="12" letter-spacing="2">ORGANIC</text>
+      <text x="152" y="235" fill="#2A332D" font-family="Space Grotesk, sans-serif" font-size="38" font-weight="700">Warm editorial layout.</text>
+      <text x="152" y="273" fill="#55625B" font-family="Manrope, sans-serif" font-size="18">For client blogs that need softness, whitespace, and branded storytelling.</text>
+      <rect x="152" y="312" width="364" height="112" rx="26" fill="#ECE7DD"/>
+      <rect x="176" y="336" width="90" height="10" rx="5" fill="#3D5A45" fill-opacity="0.25"/>
+      <rect x="176" y="356" width="206" height="10" rx="5" fill="#3D5A45" fill-opacity="0.2"/>
+      <rect x="176" y="376" width="172" height="10" rx="5" fill="#3D5A45" fill-opacity="0.2"/>
+      <rect x="404" y="332" width="88" height="66" rx="20" fill="#FFFDF8" stroke="#D7CEC0"/>
+      <rect x="156" y="446" width="170" height="42" rx="21" fill="#3D5A45"/>
+      <text x="187" y="472" fill="#F5F7EF" font-family="Space Grotesk, sans-serif" font-size="17" font-weight="700">Verdant Atlas</text>
+    </g>
+
+    <g transform="rotate(6 846 328)">
+      <rect x="650" y="116" width="430" height="404" rx="34" fill="#0F1722" stroke="#233244"/>
+      <rect x="684" y="148" width="150" height="28" rx="14" fill="#1B2634"/>
+      <text x="708" y="167" fill="#F97316" font-family="Space Mono, monospace" font-size="12" letter-spacing="2">HIGHWAY</text>
+      <text x="684" y="228" fill="#F5F9FF" font-family="Space Grotesk, sans-serif" font-size="38" font-weight="700">Dark newsroom layout.</text>
+      <text x="684" y="266" fill="#93A4B9" font-family="Manrope, sans-serif" font-size="18">For teams who want denser feeds, sharper contrast, and an operational feel.</text>
+      <rect x="684" y="308" width="362" height="118" rx="26" fill="#151F2C"/>
+      <rect x="710" y="334" width="224" height="10" rx="5" fill="#33465D"/>
+      <rect x="710" y="356" width="188" height="10" rx="5" fill="#33465D"/>
+      <rect x="710" y="378" width="164" height="10" rx="5" fill="#33465D"/>
+      <rect x="944" y="332" width="78" height="70" rx="20" fill="#F97316"/>
+      <text x="965" y="374" fill="#111827" font-family="Space Grotesk, sans-serif" font-size="26" font-weight="700">12</text>
+      <rect x="684" y="448" width="184" height="42" rx="21" fill="#F97316"/>
+      <text x="720" y="474" fill="#111827" font-family="Space Grotesk, sans-serif" font-size="17" font-weight="700">Signal Ledger</text>
+    </g>
+  </g>
+
+  <g opacity="0.2">
+    <text x="170" y="564" fill="#111827" font-family="Space Mono, monospace" font-size="14">editorial calm</text>
+    <text x="924" y="564" fill="#111827" font-family="Space Mono, monospace" font-size="14">ops signal</text>
+    <text x="534" y="90" fill="#111827" font-family="Space Mono, monospace" font-size="14">view demo</text>
+  </g>
+
+  <rect width="1200" height="630" rx="40" filter="url(#noise2)" opacity="0.8"/>
+</svg>

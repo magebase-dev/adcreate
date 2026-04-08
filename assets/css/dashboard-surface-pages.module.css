@@ -1,0 +1,79 @@
+.team-card {
+  max-width: var(--measure-card-md);
+  margin-bottom: var(--space-6);
+}
+
+.banner {
+  margin-bottom: var(--space-6);
+}
+
+.tab-bar {
+  margin-bottom: var(--space-6);
+}
+
+.card {
+  max-width: var(--measure-card-lg);
+}
+
+.card--spaced {
+  margin-bottom: var(--space-6);
+}
+
+.platform-list {
+  padding: var(--space-4);
+  display: grid;
+  gap: var(--space-4);
+}
+
+.platform-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: var(--space-1-5);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.platform-track {
+  height: var(--space-2);
+  background: var(--bg-alt);
+  border-radius: var(--radius-xs);
+  overflow: hidden;
+}
+
+.scan-body {
+  padding: var(--space-4);
+  display: grid;
+  gap: var(--space-4);
+}
+
+.scan-list {
+  margin: 0;
+  padding-left: var(--space-4-5);
+}
+
+.empty-copy {
+  padding: 0 var(--space-4) var(--space-4);
+}
+
+.guide-grid--mt-12 {
+  margin-top: var(--space-3);
+}
+
+.pre-wrap {
+  white-space: pre-wrap;
+}
+
+.table-empty--mt-16 {
+  margin-top: var(--space-4);
+}
+
+.domain-guide-grid--mt-12 {
+  margin-top: var(--space-3);
+}
+
+.row-actions {
+  display: flex;
+  gap: var(--space-3);
+  align-items: center;
+  flex-wrap: wrap;
+}

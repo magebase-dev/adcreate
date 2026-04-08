@@ -1,0 +1,41 @@
+{
+  "name": "knowledge-center",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
+    "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
+    "cf-typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts",
+    "lint:links": "tsx scripts/validate-links.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "AutoPublish AI help center powered by Fumadocs",
+  "dependencies": {
+    "@opennextjs/cloudflare": "^1.18.0",
+    "@takumi-rs/image-response": "^0.73.1",
+    "fumadocs-core": "^16.7.7",
+    "fumadocs-mdx": "^14.2.11",
+    "fumadocs-ui": "^16.7.7",
+    "instantsearch.js": "^4.93.0",
+    "lucide-react": "^1.7.0",
+    "next": "^16.2.1",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  },
+  "devDependencies": {
+    "@types/mdx": "^2.0.13",
+    "@types/node": "^25.5.0",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "next-validate-link": "^1.6.4",
+    "tailwindcss": "^4.2.2",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "wrangler": "^4.79.0"
+  }
+}

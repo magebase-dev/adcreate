@@ -1,0 +1,256 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "AI CONTENT ENGINE"
+msgstr "MOTOR DE CONTENIDO IA"
+
+msgid "Already have an account?"
+msgstr "Ya tienes una cuenta?"
+
+msgid "and"
+msgstr "y"
+
+msgid "Auto-publish to managed blog, WordPress & Shopify"
+msgstr "Publica automaticamente en blog gestionado, WordPress y Shopify"
+
+msgid "AutoPublish AI home"
+msgstr "Inicio de AutoPublish AI"
+
+msgid "Back to sign in"
+msgstr "Volver a iniciar sesion"
+
+msgid "By creating an account you agree to our"
+msgstr "Al crear una cuenta aceptas nuestros"
+
+msgid "Check your email"
+msgstr "Revisa tu correo"
+
+msgid "Check your email for the password reset link."
+msgstr "Revisa tu correo para ver el enlace de restablecimiento."
+
+msgid "Confirm new password"
+msgstr "Confirmar nueva contrasena"
+
+msgid "Confirm password"
+msgstr "Confirmar contrasena"
+
+msgid "Confirm your email"
+msgstr "Confirma tu correo"
+
+msgid "Confirm your email address to finish creating your account."
+msgstr "Confirma tu correo para terminar de crear tu cuenta."
+
+msgid "Confirm your email address to finish signing in."
+msgstr "Confirma tu correo para terminar de iniciar sesion."
+
+msgid "Confirm your email before signing in."
+msgstr "Confirma tu correo antes de iniciar sesion."
+
+msgid "Continue with GitHub"
+msgstr "Continuar con GitHub"
+
+msgid "Continue with Google"
+msgstr "Continuar con Google"
+
+msgid "Create account"
+msgstr "Crear cuenta"
+
+msgid "Create account ->"
+msgstr "Crear cuenta ->"
+
+msgid "Create your account"
+msgstr "Crea tu cuenta"
+
+msgid "Didn't get it? Check your spam folder or try a different email."
+msgstr "No lo recibiste? Revisa spam o prueba con otro correo."
+
+msgid "Dismiss notification"
+msgstr "Cerrar notificacion"
+
+msgid "Don't have an account?"
+msgstr "No tienes una cuenta?"
+
+msgid "Email address"
+msgstr "Correo electronico"
+
+msgid "Email confirmed"
+msgstr "Correo confirmado"
+
+msgid "Enter your email and we'll send a secure link to reset your password."
+msgstr "Ingresa tu correo y te enviaremos un enlace seguro para restablecer tu contrasena."
+
+msgid "Error"
+msgstr "Error"
+
+msgid "Founder, ContentScale Agency"
+msgstr "Fundadora, ContentScale Agency"
+
+msgid "Forgot password?"
+msgstr "Olvidaste tu contrasena?"
+
+msgid "Full name"
+msgstr "Nombre completo"
+
+msgid "Grew from 2 to 18 client sites in 90 days. AutoPublish AI makes agency-scale economics work."
+msgstr "Paso de 2 a 18 sitios de clientes en 90 dias. AutoPublish AI hace viable la economia a escala de agencia."
+
+msgid "Info"
+msgstr "Info"
+
+msgid "Invalid email or password"
+msgstr "Correo o contrasena invalidos"
+
+msgid "Invitation accepted. You are now part of %{workspace_name}."
+msgstr "Invitacion aceptada. Ahora formas parte de %{workspace_name}."
+
+msgid "Invite link expired"
+msgstr "Enlace de invitacion vencido"
+
+msgid "Keep your account secure - never share your password with anyone."
+msgstr "Mantén tu cuenta segura: nunca compartas tu contrasena con nadie."
+
+msgid "Manage 20+ client sites from a single dashboard"
+msgstr "Gestiona mas de 20 sitios de clientes desde un solo panel"
+
+msgid "Min. 8 characters"
+msgstr "Min. 8 caracteres"
+
+msgid "New password"
+msgstr "Nueva contrasena"
+
+msgid "or"
+msgstr "o"
+
+msgid "Password"
+msgstr "Contrasena"
+
+msgid "Password updated!"
+msgstr "Contrasena actualizada!"
+
+msgid "Please confirm your email address before signing in."
+msgstr "Confirma tu correo antes de iniciar sesion."
+
+msgid "Prefer passwordless?"
+msgstr "Prefieres entrar sin contrasena?"
+
+msgid "Privacy Policy"
+msgstr "Politica de privacidad"
+
+msgid "Publish smarter."
+msgstr "Publica con mas inteligencia."
+
+msgid "Rank higher."
+msgstr "Posiciona mejor."
+
+msgid "Request a password reset link for your AutoPublish AI account."
+msgstr "Solicita un enlace para restablecer la contrasena de tu cuenta de AutoPublish AI."
+
+msgid "Research, write and auto-publish content that ranks on Google and AI search."
+msgstr "Investiga, escribe y publica automaticamente contenido que posiciona en Google y en buscadores con IA."
+
+msgid "Resend confirmation email"
+msgstr "Reenviar correo de confirmacion"
+
+msgid "Resend email"
+msgstr "Reenviar correo"
+
+msgid "Reset your password"
+msgstr "Restablece tu contrasena"
+
+msgid "Send a magic link ->"
+msgstr "Enviar enlace magico ->"
+
+msgid "Sending..."
+msgstr "Enviando..."
+
+msgid "Send reset link"
+msgstr "Enviar enlace"
+
+msgid "Set new password"
+msgstr "Define una nueva contrasena"
+
+msgid "Sign in"
+msgstr "Iniciar sesion"
+
+msgid "Sign in ->"
+msgstr "Iniciar sesion ->"
+
+msgid "Sign in now"
+msgstr "Inicia sesion ahora"
+
+msgid "Sign in or create your AutoPublish AI account."
+msgstr "Inicia sesion o crea tu cuenta de AutoPublish AI."
+
+msgid "Sign in or request a new invitation."
+msgstr "Inicia sesion o solicita una nueva invitacion."
+
+msgid "Sign in to your workspace to continue."
+msgstr "Inicia sesion en tu espacio de trabajo para continuar."
+
+msgid "Sign up with GitHub"
+msgstr "Registrate con GitHub"
+
+msgid "Sign up with Google"
+msgstr "Registrate con Google"
+
+msgid "Start for free - no credit card required."
+msgstr "Empieza gratis, sin tarjeta de credito."
+
+msgid "Start publishing AI content in minutes."
+msgstr "Empieza a publicar contenido con IA en minutos."
+
+msgid "Terms of Service"
+msgstr "Terminos del servicio"
+
+msgid "That confirmation link is invalid or expired. Request a new sign-up email."
+msgstr "Ese enlace de confirmacion es invalido o vencio. Solicita un nuevo correo de registro."
+
+msgid "That email address is already confirmed. Sign in instead."
+msgstr "Ese correo ya esta confirmado. Inicia sesion en su lugar."
+
+msgid "That email is already registered. Sign in instead."
+msgstr "Ese correo ya esta registrado. Inicia sesion en su lugar."
+
+msgid "That invite link is invalid or expired. Request a fresh invite."
+msgstr "Ese enlace de invitacion es invalido o vencio. Solicita una nueva invitacion."
+
+msgid "That invite link is invalid or expired. Request a new invite."
+msgstr "Ese enlace de invitacion es invalido o vencio. Solicita una nueva invitacion."
+
+msgid "That reset token is invalid or expired. Request a new one."
+msgstr "Ese token de restablecimiento es invalido o vencio. Solicita uno nuevo."
+
+msgid "The link expires in 24 hours. If you do not see it, check your spam folder."
+msgstr "El enlace vence en 24 horas. Si no lo ves, revisa tu carpeta de spam."
+
+msgid "We could not find an unconfirmed account for that email address."
+msgstr "No encontramos una cuenta sin confirmar para ese correo."
+
+msgid "We've sent a link to your email address. Click it to continue. The link is valid for 15 minutes."
+msgstr "Enviamos un enlace a tu correo. Haz clic para continuar. El enlace vale durante 15 minutos."
+
+msgid "We sent a confirmation link to your email address. Click it to activate sign in."
+msgstr "Enviamos un enlace de confirmacion a tu correo. Haz clic para activar el acceso."
+
+msgid "Welcome back"
+msgstr "Bienvenido de nuevo"
+
+msgid "Your email has been confirmed. Sign in to continue."
+msgstr "Tu correo ha sido confirmado. Inicia sesion para continuar."
+
+msgid "Your password has been updated successfully. Sign in with your new password to continue."
+msgstr "Tu contrasena se actualizo correctamente. Inicia sesion con la nueva contrasena para continuar."
+
+msgid "Your password has been updated. Sign in again to continue."
+msgstr "Tu contrasena se actualizo. Inicia sesion de nuevo para continuar."
+
+msgid "Your reset link is valid. Choose a strong new password for your account."
+msgstr "Tu enlace de restablecimiento es valido. Elige una nueva contrasena segura para tu cuenta."
+
+msgid "you@company.com"
+msgstr "tu@empresa.com"
+
+msgid "your email"
+msgstr "tu correo"

@@ -1,0 +1,16 @@
+.theme-card {
+  background: var(--theme-accent);
+}
+
+.theme-card__accent {
+  background: var(--theme-accent);
+}
+
+.card-grid--spaced {
+  display: grid;
+  gap: var(--space-6);
+}
+
+.section-gap-24 {
+  margin-top: var(--space-6);
+}

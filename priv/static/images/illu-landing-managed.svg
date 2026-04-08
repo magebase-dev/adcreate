@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 620" fill="none" role="img" aria-label="Managed client blog illustration with a team launching branded sites from one publishing hub">
+  <defs>
+    <linearGradient id="managedBg" x1="72" y1="52" x2="1004" y2="578" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#10192E"/>
+      <stop offset="1" stop-color="#0B1220"/>
+    </linearGradient>
+    <radialGradient id="managedBlueGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(242 132) rotate(14) scale(240 180)">
+      <stop offset="0" stop-color="#3B82F6" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="managedLimeGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(846 220) rotate(-12) scale(280 210)">
+      <stop offset="0" stop-color="#C4F82A" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#C4F82A" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="managedDots" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#FFFFFF" fill-opacity="0.10"/>
+    </pattern>
+    <filter id="managedShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="20" stdDeviation="18" flood-color="#020617" flood-opacity="0.34"/>
+    </filter>
+  </defs>
+
+  <g id="background">
+    <rect x="52" y="42" width="976" height="536" rx="36" fill="url(#managedBg)"/>
+    <rect x="52" y="42" width="976" height="536" rx="36" fill="url(#managedBlueGlow)"/>
+    <rect x="52" y="42" width="976" height="536" rx="36" fill="url(#managedLimeGlow)"/>
+    <rect x="52" y="42" width="976" height="536" rx="36" fill="url(#managedDots)" opacity="0.55"/>
+    <path d="M200 426C286 426 356 492 356 576C356 576 356 577 356 578H94C76 548 68 518 68 486C68 452 102 426 200 426Z" fill="#102742"/>
+    <path d="M828 420C904 420 968 478 984 556V578H720C714 562 710 544 710 526C710 468 760 420 828 420Z" fill="#1A2D19"/>
+  </g>
+
+  <g id="hub" filter="url(#managedShadow)">
+    <rect x="316" y="196" width="448" height="210" rx="30" fill="#FFFFFF"/>
+    <rect x="316.75" y="196.75" width="446.5" height="208.5" rx="29.25" stroke="#D8E1EE" stroke-width="1.5"/>
+    <rect x="348" y="228" width="146" height="146" rx="24" fill="#EEF4FF"/>
+    <text x="374" y="262" font-family="Space Mono, monospace" font-size="10" font-weight="700" letter-spacing="0.18em" fill="#3B82F6">CONTROL</text>
+    <text x="374" y="298" font-family="Space Grotesk, system-ui, sans-serif" font-size="24" font-weight="700" fill="#0F172A">One dashboard</text>
+    <rect x="374" y="320" width="90" height="12" rx="6" fill="#D8E7FF"/>
+    <rect x="374" y="342" width="112" height="12" rx="6" fill="#D8E7FF"/>
+
+    <rect x="520" y="228" width="212" height="66" rx="24" fill="#0F172A"/>
+    <text x="548" y="268" font-family="Space Mono, monospace" font-size="10" font-weight="700" letter-spacing="0.18em" fill="#C4F82A">AUTOMATION LOOP</text>
+    <rect x="520" y="312" width="212" height="62" rx="24" fill="#EAF6C7"/>
+    <text x="548" y="350" font-family="Space Mono, monospace" font-size="10" font-weight="700" letter-spacing="0.18em" fill="#365314">BRANDED DOMAINS</text>
+  </g>
+
+  <g id="site-cards" filter="url(#managedShadow)">
+    <rect x="118" y="112" width="196" height="152" rx="26" fill="#FFFFFF"/>
+    <rect x="118.75" y="112.75" width="194.5" height="150.5" rx="25.25" stroke="#D8E1EE" stroke-width="1.5"/>
+    <circle cx="156" cy="154" r="14" fill="#3B82F6"/>
+    <rect x="182" y="144" width="92" height="12" rx="6" fill="#E6ECF6"/>
+    <rect x="146" y="188" width="140" height="46" rx="18" fill="#F8FAFC"/>
+    <text x="182" y="212" font-family="Space Grotesk, system-ui, sans-serif" font-size="14" font-weight="700" fill="#0F172A">northstar.io</text>
+
+    <rect x="768" y="94" width="194" height="154" rx="26" fill="#FFFFFF"/>
+    <rect x="768.75" y="94.75" width="192.5" height="152.5" rx="25.25" stroke="#D8E1EE" stroke-width="1.5"/>
+    <circle cx="808" cy="136" r="14" fill="#8B5CF6"/>
+    <rect x="834" y="126" width="88" height="12" rx="6" fill="#E6ECF6"/>
+    <rect x="794" y="172" width="142" height="46" rx="18" fill="#F8FAFC"/>
+    <text x="826" y="196" font-family="Space Grotesk, system-ui, sans-serif" font-size="14" font-weight="700" fill="#0F172A">masonmedia.co</text>
+
+    <rect x="792" y="332" width="172" height="120" rx="26" fill="#EAF6C7"/>
+    <text x="820" y="368" font-family="Space Mono, monospace" font-size="10" font-weight="700" letter-spacing="0.18em" fill="#365314">LIVE NOW</text>
+    <text x="820" y="402" font-family="Space Grotesk, system-ui, sans-serif" font-size="22" font-weight="700" fill="#0F172A">4 client blogs</text>
+  </g>
+
+  <g id="character-primary" filter="url(#managedShadow)" transform="translate(190 292)">
+    <ellipse cx="86" cy="228" rx="72" ry="18" fill="#020617" fill-opacity="0.22"/>
+    <rect x="8" y="112" width="22" height="82" rx="11" fill="#F3C7A3"/>
+    <rect x="152" y="104" width="22" height="86" rx="11" transform="rotate(-18 152 104)" fill="#F3C7A3"/>
+    <circle cx="90" cy="22" r="28" fill="#D9A47C"/>
+    <path d="M60 20C64 -2 84 -10 108 -10C132 -10 148 8 148 28V42H60V20Z" fill="#0F172A"/>
+    <circle cx="80" cy="28" r="3" fill="#0F172A"/>
+    <circle cx="102" cy="28" r="3" fill="#0F172A"/>
+    <path d="M80 44C86 50 98 50 104 44" stroke="#0F172A" stroke-width="3" stroke-linecap="round"/>
+    <path d="M22 82C22 56 42 36 68 36H108C134 36 154 56 154 82V148H22V82Z" fill="#3B82F6"/>
+    <rect x="44" y="98" width="88" height="36" rx="18" fill="#2563EB"/>
+    <rect x="60" y="138" width="18" height="76" rx="9" fill="#23314F"/>
+    <rect x="94" y="138" width="18" height="76" rx="9" fill="#23314F"/>
+    <rect x="50" y="208" width="26" height="10" rx="5" fill="#3B82F6"/>
+    <rect x="86" y="208" width="26" height="10" rx="5" fill="#3B82F6"/>
+  </g>
+
+  <g id="character-secondary" filter="url(#managedShadow)" transform="translate(680 286)">
+    <ellipse cx="86" cy="228" rx="70" ry="18" fill="#020617" fill-opacity="0.22"/>
+    <rect x="4" y="112" width="22" height="82" rx="11" fill="#F3C7A3"/>
+    <rect x="162" y="102" width="22" height="86" rx="11" transform="rotate(-12 162 102)" fill="#F3C7A3"/>
+    <circle cx="96" cy="20" r="28" fill="#F3C7A3"/>
+    <path d="M66 18C70 -4 90 -12 114 -12C138 -12 154 6 154 26V38H66V18Z" fill="#0F172A"/>
+    <circle cx="86" cy="26" r="3" fill="#0F172A"/>
+    <circle cx="108" cy="26" r="3" fill="#0F172A"/>
+    <path d="M86 40C92 46 104 46 110 40" stroke="#0F172A" stroke-width="3" stroke-linecap="round"/>
+    <path d="M30 86C30 58 52 36 80 36H116C144 36 166 58 166 86V154H30V86Z" fill="#8B5CF6"/>
+    <rect x="54" y="102" width="88" height="40" rx="20" fill="#7C3AED"/>
+    <rect x="64" y="142" width="22" height="78" rx="11" fill="#0F172A"/>
+    <rect x="98" y="142" width="22" height="78" rx="11" fill="#0F172A"/>
+    <rect x="56" y="216" width="38" height="14" rx="7" fill="#C4F82A"/>
+    <rect x="96" y="216" width="38" height="14" rx="7" fill="#C4F82A"/>
+    <rect x="148" y="142" width="110" height="64" rx="20" fill="#FFFFFF" stroke="#D8E1EE" stroke-width="1.5"/>
+    <text x="168" y="182" font-family="Space Mono, monospace" font-size="9" font-weight="700" letter-spacing="0.16em" fill="#3B82F6">CNAME READY</text>
+  </g>
+
+  <g id="connectors" opacity="0.42">
+    <path d="M314 188C348 182 382 184 412 202" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 10"/>
+    <path d="M764 162C726 176 700 192 678 212" stroke="#C4F82A" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 10"/>
+    <path d="M794 386C734 378 692 360 648 332" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 10"/>
+  </g>
+</svg>

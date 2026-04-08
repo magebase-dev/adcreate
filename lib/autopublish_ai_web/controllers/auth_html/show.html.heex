@@ -1,0 +1,224 @@
+<div class="auth-split">
+  <.auth_left_panel />
+
+  <div class="auth-split__right">
+    <.flash_group flash={@flash} id="auth-flash-group" />
+
+    <div class="auth-form-wrap">
+      <%= if assigns[:submitted] do %>
+        <div class={"auth-icon-outer auth-pages__icon-outer"}>
+          <div class="auth-icon-inner">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#15803d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="20" height="16" x="2" y="4" rx="2" />
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+            </svg>
+          </div>
+        </div>
+
+        <div class="auth-form-header auth-form-header--centered">
+          <h1 class="auth-form-header__title"><%= gettext("Check your email") %></h1>
+          <p class="auth-form-header__subtitle">
+            <%= gettext("We sent a confirmation link to your email address. Click it to activate sign in.") %>
+          </p>
+        </div>
+
+        <div class={"auth-email-tag auth-pages__email-tag"}>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#9ca3af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect width="20" height="16" x="2" y="4" rx="2" />
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+          </svg>
+          <span class="auth-email-tag__text"><%= @submitted_email || gettext("your email") %></span>
+        </div>
+
+        <p class="auth-spam-note">
+          <%= gettext("The link expires in 24 hours. If you do not see it, check your spam folder.") %>
+        </p>
+
+        <a class="auth-back-row" href={localize_path("/auth?mode=sign_in")}>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m12 19-7-7 7-7" />
+            <path d="M19 12H5" />
+          </svg>
+          <%= gettext("Back to sign in") %>
+        </a>
+      <% else %>
+        <%!-- Form header --%>
+        <div class="auth-form-header">
+          <%= if @mode == "sign_in" do %>
+            <h1 class="auth-form-header__title"><%= gettext("Welcome back") %></h1>
+            <p class="auth-form-header__subtitle"><%= gettext("Sign in to your workspace to continue.") %></p>
+          <% else %>
+            <h1 class="auth-form-header__title"><%= gettext("Create your account") %></h1>
+            <p class="auth-form-header__subtitle"><%= gettext("Start for free - no credit card required.") %></p>
+          <% end %>
+        </div>
+
+        <%= if assigns[:message] do %>
+          <div class="auth-info-banner" role="status"><%= @message %></div>
+        <% end %>
+
+        <%!-- Error banner --%>
+        <%= if assigns[:error] do %>
+          <div class="auth-error-banner" role="alert"><%= @error %></div>
+        <% end %>
+
+        <%= if assigns[:resend_confirmation_form] do %>
+          <form method="post" action="/auth/resend-confirmation" class="phoenix-shared__mt-12">
+            <input type="hidden" name="_csrf_token" value={get_csrf_token()} />
+            <input
+              type="hidden"
+              name={@resend_confirmation_form[:email].name}
+              value={@resend_confirmation_form[:email].value}
+            />
+            <.salad_button type="submit" variant="secondary" size="sm" phx-disable-with={gettext("Sending...")}>
+              <%= gettext("Resend confirmation email") %>
+            </.salad_button>
+          </form>
+        <% end %>
+
+        <%!-- OAuth section --%>
+        <div class="auth-oauth-section auth-pages__oauth-section">
+          <form method="post" action="/auth/oauth/google">
+            <input type="hidden" name="_csrf_token" value={get_csrf_token()} />
+            <button class="auth-oauth__google" type="submit">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                <path d="M17.64 9.2c0-.637-.057-1.251-.164-1.84H9v3.481h4.844a4.14 4.14 0 0 1-1.796 2.716v2.259h2.908c1.702-1.567 2.684-3.875 2.684-6.615Z" fill="#4285F4" />
+                <path d="M9 18c2.43 0 4.467-.806 5.956-2.18l-2.908-2.259c-.806.54-1.837.86-3.048.86-2.344 0-4.328-1.584-5.036-3.711H.957v2.332A8.997 8.997 0 0 0 9 18Z" fill="#34A853" />
+                <path d="M3.964 10.71A5.41 5.41 0 0 1 3.682 9c0-.593.102-1.17.282-1.71V4.958H.957A8.996 8.996 0 0 0 0 9c0 1.452.348 2.827.957 4.042l3.007-2.332Z" fill="#FBBC05" />
+                <path d="M9 3.58c1.321 0 2.508.454 3.44 1.345l2.582-2.58C13.463.891 11.426 0 9 0A8.997 8.997 0 0 0 .957 4.958L3.964 6.29C4.672 4.163 6.656 3.58 9 3.58Z" fill="#EA4335" />
+              </svg>
+              <%= if @mode == "sign_in", do: gettext("Continue with Google"), else: gettext("Sign up with Google") %>
+            </button>
+          </form>
+        </div>
+
+        <%!-- Or divider --%>
+        <div class="auth-or-divider" aria-hidden="true">
+          <span class="auth-or-divider__line"></span>
+          <span class="auth-or-divider__text"><%= gettext("or") %></span>
+          <span class="auth-or-divider__line"></span>
+        </div>
+
+        <%!-- Email / password form --%>
+        <form
+          method="post"
+          action={if @mode == "sign_in", do: "/auth/sign-in", else: "/auth/sign-up"}
+          class="auth-pages__form-contents"
+        >
+          <input type="hidden" name="_csrf_token" value={get_csrf_token()} />
+          <%= if @mode == "register" and @auth_form[:invite_token].value do %>
+            <input type="hidden" name={@auth_form[:invite_token].name} value={@auth_form[:invite_token].value} />
+          <% end %>
+
+          <div class="auth-fields">
+            <%= if @mode == "register" do %>
+              <div class="auth-field">
+                <label class="auth-label" for="auth-name"><%= gettext("Full name") %></label>
+                <input
+                  class="auth-input"
+                  id="auth-name"
+                  type="text"
+                  name={@auth_form[:name].name}
+                  value={@auth_form[:name].value}
+                  placeholder={gettext("Jane Doe")}
+                  autocomplete="name"
+                  required
+                />
+                <.field_errors field={@auth_form[:name]} />
+              </div>
+            <% end %>
+
+            <div class="auth-field">
+              <label class="auth-label" for="auth-email"><%= gettext("Email address") %></label>
+              <input
+                class="auth-input"
+                id="auth-email"
+                type="email"
+                name={@auth_form[:email].name}
+                value={@auth_form[:email].value}
+                placeholder={gettext("you@company.com")}
+                autocomplete="email"
+                required
+              />
+              <.field_errors field={@auth_form[:email]} />
+            </div>
+
+            <div class="auth-field">
+              <div class="auth-label-row">
+                <label class="auth-label" for="auth-password"><%= gettext("Password") %></label>
+                <%= if @mode == "sign_in" do %>
+                  <a class="auth-forgot" href={localize_path("/auth/forgot-password")}><%= gettext("Forgot password?") %></a>
+                <% end %>
+              </div>
+              <input
+                class="auth-input"
+                id="auth-password"
+                type="password"
+                name={@auth_form[:password].name}
+                placeholder={if @mode == "sign_in", do: "••••••••••••", else: gettext("Min. 8 characters")}
+                autocomplete={if @mode == "sign_in", do: "current-password", else: "new-password"}
+                required
+              />
+              <.field_errors field={@auth_form[:password]} />
+            </div>
+
+            <%= if @mode == "register" do %>
+              <div class="auth-field">
+                <label class="auth-label" for="auth-password-confirm"><%= gettext("Confirm password") %></label>
+                <input
+                  class="auth-input"
+                  id="auth-password-confirm"
+                  type="password"
+                  name={@auth_form[:password_confirmation].name}
+                  placeholder={gettext("Min. 8 characters")}
+                  autocomplete="new-password"
+                  required
+                  minlength="8"
+                />
+                <.field_errors field={@auth_form[:password_confirmation]} />
+              </div>
+            <% end %>
+          </div>
+
+          <%= if @mode == "register" do %>
+            <div class="auth-form-actions">
+              <button class="auth-primary-btn" type="submit" phx-disable-with="">
+                <%= gettext("Create account") %>
+              </button>
+
+              <p class="auth-terms">
+                <%= gettext("By creating an account you agree to our") %>
+                <a href={localize_path("/term-of-use")}><%= gettext("Terms of Service") %></a> <%= gettext("and") %>
+                <a href={localize_path("/privacy-policy")}><%= gettext("Privacy Policy") %></a>.
+              </p>
+            </div>
+          <% else %>
+            <button class="auth-primary-btn" type="submit" phx-disable-with="">
+              <%= gettext("Sign in") %>
+            </button>
+          <% end %>
+        </form>
+
+        <%!-- Magic link (sign-in only) --%>
+        <%= if @mode == "sign_in" do %>
+          <div class="auth-magic-row">
+            <span class="auth-magic-row__label"><%= gettext("Prefer passwordless?") %></span>
+            <a class="auth-magic-row__link" href={localize_path("/auth/magic-link")}><%= gettext("Send a magic link ->") %></a>
+          </div>
+        <% end %>
+
+        <%!-- Footer switch --%>
+        <div class="auth-footer-row">
+          <%= if @mode == "sign_in" do %>
+            <span class="auth-footer-row__text"><%= gettext("Don't have an account?") %></span>
+            <a class="auth-footer-row__link" href={localize_path("/auth?mode=register")}><%= gettext("Create account ->") %></a>
+          <% else %>
+            <span class="auth-footer-row__text"><%= gettext("Already have an account?") %></span>
+            <a class="auth-footer-row__link" href={localize_path("/auth?mode=sign_in")}><%= gettext("Sign in ->") %></a>
+          <% end %>
+        </div>
+      <% end %>
+    </div>
+  </div>
+</div>
+

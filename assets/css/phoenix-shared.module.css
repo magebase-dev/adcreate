@@ -1,0 +1,137 @@
+.mt-12 {
+  margin-top: var(--space-3);
+}
+
+.mt-16 {
+  margin-top: var(--space-4);
+}
+
+.mt-8 {
+  margin-top: var(--space-2);
+}
+
+.mt-24 {
+  margin-top: var(--space-6);
+}
+
+.mb-8 {
+  margin-bottom: var(--space-2);
+}
+
+.mb-12 {
+  margin-bottom: var(--space-3);
+}
+
+.mb-16 {
+  margin-bottom: var(--space-4);
+}
+
+.mb-20 {
+  margin-bottom: var(--space-5);
+}
+
+.mb-24 {
+  margin-bottom: var(--space-6);
+}
+
+.max-560 {
+  max-width: var(--measure-card-sm);
+}
+
+.max-600 {
+  max-width: var(--measure-card-md);
+}
+
+.max-640 {
+  max-width: var(--measure-card-lg);
+}
+
+.max-720 {
+  max-width: var(--measure-card-xl);
+}
+
+.fit-content {
+  width: fit-content;
+}
+
+.pre-wrap {
+  white-space: pre-wrap;
+}
+
+.actions-row {
+  display: flex;
+  gap: var(--space-3);
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.actions-row-sm {
+  display: flex;
+  gap: var(--space-2);
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.grid-gap-16 {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.grid-gap-24 {
+  display: grid;
+  gap: var(--space-6);
+}
+
+.panel-pad-16 {
+  padding: var(--space-4);
+}
+
+.panel-pad-24 {
+  padding: var(--space-6);
+}
+
+.justify-between-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: var(--space-1-5);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.bar-track {
+  height: var(--space-2);
+  background: var(--bg-alt);
+  border-radius: var(--radius-xs);
+  overflow: hidden;
+}
+
+.bar-fill {
+  width: var(--bar-width);
+  height: 100%;
+  background: var(--bar-color);
+}
+
+.bar-row {
+  display: grid;
+  gap: var(--space-1-5);
+}
+
+.flag-icon-sm {
+  --CountryFlagIcon-height: 0.9rem;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.align-self-center {
+  align-self: center;
+}
+
+.display-contents {
+  display: contents;
+}
+
+.skeleton-line {
+  width: var(--skeleton-width);
+}

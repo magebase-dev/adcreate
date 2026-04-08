@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" aria-hidden="true" focusable="false">
+  <defs>
+    <filter id="sh-noise" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="4" seed="41" stitchTiles="stitch" result="n"/>
+      <feColorMatrix type="saturate" values="0" in="n" result="g"/>
+      <feBlend in="SourceGraphic" in2="g" mode="soft-light" result="b"/>
+      <feComposite in="b" in2="SourceGraphic" operator="in"/>
+    </filter>
+    <filter id="sh-glow-xl"><feGaussianBlur stdDeviation="54"/></filter>
+    <filter id="sh-shadow"><feDropShadow dx="0" dy="14" stdDeviation="32" flood-color="#000" flood-opacity="0.65"/></filter>
+    <filter id="sh-shadow-sm"><feDropShadow dx="0" dy="6" stdDeviation="14" flood-color="#000" flood-opacity="0.45"/></filter>
+    <radialGradient id="sh-bg" cx="50%" cy="50%" r="72%">
+      <stop offset="0%" stop-color="#11142e"/>
+      <stop offset="58%" stop-color="#090b1f"/>
+      <stop offset="100%" stop-color="#060510"/>
+    </radialGradient>
+    <radialGradient id="sh-lime-src" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c4f82a" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#c4f82a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sh-blue-src" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sh-violet-src" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sh-panel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#171933"/>
+      <stop offset="100%" stop-color="#0f1226"/>
+    </linearGradient>
+    <linearGradient id="sh-card" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1c2042"/>
+      <stop offset="100%" stop-color="#13172f"/>
+    </linearGradient>
+    <linearGradient id="sh-lime" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#86c70a"/>
+      <stop offset="100%" stop-color="#c4f82a"/>
+    </linearGradient>
+    <linearGradient id="sh-blue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="sh-violet" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6d28d9"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <clipPath id="sh-clip"><rect width="1200" height="630"/></clipPath>
+  </defs>
+  <g clip-path="url(#sh-clip)">
+    <rect width="1200" height="630" fill="url(#sh-bg)"/>
+    <ellipse cx="260" cy="210" rx="310" ry="260" fill="url(#sh-violet-src)" filter="url(#sh-glow-xl)" opacity="0.22"/>
+    <ellipse cx="940" cy="400" rx="300" ry="240" fill="url(#sh-lime-src)" filter="url(#sh-glow-xl)" opacity="0.18"/>
+    <ellipse cx="690" cy="120" rx="260" ry="180" fill="url(#sh-blue-src)" filter="url(#sh-glow-xl)" opacity="0.16"/>
+    <pattern id="sh-dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="13" cy="13" r="0.85" fill="#8b5cf6" opacity="1"/>
+    </pattern>
+    <rect width="1200" height="630" fill="url(#sh-dots)" opacity="0.05"/>
+
+    <g transform="translate(52 74)" filter="url(#sh-shadow)">
+      <rect x="0" y="0" width="520" height="472" rx="22" fill="url(#sh-panel)" stroke="rgba(196,248,42,0.16)" stroke-width="1"/>
+      <rect x="0" y="0" width="520" height="44" rx="22" fill="rgba(255,255,255,0.03)"/>
+      <circle cx="20" cy="22" r="5" fill="#c4f82a" opacity="0.8"/>
+      <rect x="36" y="16" width="120" height="6" rx="3" fill="rgba(255,255,255,0.22)"/>
+      <rect x="36" y="26" width="70" height="4" rx="2" fill="rgba(255,255,255,0.1)"/>
+      <rect x="386" y="12" width="98" height="20" rx="10" fill="rgba(196,248,42,0.14)" stroke="rgba(196,248,42,0.24)" stroke-width="0.8"/>
+      <rect x="398" y="18" width="74" height="6" rx="3" fill="#c4f82a" opacity="0.42"/>
+
+      <rect x="20" y="66" width="480" height="112" rx="18" fill="rgba(196,248,42,0.06)" stroke="rgba(196,248,42,0.16)" stroke-width="1"/>
+      <circle cx="52" cy="122" r="26" fill="rgba(196,248,42,0.14)" stroke="rgba(196,248,42,0.26)" stroke-width="1"/>
+      <circle cx="52" cy="122" r="14" fill="#c4f82a" opacity="0.65"/>
+      <rect x="88" y="88" width="134" height="7" rx="3.5" fill="rgba(255,255,255,0.22)"/>
+      <rect x="88" y="100" width="90" height="5" rx="2.5" fill="rgba(255,255,255,0.12)"/>
+      <rect x="88" y="114" width="66" height="18" rx="9" fill="rgba(59,130,246,0.12)" stroke="rgba(59,130,246,0.2)" stroke-width="0.8"/>
+      <rect x="98" y="120" width="46" height="6" rx="3" fill="#3b82f6" opacity="0.45"/>
+      <rect x="360" y="84" width="108" height="62" rx="12" fill="rgba(255,255,255,0.04)"/>
+      <rect x="372" y="96" width="40" height="10" rx="5" fill="rgba(255,255,255,0.16)"/>
+      <text x="414" y="118" font-family="-apple-system,system-ui,sans-serif" font-size="24" font-weight="800" fill="#c4f82a" text-anchor="middle" opacity="0.82">84</text>
+      <rect x="378" y="126" width="72" height="4" rx="2" fill="rgba(255,255,255,0.12)"/>
+
+      <rect x="20" y="190" width="480" height="92" rx="18" fill="rgba(255,255,255,0.025)" stroke="rgba(139,92,246,0.14)" stroke-width="1"/>
+      <rect x="34" y="208" width="92" height="7" rx="3.5" fill="rgba(255,255,255,0.18)"/>
+      <rect x="34" y="220" width="56" height="5" rx="2.5" fill="rgba(255,255,255,0.08)"/>
+      <rect x="34" y="234" width="84" height="16" rx="8" fill="rgba(139,92,246,0.12)" stroke="rgba(139,92,246,0.18)" stroke-width="0.8"/>
+      <rect x="44" y="239" width="58" height="6" rx="3" fill="#a78bfa" opacity="0.42"/>
+      <rect x="368" y="205" width="98" height="52" rx="12" fill="rgba(59,130,246,0.09)"/>
+      <polyline points="380,242 392,232 406,236 420,220 438,226 454,212" fill="none" stroke="#3b82f6" stroke-width="2"/>
+      <circle cx="438" cy="226" r="4" fill="#3b82f6" opacity="0.85"/>
+
+      <rect x="20" y="294" width="480" height="136" rx="18" fill="rgba(255,255,255,0.02)" stroke="rgba(196,248,42,0.12)" stroke-width="1"/>
+      <rect x="34" y="310" width="126" height="7" rx="3.5" fill="rgba(255,255,255,0.2)"/>
+      <rect x="34" y="322" width="86" height="5" rx="2.5" fill="rgba(255,255,255,0.1)"/>
+
+      <g transform="translate(34 346)">
+        <rect x="0" y="0" width="128" height="58" rx="14" fill="rgba(196,248,42,0.08)" stroke="rgba(196,248,42,0.16)" stroke-width="0.8"/>
+        <circle cx="22" cy="20" r="10" fill="rgba(196,248,42,0.18)"/>
+        <circle cx="22" cy="20" r="5" fill="#c4f82a" opacity="0.72"/>
+        <rect x="42" y="12" width="52" height="6" rx="3" fill="rgba(255,255,255,0.2)"/>
+        <rect x="42" y="24" width="36" height="4" rx="2" fill="rgba(255,255,255,0.1)"/>
+      </g>
+      <g transform="translate(176 346)">
+        <rect x="0" y="0" width="128" height="58" rx="14" fill="rgba(59,130,246,0.08)" stroke="rgba(59,130,246,0.16)" stroke-width="0.8"/>
+        <circle cx="22" cy="20" r="10" fill="rgba(59,130,246,0.18)"/>
+        <circle cx="22" cy="20" r="5" fill="#3b82f6" opacity="0.72"/>
+        <rect x="42" y="12" width="52" height="6" rx="3" fill="rgba(255,255,255,0.2)"/>
+        <rect x="42" y="24" width="36" height="4" rx="2" fill="rgba(255,255,255,0.1)"/>
+      </g>
+      <g transform="translate(318 346)">
+        <rect x="0" y="0" width="128" height="58" rx="14" fill="rgba(139,92,246,0.08)" stroke="rgba(139,92,246,0.16)" stroke-width="0.8"/>
+        <circle cx="22" cy="20" r="10" fill="rgba(139,92,246,0.18)"/>
+        <circle cx="22" cy="20" r="5" fill="#a78bfa" opacity="0.72"/>
+        <rect x="42" y="12" width="52" height="6" rx="3" fill="rgba(255,255,255,0.2)"/>
+        <rect x="42" y="24" width="36" height="4" rx="2" fill="rgba(255,255,255,0.1)"/>
+      </g>
+    </g>
+
+    <g transform="translate(600 228)" filter="url(#sh-shadow-sm)">
+      <rect x="0" y="0" width="104" height="86" rx="18" fill="rgba(196,248,42,0.12)" stroke="rgba(196,248,42,0.24)" stroke-width="1"/>
+      <rect x="14" y="16" width="76" height="6" rx="3" fill="rgba(255,255,255,0.18)"/>
+      <rect x="14" y="28" width="52" height="5" rx="2.5" fill="rgba(255,255,255,0.1)"/>
+      <rect x="14" y="43" width="42" height="10" rx="5" fill="#c4f82a" opacity="0.65"/>
+      <rect x="60" y="43" width="30" height="10" rx="5" fill="rgba(59,130,246,0.18)"/>
+      <text x="52" y="72" font-family="-apple-system,system-ui,sans-serif" font-size="20" font-weight="800" fill="#c4f82a" text-anchor="middle" opacity="0.85">→</text>
+    </g>
+
+    <g transform="translate(648 74)" filter="url(#sh-shadow)">
+      <rect x="0" y="0" width="500" height="472" rx="22" fill="url(#sh-panel)" stroke="rgba(59,130,246,0.15)" stroke-width="1"/>
+      <rect x="0" y="0" width="500" height="44" rx="22" fill="rgba(255,255,255,0.03)"/>
+      <circle cx="20" cy="22" r="5" fill="#3b82f6" opacity="0.8"/>
+      <rect x="36" y="16" width="120" height="6" rx="3" fill="rgba(255,255,255,0.22)"/>
+      <rect x="382" y="12" width="100" height="20" rx="10" fill="rgba(59,130,246,0.14)" stroke="rgba(59,130,246,0.22)" stroke-width="0.8"/>
+      <rect x="394" y="18" width="76" height="6" rx="3" fill="#3b82f6" opacity="0.42"/>
+
+      <rect x="18" y="66" width="464" height="110" rx="18" fill="rgba(59,130,246,0.06)" stroke="rgba(59,130,246,0.14)" stroke-width="1"/>
+      <rect x="32" y="82" width="120" height="7" rx="3.5" fill="rgba(255,255,255,0.22)"/>
+      <rect x="32" y="94" width="82" height="5" rx="2.5" fill="rgba(255,255,255,0.1)"/>
+      <rect x="32" y="112" width="178" height="36" rx="12" fill="rgba(255,255,255,0.04)"/>
+      <rect x="44" y="124" width="118" height="6" rx="3" fill="rgba(255,255,255,0.18)"/>
+      <rect x="44" y="136" width="84" height="5" rx="2.5" fill="rgba(255,255,255,0.1)"/>
+      <rect x="340" y="86" width="120" height="62" rx="12" fill="rgba(196,248,42,0.08)"/>
+      <text x="400" y="124" font-family="-apple-system,system-ui,sans-serif" font-size="24" font-weight="800" fill="#c4f82a" text-anchor="middle" opacity="0.82">24</text>
+      <rect x="354" y="132" width="92" height="4" rx="2" fill="rgba(255,255,255,0.12)"/>
+
+      <rect x="18" y="192" width="464" height="120" rx="18" fill="rgba(255,255,255,0.025)" stroke="rgba(139,92,246,0.14)" stroke-width="1"/>
+      <rect x="32" y="208" width="104" height="7" rx="3.5" fill="rgba(255,255,255,0.2)"/>
+      <rect x="32" y="220" width="74" height="5" rx="2.5" fill="rgba(255,255,255,0.1)"/>
+      <rect x="32" y="240" width="88" height="16" rx="8" fill="rgba(139,92,246,0.12)" stroke="rgba(139,92,246,0.2)" stroke-width="0.8"/>
+      <rect x="42" y="245" width="60" height="6" rx="3" fill="#a78bfa" opacity="0.42"/>
+      <rect x="354" y="206" width="100" height="68" rx="14" fill="rgba(139,92,246,0.08)"/>
+      <polyline points="366,258 378,246 392,252 406,232 424,240 442,222" fill="none" stroke="#8b5cf6" stroke-width="2"/>
+      <circle cx="424" cy="240" r="4" fill="#8b5cf6" opacity="0.85"/>
+
+      <rect x="18" y="328" width="464" height="108" rx="18" fill="rgba(255,255,255,0.02)" stroke="rgba(196,248,42,0.1)" stroke-width="1"/>
+      <rect x="32" y="344" width="122" height="7" rx="3.5" fill="rgba(255,255,255,0.2)"/>
+      <rect x="32" y="356" width="86" height="5" rx="2.5" fill="rgba(255,255,255,0.1)"/>
+      <rect x="32" y="376" width="92" height="16" rx="8" fill="rgba(196,248,42,0.12)" stroke="rgba(196,248,42,0.18)" stroke-width="0.8"/>
+      <rect x="42" y="381" width="60" height="6" rx="3" fill="#c4f82a" opacity="0.4"/>
+      <rect x="324" y="342" width="120" height="54" rx="12" fill="rgba(59,130,246,0.08)"/>
+      <rect x="340" y="358" width="88" height="8" rx="4" fill="rgba(255,255,255,0.18)"/>
+      <rect x="340" y="372" width="62" height="5" rx="2.5" fill="rgba(255,255,255,0.1)"/>
+    </g>
+
+    <g transform="translate(82 560)">
+      <rect x="0" y="0" width="180" height="44" rx="12" fill="rgba(196,248,42,0.08)" stroke="rgba(196,248,42,0.16)" stroke-width="0.8"/>
+      <text x="90" y="27" font-family="-apple-system,system-ui,sans-serif" font-size="18" font-weight="800" fill="#c4f82a" text-anchor="middle" opacity="0.84">catalog → brief</text>
+    </g>
+    <g transform="translate(508 560)">
+      <rect x="0" y="0" width="180" height="44" rx="12" fill="rgba(59,130,246,0.08)" stroke="rgba(59,130,246,0.16)" stroke-width="0.8"/>
+      <text x="90" y="27" font-family="-apple-system,system-ui,sans-serif" font-size="18" font-weight="800" fill="#60a5fa" text-anchor="middle" opacity="0.84">brief → publish</text>
+    </g>
+    <g transform="translate(886 560)">
+      <rect x="0" y="0" width="178" height="44" rx="12" fill="rgba(139,92,246,0.08)" stroke="rgba(139,92,246,0.16)" stroke-width="0.8"/>
+      <text x="89" y="27" font-family="-apple-system,system-ui,sans-serif" font-size="18" font-weight="800" fill="#a78bfa" text-anchor="middle" opacity="0.84">store growth</text>
+    </g>
+
+    <rect width="1200" height="630" fill="transparent" filter="url(#sh-noise)" opacity="0.38"/>
+  </g>
+</svg>

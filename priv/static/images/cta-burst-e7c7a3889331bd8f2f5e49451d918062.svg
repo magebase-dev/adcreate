@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 480" width="1440" height="480" aria-hidden="true" focusable="false">
+  <defs>
+    <filter id="cb-noise" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="4" seed="3" stitchTiles="stitch" result="n"/>
+      <feColorMatrix type="saturate" values="0" in="n" result="g"/>
+      <feBlend in="SourceGraphic" in2="g" mode="soft-light" result="b"/>
+      <feComposite in="b" in2="SourceGraphic" operator="in"/>
+    </filter>
+    <filter id="cb-glow-xl"><feGaussianBlur stdDeviation="70"/></filter>
+    <filter id="cb-glow-lg"><feGaussianBlur stdDeviation="40"/></filter>
+    <filter id="cb-glow-md"><feGaussianBlur stdDeviation="18"/></filter>
+    <radialGradient id="cb-base" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#a8d820"/>
+      <stop offset="40%" stop-color="#8abf18"/>
+      <stop offset="100%" stop-color="#4a7a05"/>
+    </radialGradient>
+    <radialGradient id="cb-specular" cx="50%" cy="28%" r="50%">
+      <stop offset="0%" stop-color="#e8ff80" stop-opacity="0.4"/>
+      <stop offset="60%" stop-color="#c4f82a" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#c4f82a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cb-center-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e8ff80" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#c4f82a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cb-dark-src" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1a3a02"/>
+      <stop offset="100%" stop-color="#1a3a02" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cb-clip"><rect width="1440" height="480"/></clipPath>
+  </defs>
+  <g clip-path="url(#cb-clip)">
+    <rect width="1440" height="480" fill="url(#cb-base)"/>
+    <!-- depth layers -->
+    <ellipse cx="720" cy="240" rx="900" ry="600" fill="url(#cb-dark-src)" filter="url(#cb-glow-xl)" opacity="0.35"/>
+    <ellipse cx="720" cy="240" rx="400" ry="280" fill="url(#cb-center-glow)" filter="url(#cb-glow-xl)" opacity="0.45"/>
+    <!-- specular highlight top-center -->
+    <ellipse cx="720" cy="80" rx="580" ry="200" fill="url(#cb-specular)"/>
+    <!-- burst lines from center -->
+    <g stroke="rgba(232,255,128,0.12)" stroke-width="1" fill="none">
+      <line x1="720" y1="240" x2="720" y2="-80"/>
+      <line x1="720" y1="240" x2="720" y2="560"/>
+      <line x1="720" y1="240" x2="0" y2="240"/>
+      <line x1="720" y1="240" x2="1440" y2="240"/>
+      <line x1="720" y1="240" x2="320" y2="-120"/>
+      <line x1="720" y1="240" x2="1120" y2="-120"/>
+      <line x1="720" y1="240" x2="320" y2="600"/>
+      <line x1="720" y1="240" x2="1120" y2="600"/>
+      <line x1="720" y1="240" x2="80" y2="-60"/>
+      <line x1="720" y1="240" x2="1360" y2="-60"/>
+      <line x1="720" y1="240" x2="80" y2="540"/>
+      <line x1="720" y1="240" x2="1360" y2="540"/>
+      <line x1="720" y1="240" x2="0" y2="100"/>
+      <line x1="720" y1="240" x2="1440" y2="100"/>
+      <line x1="720" y1="240" x2="0" y2="380"/>
+      <line x1="720" y1="240" x2="1440" y2="380"/>
+    </g>
+    <!-- secondary finer burst lines -->
+    <g stroke="rgba(255,255,255,0.055)" stroke-width="0.6" fill="none">
+      <line x1="720" y1="240" x2="200" y2="-80"/>
+      <line x1="720" y1="240" x2="1240" y2="-80"/>
+      <line x1="720" y1="240" x2="200" y2="560"/>
+      <line x1="720" y1="240" x2="1240" y2="560"/>
+      <line x1="720" y1="240" x2="-40" y2="0"/>
+      <line x1="720" y1="240" x2="1480" y2="0"/>
+      <line x1="720" y1="240" x2="-40" y2="480"/>
+      <line x1="720" y1="240" x2="1480" y2="480"/>
+      <line x1="720" y1="240" x2="440" y2="-80"/>
+      <line x1="720" y1="240" x2="1000" y2="-80"/>
+    </g>
+    <!-- concentric glow rings from center -->
+    <circle cx="720" cy="240" r="140" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="0.8"/>
+    <circle cx="720" cy="240" r="260" fill="none" stroke="rgba(255,255,255,0.04)" stroke-width="0.6"/>
+    <circle cx="720" cy="240" r="400" fill="none" stroke="rgba(255,255,255,0.03)" stroke-width="0.5"/>
+    <circle cx="720" cy="240" r="560" fill="none" stroke="rgba(255,255,255,0.02)" stroke-width="0.5"/>
+    <!-- corner darkening vignettes -->
+    <radialGradient id="cb-vig-tl" cx="0%" cy="0%" r="80%">
+      <stop offset="0%" stop-color="#1a3a02" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#1a3a02" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cb-vig-tr" cx="100%" cy="0%" r="80%">
+      <stop offset="0%" stop-color="#1a3a02" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#1a3a02" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cb-vig-bl" cx="0%" cy="100%" r="80%">
+      <stop offset="0%" stop-color="#1a3a02" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#1a3a02" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cb-vig-br" cx="100%" cy="100%" r="80%">
+      <stop offset="0%" stop-color="#1a3a02" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#1a3a02" stop-opacity="0"/>
+    </radialGradient>
+    <rect width="1440" height="480" fill="url(#cb-vig-tl)"/>
+    <rect width="1440" height="480" fill="url(#cb-vig-tr)"/>
+    <rect width="1440" height="480" fill="url(#cb-vig-bl)"/>
+    <rect width="1440" height="480" fill="url(#cb-vig-br)"/>
+    <!-- decorative label fragments -->
+    <text x="180" y="88" font-family="-apple-system,system-ui,sans-serif" font-size="11" font-weight="700" fill="rgba(0,40,0,0.2)" letter-spacing="3">AUTO</text>
+    <text x="1200" y="400" font-family="-apple-system,system-ui,sans-serif" font-size="11" font-weight="700" fill="rgba(0,40,0,0.18)" letter-spacing="3">PUBLISH</text>
+    <text x="60" y="390" font-family="-apple-system,system-ui,sans-serif" font-size="10" fill="rgba(0,40,0,0.15)" letter-spacing="2">rank #1</text>
+    <text x="1330" y="100" font-family="-apple-system,system-ui,sans-serif" font-size="10" fill="rgba(0,40,0,0.15)" letter-spacing="2">+2.4k</text>
+    <rect width="1440" height="480" fill="transparent" filter="url(#cb-noise)" opacity="0.55"/>
+  </g>
+</svg>

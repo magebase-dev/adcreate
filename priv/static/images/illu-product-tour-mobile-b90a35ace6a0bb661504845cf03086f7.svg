@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 480" width="390" height="480" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="tm-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0c1322"/>
+      <stop offset="55%" stop-color="#10253a"/>
+      <stop offset="100%" stop-color="#19304c"/>
+    </linearGradient>
+    <filter id="tm-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#030712" flood-opacity="0.38"/>
+    </filter>
+  </defs>
+  <rect width="390" height="480" fill="url(#tm-bg)"/>
+  <circle cx="72" cy="88" r="84" fill="rgba(59,130,246,0.16)"/>
+  <circle cx="320" cy="404" r="110" fill="rgba(196,248,42,0.1)"/>
+
+  <g filter="url(#tm-shadow)">
+    <rect x="34" y="34" width="322" height="74" rx="22" fill="rgba(255,255,255,0.92)"/>
+    <text x="58" y="64" fill="#0f172a" font-family="Space Grotesk, Arial, sans-serif" font-size="14" font-weight="700">Research -> brief -> draft -> publish</text>
+    <text x="58" y="92" fill="#586174" font-family="Manrope, Arial, sans-serif" font-size="13">Every stage inherits context instead of restarting the article.</text>
+  </g>
+
+  <path d="M96 148V412" stroke="rgba(196,248,42,0.58)" stroke-width="4" stroke-linecap="round"/>
+
+  <g font-family="Space Grotesk, Arial, sans-serif" font-weight="700">
+    <circle cx="96" cy="174" r="18" fill="#c4f82a"/>
+    <text x="96" y="180" text-anchor="middle" fill="#111111" font-size="12">01</text>
+    <circle cx="96" cy="238" r="18" fill="#ffffff"/>
+    <text x="96" y="244" text-anchor="middle" fill="#111111" font-size="12">02</text>
+    <circle cx="96" cy="302" r="18" fill="#ffffff"/>
+    <text x="96" y="308" text-anchor="middle" fill="#111111" font-size="12">03</text>
+    <circle cx="96" cy="366" r="18" fill="#ffffff"/>
+    <text x="96" y="372" text-anchor="middle" fill="#111111" font-size="12">04</text>
+  </g>
+
+  <g filter="url(#tm-shadow)">
+    <rect x="132" y="146" width="214" height="52" rx="18" fill="rgba(255,255,255,0.94)"/>
+    <text x="152" y="167" fill="#718096" font-family="Manrope, Arial, sans-serif" font-size="10" font-weight="700">RESEARCH</text>
+    <text x="152" y="188" fill="#0f172a" font-family="Space Grotesk, Arial, sans-serif" font-size="16" font-weight="700">Find the cluster</text>
+
+    <rect x="132" y="210" width="214" height="52" rx="18" fill="rgba(255,255,255,0.94)"/>
+    <text x="152" y="231" fill="#718096" font-family="Manrope, Arial, sans-serif" font-size="10" font-weight="700">BRIEF</text>
+    <text x="152" y="252" fill="#0f172a" font-family="Space Grotesk, Arial, sans-serif" font-size="16" font-weight="700">Lock the angle</text>
+
+    <rect x="132" y="274" width="214" height="52" rx="18" fill="rgba(255,255,255,0.94)"/>
+    <text x="152" y="295" fill="#718096" font-family="Manrope, Arial, sans-serif" font-size="10" font-weight="700">DRAFT</text>
+    <text x="152" y="316" fill="#0f172a" font-family="Space Grotesk, Arial, sans-serif" font-size="16" font-weight="700">Generate the article</text>
+
+    <rect x="132" y="338" width="214" height="74" rx="20" fill="rgba(196,248,42,0.92)"/>
+    <text x="152" y="360" fill="#475569" font-family="Manrope, Arial, sans-serif" font-size="10" font-weight="800">PUBLISH</text>
+    <text x="152" y="384" fill="#111111" font-family="Space Grotesk, Arial, sans-serif" font-size="18" font-weight="800">Review once, then ship</text>
+    <text x="152" y="404" fill="#253041" font-family="Manrope, Arial, sans-serif" font-size="13">WordPress, Shopify, or managed blog delivery from one queue.</text>
+  </g>
+</svg>

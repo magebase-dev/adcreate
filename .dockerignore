@@ -1,0 +1,9 @@
+_build
+deps
+cover
+erl_crash.dump
+assets/node_modules
+assets/.vite
+assets/tmp
+infra/cloudflare/knowledge-center/node_modules
+infra/cloudflare/takumi-og-worker/node_modules

@@ -1,0 +1,16 @@
+.banner {
+  margin-bottom: var(--space-6);
+}
+
+.invite-form {
+  max-width: var(--measure-card-sm);
+  margin-bottom: var(--space-6);
+}
+
+.card {
+  margin-bottom: var(--space-6);
+}
+
+.pending-card {
+  margin-bottom: var(--space-6);
+}

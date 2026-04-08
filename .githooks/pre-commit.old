@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+repo_root="$(git rev-parse --show-toplevel)"
+lefthook_bin="$repo_root/assets/node_modules/.bin/lefthook"
+
+if [[ ! -x "$lefthook_bin" ]]; then
+	echo "Lefthook is not installed. Run mix setup or npm install --prefix assets." >&2
+	exit 1
+fi
+
+cd "$repo_root"
+exec "$lefthook_bin" run pre-commit

@@ -1,0 +1,14 @@
+pre-commit:
+  commands:
+    large_file_check:
+      priority: 1
+      run: bash scripts/lefthook/check-large-files.sh
+    format_staged_files:
+      priority: 2
+      run: bash scripts/lefthook/format-staged-files.sh
+    run_elixir_tests:
+      priority: 3
+      run: bash scripts/lefthook/run-elixir-tests.sh
+    sync_github_envs:
+      priority: 4
+      run: bash scripts/sync-github-en.sh --env-file .env

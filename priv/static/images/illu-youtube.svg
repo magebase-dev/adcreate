@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" aria-hidden="true" focusable="false">
+  <defs>
+    <filter id="yt-noise" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.69" numOctaves="4" seed="7" stitchTiles="stitch" result="n"/>
+      <feColorMatrix type="saturate" values="0" in="n" result="g"/>
+      <feBlend in="SourceGraphic" in2="g" mode="soft-light" result="b"/>
+      <feComposite in="b" in2="SourceGraphic" operator="in"/>
+    </filter>
+    <filter id="yt-glow-xl"><feGaussianBlur stdDeviation="55"/></filter>
+    <filter id="yt-glow-md"><feGaussianBlur stdDeviation="14"/></filter>
+    <filter id="yt-glow-sm"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="yt-shadow"><feDropShadow dx="0" dy="12" stdDeviation="26" flood-color="#000" flood-opacity="0.65"/></filter>
+    <filter id="yt-shadow-sm"><feDropShadow dx="0" dy="5" stdDeviation="12" flood-color="#000" flood-opacity="0.45"/></filter>
+    <radialGradient id="yt-bg" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#12102e"/>
+      <stop offset="55%" stop-color="#0a081e"/>
+      <stop offset="100%" stop-color="#060510"/>
+    </radialGradient>
+    <radialGradient id="yt-red-src" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#ef4444" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="yt-lime-src" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c4f82a" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#c4f82a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="yt-thumb" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1240"/>
+      <stop offset="50%" stop-color="#2a1655"/>
+      <stop offset="100%" stop-color="#100c2a"/>
+    </linearGradient>
+    <linearGradient id="yt-card" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#181b38"/>
+      <stop offset="100%" stop-color="#111226"/>
+    </linearGradient>
+    <linearGradient id="yt-progress" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#f87171"/>
+    </linearGradient>
+    <marker id="yt-arrow-lime" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto">
+      <polygon points="0,0 10,5 0,10" fill="#c4f82a" opacity="0.8"/>
+    </marker>
+    <clipPath id="yt-clip"><rect width="1200" height="630"/></clipPath>
+  </defs>
+  <g clip-path="url(#yt-clip)">
+    <rect width="1200" height="630" fill="url(#yt-bg)"/>
+    <ellipse cx="300" cy="250" rx="320" ry="280" fill="url(#yt-red-src)" filter="url(#yt-glow-xl)" opacity="0.14"/>
+    <ellipse cx="900" cy="380" rx="300" ry="260" fill="url(#yt-lime-src)" filter="url(#yt-glow-xl)" opacity="0.14"/>
+    <pattern id="yt-dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="13" cy="13" r="0.85" fill="#8b5cf6" opacity="1"/>
+    </pattern>
+    <rect width="1200" height="630" fill="url(#yt-dots)" opacity="0.05"/>
+
+    <!-- ══ Left: Video Player ══ -->
+    <g transform="translate(44 60)" filter="url(#yt-shadow)">
+      <rect x="0" y="0" width="480" height="400" rx="18" fill="url(#yt-card)" stroke="rgba(239,68,68,0.18)" stroke-width="1"/>
+      <!-- player chrome top bar -->
+      <rect x="0" y="0" width="480" height="40" rx="18" fill="rgba(0,0,0,0.3)"/>
+      <rect x="0" y="24" width="480" height="16" fill="rgba(0,0,0,0.3)"/>
+      <!-- traffic light dots -->
+      <circle cx="18" cy="20" r="5" fill="#FF5F57"/>
+      <circle cx="34" cy="20" r="5" fill="#FEBC2E"/>
+      <circle cx="50" cy="20" r="5" fill="#28C840"/>
+      <!-- URL bar -->
+      <rect x="66" y="13" width="300" height="14" rx="7" fill="rgba(255,255,255,0.08)"/>
+      <rect x="76" y="17" width="140" height="5" rx="2.5" fill="rgba(255,255,255,0.2)"/>
+      <!-- video thumbnail: rich gradient + visual bars -->
+      <rect x="14" y="52" width="452" height="248" rx="8" fill="url(#yt-thumb)"/>
+      <!-- thumbnail content: abstract wave lines suggesting video content -->
+      <ellipse cx="228" cy="176" rx="80" ry="60" fill="rgba(139,92,246,0.18)"/>
+      <ellipse cx="228" cy="176" rx="55" ry="38" fill="rgba(139,92,246,0.22)"/>
+      <!-- Play button -->
+      <rect x="198" y="148" width="60" height="56" rx="14" fill="rgba(239,68,68,0.85)"/>
+      <polygon points="222,163 222,191 248,177" fill="white" opacity="0.95"/>
+      <!-- video grid lines in thumbnail -->
+      <line x1="14" y1="120" x2="466" y2="120" stroke="rgba(255,255,255,0.04)" stroke-width="0.8"/>
+      <line x1="14" y1="176" x2="466" y2="176" stroke="rgba(255,255,255,0.03)" stroke-width="0.8"/>
+      <line x1="14" y1="232" x2="466" y2="232" stroke="rgba(255,255,255,0.04)" stroke-width="0.8"/>
+      <!-- timestamp badge -->
+      <rect x="400" y="272" width="52" height="18" rx="6" fill="rgba(0,0,0,0.7)"/>
+      <rect x="408" y="277" width="36" height="6" rx="3" fill="rgba(255,255,255,0.4)"/>
+      <!-- video info below thumbnail -->
+      <rect x="14" y="316" width="260" height="7" rx="3.5" fill="rgba(255,255,255,0.22)"/>
+      <rect x="14" y="328" width="160" height="5" rx="2.5" fill="rgba(255,255,255,0.12)"/>
+      <!-- channel badge -->
+      <circle cx="24" cy="354" r="12" fill="rgba(239,68,68,0.3)"/>
+      <circle cx="24" cy="354" r="8" fill="#ef4444" opacity="0.55"/>
+      <rect x="42" y="348" width="90" height="5" rx="2.5" fill="rgba(255,255,255,0.2)"/>
+      <rect x="42" y="357" width="60" height="4" rx="2" fill="rgba(255,255,255,0.1)"/>
+      <!-- progress bar -->
+      <rect x="14" y="374" width="452" height="4" rx="2" fill="rgba(255,255,255,0.1)"/>
+      <rect x="14" y="374" width="196" height="4" rx="2" fill="url(#yt-progress)"/>
+      <circle cx="210" cy="376" r="6" fill="#f87171" stroke="url(#yt-card)" stroke-width="1"/>
+      <!-- time codes -->
+      <rect x="14" y="382" width="26" height="4" rx="2" fill="rgba(255,255,255,0.2)"/>
+      <rect x="440" y="382" width="26" height="4" rx="2" fill="rgba(255,255,255,0.14)"/>
+    </g>
+
+    <!-- ══ Center conversion badge ══ -->
+    <g transform="translate(546 258)" filter="url(#yt-shadow-sm)">
+      <rect x="0" y="0" width="108" height="84" rx="18" fill="rgba(196,248,42,0.12)" stroke="rgba(196,248,42,0.3)" stroke-width="1.2"/>
+      <circle cx="54" cy="28" r="14" fill="rgba(196,248,42,0.2)"/>
+      <!-- lightning bolt -->
+      <path d="M 50 22 L 46 30 L 54 29 L 50 38 L 58 26 L 50 27 Z" fill="#c4f82a" opacity="0.9"/>
+      <rect x="12" y="52" width="84" height="6" rx="3" fill="rgba(196,248,42,0.18)"/>
+      <rect x="20" y="62" width="68" height="5" rx="2.5" fill="rgba(255,255,255,0.12)"/>
+      <!-- animated arrow -->
+      <line x1="-46" y1="42" x2="-12" y2="42" stroke="#c4f82a" stroke-width="2" marker-end="url(#yt-arrow-lime)" stroke-dasharray="4 4" opacity="0.8"/>
+      <line x1="120" y1="42" x2="154" y2="42" stroke="#c4f82a" stroke-width="2" marker-end="url(#yt-arrow-lime)" stroke-dasharray="4 4" opacity="0.8"/>
+    </g>
+
+    <!-- ══ Right: Article preview ══ -->
+    <g transform="translate(676 60)" filter="url(#yt-shadow)">
+      <rect x="0" y="0" width="480" height="480" rx="18" fill="url(#yt-card)" stroke="rgba(196,248,42,0.14)" stroke-width="1"/>
+      <!-- header -->
+      <rect x="0" y="0" width="480" height="44" rx="18" fill="rgba(255,255,255,0.025)"/>
+      <rect x="0" y="28" width="480" height="16" fill="rgba(255,255,255,0.025)"/>
+      <circle cx="22" cy="22" r="6" fill="rgba(196,248,42,0.25)"/>
+      <circle cx="22" cy="22" r="3.5" fill="#c4f82a" opacity="0.7"/>
+      <rect x="38" y="17" width="100" height="5" rx="2.5" fill="rgba(255,255,255,0.22)"/>
+      <!-- SEO badge -->
+      <rect x="392" y="12" width="72" height="20" rx="10" fill="rgba(196,248,42,0.16)" stroke="rgba(196,248,42,0.25)" stroke-width="0.8"/>
+      <text x="428" y="26" font-family="-apple-system,system-ui,sans-serif" font-size="9" font-weight="700" fill="#c4f82a" text-anchor="middle" opacity="0.85">SEO 94/100</text>
+      <!-- article content -->
+      <!-- H1 title bar (lime highlight) -->
+      <rect x="18" y="60" width="380" height="10" rx="5" fill="rgba(255,255,255,0.22)"/>
+      <rect x="18" y="74" width="260" height="8" rx="4" fill="rgba(255,255,255,0.14)"/>
+      <!-- meta tags row -->
+      <rect x="18" y="94" width="62" height="16" rx="8" fill="rgba(196,248,42,0.14)" stroke="rgba(196,248,42,0.2)" stroke-width="0.8"/>
+      <rect x="84" y="94" width="78" height="16" rx="8" fill="rgba(96,165,250,0.1)" stroke="rgba(96,165,250,0.18)" stroke-width="0.8"/>
+      <rect x="166" y="94" width="68" height="16" rx="8" fill="rgba(167,139,250,0.1)" stroke="rgba(167,139,250,0.16)" stroke-width="0.8"/>
+      <!-- highlighted keyword spans in content -->
+      <rect x="18" y="124" width="440" height="6" rx="3" fill="rgba(255,255,255,0.14)"/>
+      <!-- keyword highlight -->
+      <rect x="18" y="134" width="200" height="6" rx="3" fill="rgba(196,248,42,0.08)"/>
+      <rect x="18" y="134" width="200" height="6" rx="3" fill="none" stroke="rgba(196,248,42,0.2)" stroke-width="0.5"/>
+      <rect x="204" y="134" width="180" height="6" rx="3" fill="rgba(255,255,255,0.1)"/>
+      <rect x="18" y="144" width="350" height="6" rx="3" fill="rgba(255,255,255,0.12)"/>
+      <rect x="18" y="154" width="440" height="6" rx="3" fill="rgba(255,255,255,0.1)"/>
+      <!-- second keyword highlight -->
+      <rect x="18" y="164" width="130" height="6" rx="3" fill="rgba(255,255,255,0.1)"/>
+      <rect x="148" y="164" width="160" height="6" rx="3" fill="rgba(59,130,246,0.12)"/>
+      <rect x="148" y="164" width="160" height="6" rx="3" fill="none" stroke="rgba(59,130,246,0.22)" stroke-width="0.5"/>
+      <rect x="312" y="164" width="120" height="6" rx="3" fill="rgba(255,255,255,0.1)"/>
+      <rect x="18" y="174" width="380" height="6" rx="3" fill="rgba(255,255,255,0.08)"/>
+      <!-- sub-heading -->
+      <rect x="18" y="196" width="220" height="8" rx="4" fill="rgba(255,255,255,0.2)"/>
+      <!-- content lines -->
+      <rect x="18" y="214" width="440" height="5" rx="2.5" fill="rgba(255,255,255,0.1)"/>
+      <rect x="18" y="224" width="400" height="5" rx="2.5" fill="rgba(255,255,255,0.09)"/>
+      <rect x="18" y="234" width="420" height="5" rx="2.5" fill="rgba(255,255,255,0.08)"/>
+      <!-- CTA block -->
+      <rect x="18" y="256" width="440" height="66" rx="12" fill="rgba(196,248,42,0.07)" stroke="rgba(196,248,42,0.12)" stroke-width="0.8"/>
+      <rect x="32" y="272" width="200" height="7" rx="3.5" fill="rgba(255,255,255,0.18)"/>
+      <rect x="32" y="284" width="140" height="5" rx="2.5" fill="rgba(255,255,255,0.1)"/>
+      <rect x="340" y="268" width="88" height="28" rx="10" fill="#c4f82a" opacity="0.85"/>
+      <rect x="354" y="277" width="60" height="6" rx="3" fill="rgba(0,0,0,0.4)"/>
+      <!-- internal links section -->
+      <rect x="18" y="340" width="200" height="7" rx="3.5" fill="rgba(255,255,255,0.16)"/>
+      <rect x="18" y="356" width="440" height="5" rx="2.5" fill="rgba(96,165,250,0.2)"/>
+      <rect x="18" y="366" width="380" height="5" rx="2.5" fill="rgba(96,165,250,0.15)"/>
+      <rect x="18" y="376" width="320" height="5" rx="2.5" fill="rgba(96,165,250,0.1)"/>
+      <!-- stats at bottom -->
+      <line x1="18" y1="402" x2="462" y2="402" stroke="rgba(255,255,255,0.06)" stroke-width="0.8"/>
+      <rect x="18" y="414" width="76" height="40" rx="8" fill="rgba(196,248,42,0.08)"/>
+      <text x="56" y="432" font-family="-apple-system,system-ui,sans-serif" font-size="14" font-weight="700" fill="#c4f82a" text-anchor="middle" opacity="0.75">1840</text>
+      <rect x="26" y="442" width="60" height="4" rx="2" fill="rgba(255,255,255,0.12)"/>
+      <rect x="106" y="414" width="76" height="40" rx="8" fill="rgba(59,130,246,0.07)"/>
+      <text x="144" y="432" font-family="-apple-system,system-ui,sans-serif" font-size="14" font-weight="700" fill="#60a5fa" text-anchor="middle" opacity="0.7">94/100</text>
+      <rect x="114" y="442" width="60" height="4" rx="2" fill="rgba(255,255,255,0.1)"/>
+    </g>
+
+    <!-- Bottom stat strip -->
+    <g transform="translate(44 488)">
+      <rect x="0" y="0" width="148" height="52" rx="12" fill="rgba(239,68,68,0.08)" stroke="rgba(239,68,68,0.14)" stroke-width="0.8"/>
+      <text x="74" y="28" font-family="-apple-system,system-ui,sans-serif" font-size="18" font-weight="800" fill="#f87171" text-anchor="middle" opacity="0.8">Video → Blog</text>
+      <rect x="24" y="38" width="100" height="5" rx="2.5" fill="rgba(255,255,255,0.1)"/>
+    </g>
+    <g transform="translate(208 488)">
+      <rect x="0" y="0" width="148" height="52" rx="12" fill="rgba(196,248,42,0.07)" stroke="rgba(196,248,42,0.14)" stroke-width="0.8"/>
+      <text x="74" y="28" font-family="-apple-system,system-ui,sans-serif" font-size="18" font-weight="800" fill="#c4f82a" text-anchor="middle" opacity="0.82">3 min</text>
+      <rect x="24" y="38" width="100" height="5" rx="2.5" fill="rgba(255,255,255,0.1)"/>
+    </g>
+    <g transform="translate(372 488)">
+      <rect x="0" y="0" width="148" height="52" rx="12" fill="rgba(139,92,246,0.07)" stroke="rgba(139,92,246,0.14)" stroke-width="0.8"/>
+      <text x="74" y="28" font-family="-apple-system,system-ui,sans-serif" font-size="18" font-weight="800" fill="#a78bfa" text-anchor="middle" opacity="0.78">SEO-ready</text>
+      <rect x="24" y="38" width="100" height="5" rx="2.5" fill="rgba(255,255,255,0.1)"/>
+    </g>
+
+    <rect width="1200" height="630" fill="transparent" filter="url(#yt-noise)" opacity="0.36"/>
+  </g>
+</svg>

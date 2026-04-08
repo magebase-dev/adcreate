@@ -1,0 +1,4796 @@
+{
+  "version": "2.9",
+  "children": [
+    {
+      "type": "frame",
+      "id": "RivrO",
+      "x": 0,
+      "y": 0,
+      "name": "Screen 0 — Design System",
+      "width": 1440,
+      "fill": "$color-surface-muted",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "jXa4v",
+          "name": "DS Title Row",
+          "width": "fill_container",
+          "gap": 24,
+          "padding": [
+            48,
+            80,
+            0,
+            80
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "unjLT",
+              "name": "DS Title Text",
+              "fill": "$color-text",
+              "content": "Organic Theme — Design System",
+              "fontFamily": "Fraunces",
+              "fontSize": 32,
+              "letterSpacing": -1
+            },
+            {
+              "type": "text",
+              "id": "Tc4SD",
+              "name": "DS Sep",
+              "fill": "$color-text-muted",
+              "content": "·",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "lt0MX",
+              "name": "DS Subtitle",
+              "fill": "$color-text-muted",
+              "content": "Organic · Warm Cream · Editorial",
+              "fontFamily": "Inter",
+              "fontSize": 14
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "yxTKw",
+          "name": "Section: Colors",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 20,
+          "padding": [
+            40,
+            80,
+            0,
+            80
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "WmdOG",
+              "name": "Section Label",
+              "fill": "$color-text",
+              "content": "Color Tokens",
+              "fontFamily": "Fraunces",
+              "fontSize": 20,
+              "letterSpacing": -0.5
+            },
+            {
+              "type": "frame",
+              "id": "FifQp",
+              "name": "Color Row",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Yih9T",
+                  "name": "Swatch Primary",
+                  "width": 152,
+                  "height": 96,
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "y10Y4",
+                      "name": "box",
+                      "width": 152,
+                      "height": 64,
+                      "fill": "$color-primary",
+                      "cornerRadius": 12
+                    },
+                    {
+                      "type": "text",
+                      "id": "5Iegp",
+                      "name": "label",
+                      "fill": "$color-text-muted",
+                      "content": "Primary · #7C9082",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "oQX6n",
+                  "name": "Swatch Accent",
+                  "width": 152,
+                  "height": 96,
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "DTeCC",
+                      "name": "box",
+                      "width": 152,
+                      "height": 64,
+                      "fill": "$color-accent",
+                      "cornerRadius": 12
+                    },
+                    {
+                      "type": "text",
+                      "id": "CM1RI",
+                      "name": "label",
+                      "fill": "$color-text-muted",
+                      "content": "Accent · #3D5A45",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "h7tbA",
+                  "name": "Swatch Background",
+                  "width": 152,
+                  "height": 96,
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "FiA3B",
+                      "name": "box",
+                      "width": 152,
+                      "height": 64,
+                      "fill": "$color-background",
+                      "cornerRadius": 12,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "$color-border"
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "id": "sQkYy",
+                      "name": "label",
+                      "fill": "$color-text-muted",
+                      "content": "Background · #FAF8F5",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "KB0JD",
+                  "name": "Swatch Surface",
+                  "width": 152,
+                  "height": 96,
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "3wZy4",
+                      "name": "box",
+                      "width": 152,
+                      "height": 64,
+                      "fill": "$color-surface",
+                      "cornerRadius": 12,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "$color-border"
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "id": "uidRq",
+                      "name": "label",
+                      "fill": "$color-text-muted",
+                      "content": "Surface · #FFFFFF",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Yy39s",
+                  "name": "Swatch Muted",
+                  "width": 152,
+                  "height": 96,
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "chsTV",
+                      "name": "box",
+                      "width": 152,
+                      "height": 64,
+                      "fill": "$color-surface-muted",
+                      "cornerRadius": 12,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "$color-border"
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "id": "GbKNQ",
+                      "name": "label",
+                      "fill": "$color-text-muted",
+                      "content": "Surface Muted · #F5F3EF",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "2CSes",
+                  "name": "Swatch Text",
+                  "width": 152,
+                  "height": 96,
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "AxYeS",
+                      "name": "box",
+                      "width": 152,
+                      "height": 64,
+                      "fill": "$color-text",
+                      "cornerRadius": 12
+                    },
+                    {
+                      "type": "text",
+                      "id": "b1cMA",
+                      "name": "label",
+                      "fill": "$color-text-muted",
+                      "content": "Text · #2D2D2D",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "VFuqP",
+                  "name": "Swatch Text Muted",
+                  "width": 152,
+                  "height": 96,
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Dp3b8",
+                      "name": "box",
+                      "width": 152,
+                      "height": 64,
+                      "fill": "$color-text-muted",
+                      "cornerRadius": 12
+                    },
+                    {
+                      "type": "text",
+                      "id": "a90vs",
+                      "name": "label",
+                      "fill": "$color-text-muted",
+                      "content": "Text Muted · #8A8A8A",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "haUDx",
+          "name": "Section: Typography",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 20,
+          "padding": [
+            40,
+            80,
+            0,
+            80
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "h5ZJk",
+              "name": "Section Label",
+              "fill": "$color-text",
+              "content": "Typography Scale",
+              "fontFamily": "Fraunces",
+              "fontSize": 20,
+              "letterSpacing": -0.5
+            },
+            {
+              "type": "text",
+              "id": "gWmYq",
+              "name": "Type: Display",
+              "fill": "$color-text",
+              "content": "Meet Organic, a minimal and creative blog theme",
+              "fontFamily": "Fraunces",
+              "fontSize": 48,
+              "letterSpacing": -1
+            },
+            {
+              "type": "text",
+              "id": "Jrtcv",
+              "name": "Type: H2",
+              "fill": "$color-text",
+              "content": "How to create a truly organic living space",
+              "fontFamily": "Fraunces",
+              "fontSize": 32,
+              "letterSpacing": -0.5
+            },
+            {
+              "type": "text",
+              "id": "jYLjB",
+              "name": "Type: H3",
+              "fill": "$color-text",
+              "content": "Section title · 20px Fraunces",
+              "fontFamily": "Fraunces",
+              "fontSize": 20,
+              "letterSpacing": -0.5
+            },
+            {
+              "type": "text",
+              "id": "amDti",
+              "name": "Type: Body",
+              "fill": "$color-text",
+              "content": "Body text — Inter 15px normal. Comfortable reading at line-height 1.5. Ipsum dolor sit amet consectetur.",
+              "lineHeight": 1.5,
+              "fontFamily": "Inter",
+              "fontSize": 15
+            },
+            {
+              "type": "text",
+              "id": "k5pRM",
+              "name": "Type: Meta / Caption",
+              "fill": "$color-text-muted",
+              "content": "FEB 12, 2025 · LIFESTYLE",
+              "fontFamily": "Inter",
+              "fontSize": 11,
+              "fontWeight": "500",
+              "letterSpacing": 0.5
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "PsjJl",
+          "name": "Section: Components",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": [
+            40,
+            80,
+            0,
+            80
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "oc3ql",
+              "name": "Section Label",
+              "fill": "$color-text",
+              "content": "UI Components",
+              "fontFamily": "Fraunces",
+              "fontSize": 20,
+              "letterSpacing": -0.5
+            },
+            {
+              "type": "frame",
+              "id": "VCgF5",
+              "name": "Button Row",
+              "gap": 16,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "3DT63",
+                  "name": "Button Primary",
+                  "fill": "$color-accent",
+                  "cornerRadius": 24,
+                  "padding": [
+                    12,
+                    24
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "CyQm0",
+                      "name": "text",
+                      "fill": "#FFFFFF",
+                      "content": "Subscribe",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "bE38M",
+                  "name": "Button Secondary",
+                  "fill": "$color-surface",
+                  "cornerRadius": 24,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "$color-border"
+                  },
+                  "padding": [
+                    11,
+                    24
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "9svWh",
+                      "name": "text",
+                      "fill": "$color-text",
+                      "content": "Join",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "3nPEz",
+                  "name": "Button Ghost",
+                  "cornerRadius": 24,
+                  "padding": [
+                    11,
+                    24
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "TCMAm",
+                      "name": "text",
+                      "fill": "$color-text",
+                      "content": "Lifestyle",
+                      "fontFamily": "Inter",
+                      "fontSize": 13
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "u20lD",
+              "name": "Badge Row",
+              "gap": 8,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ovDZ1",
+                  "name": "Badge Lifestyle",
+                  "fill": "$color-accent-light",
+                  "cornerRadius": 16,
+                  "padding": [
+                    5,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "sIJw7",
+                      "name": "text",
+                      "fill": "$color-accent",
+                      "content": "LIFESTYLE",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ZrD5Y",
+                  "name": "Badge Food",
+                  "fill": "$color-surface-muted",
+                  "cornerRadius": 16,
+                  "padding": [
+                    5,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "8SGIF",
+                      "name": "text",
+                      "fill": "$color-text-muted",
+                      "content": "FOOD",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "r1FJp",
+                  "name": "Badge Travel",
+                  "fill": "$color-surface-muted",
+                  "cornerRadius": 16,
+                  "padding": [
+                    5,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "E14uY",
+                      "name": "text",
+                      "fill": "$color-text-muted",
+                      "content": "TRAVEL",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "OoKZK",
+              "name": "Email Input",
+              "fill": "$color-surface",
+              "cornerRadius": 28,
+              "stroke": {
+                "thickness": 1,
+                "fill": "$color-border"
+              },
+              "gap": 8,
+              "padding": [
+                10,
+                16
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "AXPxC",
+                  "name": "placeholder",
+                  "fill": "$color-text-subtle",
+                  "content": "Your email address",
+                  "fontFamily": "Inter",
+                  "fontSize": 14
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "6qMeD",
+              "name": "Nav Example",
+              "width": 1280,
+              "height": 72,
+              "fill": "$color-surface",
+              "stroke": {
+                "thickness": 1,
+                "fill": "$color-border"
+              },
+              "padding": [
+                0,
+                80
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "FO1Db",
+                  "name": "Logo",
+                  "fill": "$color-text",
+                  "content": "Organic",
+                  "fontFamily": "Fraunces",
+                  "fontSize": 20,
+                  "letterSpacing": -0.5
+                },
+                {
+                  "type": "frame",
+                  "id": "aFGL2",
+                  "name": "Nav Links",
+                  "gap": 24,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "o2thJ",
+                      "name": "Link 1",
+                      "fill": "$color-text",
+                      "content": "Lifestyle",
+                      "fontFamily": "Inter",
+                      "fontSize": 14
+                    },
+                    {
+                      "type": "text",
+                      "id": "Dh2Fb",
+                      "name": "Link 2",
+                      "fill": "$color-text",
+                      "content": "Food",
+                      "fontFamily": "Inter",
+                      "fontSize": 14
+                    },
+                    {
+                      "type": "text",
+                      "id": "39wq0",
+                      "name": "Link 3",
+                      "fill": "$color-text-muted",
+                      "content": "Travel",
+                      "fontFamily": "Inter",
+                      "fontSize": 14
+                    },
+                    {
+                      "type": "frame",
+                      "id": "va58Q",
+                      "name": "Join Btn",
+                      "fill": "$color-accent",
+                      "cornerRadius": 24,
+                      "padding": [
+                        10,
+                        20
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "9CtMU",
+                          "name": "text",
+                          "fill": "#FFFFFF",
+                          "content": "Join",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "152Rc",
+          "name": "Section: Article Cards",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": [
+            40,
+            80,
+            60,
+            80
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "FuvKl",
+              "name": "Section Label",
+              "fill": "$color-text",
+              "content": "Article Card Components",
+              "fontFamily": "Fraunces",
+              "fontSize": 20,
+              "letterSpacing": -0.5
+            },
+            {
+              "type": "frame",
+              "id": "b8obg",
+              "name": "Card Row",
+              "gap": 20,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "7dSpI",
+                  "name": "Article Card — Standard",
+                  "clip": true,
+                  "width": 380,
+                  "height": 440,
+                  "fill": "$color-surface",
+                  "cornerRadius": 20,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "$color-border"
+                  },
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "WQrMq",
+                      "name": "Image",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "nhachill",
+                        "link": "https://unsplash.com/@nhachill",
+                        "author": "Nha Chill"
+                      },
+                      "width": 380,
+                      "height": 240,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1751945965597-71171ec7a458?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzQ1MjA5NTR8&ixlib=rb-4.1.0&q=80&w=1080",
+                        "mode": "fill"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "N2c7o",
+                      "name": "Body",
+                      "width": 380,
+                      "height": 200,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "padding": 20,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "DFlvD",
+                          "name": "Meta",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "sFz0f",
+                              "name": "Date",
+                              "fill": "$color-text-muted",
+                              "content": "FEB 12, 2025",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "500",
+                              "letterSpacing": 0.5
+                            },
+                            {
+                              "type": "text",
+                              "id": "tDiXV",
+                              "name": "dot",
+                              "fill": "$color-text-muted",
+                              "content": "·",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "7gCrC",
+                              "name": "Badge",
+                              "fill": "$color-accent-light",
+                              "cornerRadius": 12,
+                              "padding": [
+                                3,
+                                10
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "n1Kv6",
+                                  "name": "text",
+                                  "fill": "$color-accent",
+                                  "content": "LIFESTYLE",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 10,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "VLi8Q",
+                          "name": "Title",
+                          "fill": "$color-text",
+                          "textGrowth": "fixed-width",
+                          "width": 340,
+                          "content": "How to create a truly organic living space",
+                          "lineHeight": 1.2,
+                          "fontFamily": "Fraunces",
+                          "fontSize": 22,
+                          "letterSpacing": -0.5
+                        },
+                        {
+                          "type": "text",
+                          "id": "voHx0",
+                          "name": "Excerpt",
+                          "fill": "$color-text-muted",
+                          "textGrowth": "fixed-width",
+                          "width": 340,
+                          "content": "Integer consequat scelerisque eros, in ultrices sem elementum tempor. Praesent pharetra tempor velit.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 14
+                        },
+                        {
+                          "type": "text",
+                          "id": "XAlzF",
+                          "name": "Author",
+                          "fill": "$color-text-muted",
+                          "content": "by Storied Themes",
+                          "fontFamily": "Inter",
+                          "fontSize": 12
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "1GbK2",
+                  "name": "Article Card — Featured Hero",
+                  "clip": true,
+                  "width": 580,
+                  "height": 440,
+                  "fill": "$color-surface",
+                  "cornerRadius": 20,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "$color-border"
+                  },
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "UqZFn",
+                      "name": "Image",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "dareartworks",
+                        "link": "https://unsplash.com/@dareartworks",
+                        "author": "Dare Artworks"
+                      },
+                      "width": 580,
+                      "height": 280,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1664701041381-5cd1e30e939e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzQ1MjA5NTV8&ixlib=rb-4.1.0&q=80&w=1080",
+                        "mode": "fill"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "SK0wZ",
+                      "name": "Body",
+                      "width": 580,
+                      "height": 160,
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "LrfP7",
+                          "name": "Meta",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "GKAYr",
+                              "name": "Date",
+                              "fill": "$color-text-muted",
+                              "content": "FEB 12, 2025",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "500",
+                              "letterSpacing": 0.5
+                            },
+                            {
+                              "type": "text",
+                              "id": "9h6rw",
+                              "name": "dot",
+                              "fill": "$color-text-muted",
+                              "content": "—",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Io5w5",
+                              "name": "Cat",
+                              "fill": "$color-primary",
+                              "content": "LIFESTYLE",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "600",
+                              "letterSpacing": 0.5
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "ldksc",
+                          "name": "Title",
+                          "fill": "$color-text",
+                          "textGrowth": "fixed-width",
+                          "width": 532,
+                          "content": "Tips to be more productive while working from home",
+                          "lineHeight": 1.2,
+                          "fontFamily": "Fraunces",
+                          "fontSize": 26,
+                          "letterSpacing": -0.5
+                        },
+                        {
+                          "type": "text",
+                          "id": "kPCE7",
+                          "name": "Author",
+                          "fill": "$color-text-muted",
+                          "content": "by Storied Themes, John Doe",
+                          "fontFamily": "Inter",
+                          "fontSize": 12
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "QZ8Dp",
+      "x": 1560,
+      "y": 0,
+      "name": "Screen 1 — Desktop Homepage",
+      "width": 1440,
+      "fill": "$color-background",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "Fp4DZ",
+          "name": "Navbar",
+          "width": 1440,
+          "height": 72,
+          "fill": "$color-surface",
+          "stroke": {
+            "align": "outside",
+            "thickness": 1,
+            "fill": "$color-border"
+          },
+          "padding": [
+            0,
+            80
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "q9QVQ",
+              "name": "Logo",
+              "fill": "$color-text",
+              "content": "Organic",
+              "fontFamily": "Fraunces",
+              "fontSize": 20,
+              "letterSpacing": -0.5
+            },
+            {
+              "type": "frame",
+              "id": "SCBh8",
+              "name": "Nav Center",
+              "gap": 32,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "DGKic",
+                  "name": "Link Lifestyle",
+                  "fill": "$color-text",
+                  "content": "Lifestyle",
+                  "fontFamily": "Inter",
+                  "fontSize": 14
+                },
+                {
+                  "type": "text",
+                  "id": "rVPzj",
+                  "name": "Link Food",
+                  "fill": "$color-text",
+                  "content": "Food",
+                  "fontFamily": "Inter",
+                  "fontSize": 14
+                },
+                {
+                  "type": "text",
+                  "id": "BZ3cC",
+                  "name": "Link Travel",
+                  "fill": "$color-text",
+                  "content": "Travel",
+                  "fontFamily": "Inter",
+                  "fontSize": 14
+                },
+                {
+                  "type": "frame",
+                  "id": "TM2vR",
+                  "name": "More Arrow",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "yG35B",
+                      "name": "text",
+                      "fill": "$color-text-muted",
+                      "content": "More ↓",
+                      "fontFamily": "Inter",
+                      "fontSize": 14
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "4bUeD",
+              "name": "Nav Right",
+              "gap": 16,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "WrMIn",
+                  "name": "Search Icon",
+                  "width": 32,
+                  "height": 32,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "uo9ld",
+                      "name": "icon",
+                      "fill": "$color-text-muted",
+                      "content": "⌕",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "wBUYf",
+                  "name": "Join Button",
+                  "fill": "$color-accent",
+                  "cornerRadius": 24,
+                  "padding": [
+                    10,
+                    24
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "28nil",
+                      "name": "text",
+                      "fill": "#FFFFFF",
+                      "content": "Join",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "te3s1",
+          "name": "Hero Section",
+          "width": 1440,
+          "height": 560,
+          "fill": "$color-background",
+          "layout": "vertical",
+          "gap": 32,
+          "padding": 80,
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "ETm3w",
+              "name": "Newsletter Banner",
+              "width": 720,
+              "layout": "vertical",
+              "gap": 16,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "8e48P",
+                  "name": "Hero Title",
+                  "fill": "$color-text",
+                  "textGrowth": "fixed-width",
+                  "width": 680,
+                  "content": "Meet Organic, a minimal and creative blog theme",
+                  "lineHeight": 1.1,
+                  "fontFamily": "Fraunces",
+                  "fontSize": 46,
+                  "letterSpacing": -1
+                },
+                {
+                  "type": "text",
+                  "id": "73lpP",
+                  "name": "Hero Sub",
+                  "fill": "$color-text-muted",
+                  "textGrowth": "fixed-width",
+                  "width": 560,
+                  "content": "Get the email newsletter and unlock access to members-only content and updates.",
+                  "lineHeight": 1.5,
+                  "fontFamily": "Inter",
+                  "fontSize": 15
+                },
+                {
+                  "type": "frame",
+                  "id": "BUEnB",
+                  "name": "Email Form",
+                  "fill": "$color-surface",
+                  "cornerRadius": 28,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "$color-border"
+                  },
+                  "gap": 8,
+                  "padding": [
+                    10,
+                    16
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "7ygKs",
+                      "name": "Input Text",
+                      "fill": "$color-text-subtle",
+                      "content": "Your email address",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "LoRTK",
+                      "name": "Submit Btn",
+                      "fill": "$color-accent",
+                      "cornerRadius": 24,
+                      "padding": [
+                        10,
+                        20
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "KhuHV",
+                          "name": "text",
+                          "fill": "#FFFFFF",
+                          "content": "Subscribe",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "HNkYk",
+          "name": "Featured Posts Section",
+          "width": 1440,
+          "height": 680,
+          "fill": "$color-background",
+          "layout": "vertical",
+          "gap": 32,
+          "padding": [
+            0,
+            80,
+            48,
+            80
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "pViMR",
+              "name": "Featured Posts Header",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "8epVy",
+                  "name": "Header Left",
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "MXMPR",
+                      "name": "Featured Label",
+                      "fill": "$color-text-muted",
+                      "content": "Featured",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500",
+                      "letterSpacing": 0.3
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "DnJEZ",
+              "name": "Divider",
+              "width": 1280,
+              "height": 1,
+              "fill": "$color-border"
+            },
+            {
+              "type": "frame",
+              "id": "6cZQl",
+              "name": "Featured Grid",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "5CdXw",
+                  "name": "Featured Card 1",
+                  "clip": true,
+                  "width": 388,
+                  "height": 540,
+                  "fill": "$color-surface",
+                  "cornerRadius": 20,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "$color-border"
+                  },
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "yfz45",
+                      "name": "Image Placeholder",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "saylessstudio",
+                        "link": "https://unsplash.com/@saylessstudio",
+                        "author": "Sayless studios"
+                      },
+                      "width": 388,
+                      "height": 280,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1769736436858-65a86b395ef7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzQ1MTkwMDN8&ixlib=rb-4.1.0&q=80&w=1080",
+                        "mode": "fill"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "wxwza",
+                          "name": "img-label",
+                          "fill": "$color-text-subtle",
+                          "content": "[photo]",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "m9GZF",
+                      "name": "Body",
+                      "width": 388,
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": 20,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "tinwJ",
+                          "name": "Meta",
+                          "gap": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "F9beM",
+                              "name": "Date",
+                              "fill": "$color-text-muted",
+                              "content": "FEB 12, 2025",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "500",
+                              "letterSpacing": 0.5
+                            },
+                            {
+                              "type": "text",
+                              "id": "q0cxW",
+                              "name": "dot",
+                              "fill": "$color-text-muted",
+                              "content": "—",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "5hrm6",
+                              "name": "Cat",
+                              "fill": "$color-primary",
+                              "content": "LIFESTYLE",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "600",
+                              "letterSpacing": 0.5
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "FUoLa",
+                          "name": "Title",
+                          "fill": "$color-text",
+                          "textGrowth": "fixed-width",
+                          "width": 348,
+                          "content": "How to create a truly organic living space",
+                          "lineHeight": 1.2,
+                          "fontFamily": "Fraunces",
+                          "fontSize": 22,
+                          "letterSpacing": -0.5
+                        },
+                        {
+                          "type": "text",
+                          "id": "pIfQw",
+                          "name": "Excerpt",
+                          "fill": "$color-text-muted",
+                          "textGrowth": "fixed-width",
+                          "width": 348,
+                          "content": "Integer consequat scelerisque eros, in ultrices sem elementum tempor. Praesent pharetra tempor vel.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "6EAVm",
+                          "name": "Author",
+                          "fill": "$color-text-muted",
+                          "content": "by Storied Themes",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "F7Ajc",
+                  "name": "Featured Card 2",
+                  "clip": true,
+                  "width": 388,
+                  "height": 540,
+                  "fill": "$color-surface",
+                  "cornerRadius": 20,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "$color-border"
+                  },
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "rkD2j",
+                      "name": "Image Placeholder",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "wheresalina",
+                        "link": "https://unsplash.com/@wheresalina",
+                        "author": "alina r"
+                      },
+                      "width": 388,
+                      "height": 280,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1678359104706-630989276e41?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzQ1MTkwMDR8&ixlib=rb-4.1.0&q=80&w=1080",
+                        "mode": "fill"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "YSlPY",
+                      "name": "Body",
+                      "width": 388,
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": 20,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "ocD4J",
+                          "name": "Meta",
+                          "gap": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "nOSwh",
+                              "name": "Date",
+                              "fill": "$color-text-muted",
+                              "content": "JAN 19, 2025",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "500",
+                              "letterSpacing": 0.5
+                            },
+                            {
+                              "type": "text",
+                              "id": "sgMTF",
+                              "name": "dot",
+                              "fill": "$color-text-muted",
+                              "content": "—",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "k2pbq",
+                              "name": "Cat",
+                              "fill": "$color-primary",
+                              "content": "LIFESTYLE",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "600",
+                              "letterSpacing": 0.5
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "8O04q",
+                          "name": "Title",
+                          "fill": "$color-text",
+                          "textGrowth": "fixed-width",
+                          "width": 348,
+                          "content": "Skateboarding is a lesson in perseverance",
+                          "lineHeight": 1.2,
+                          "fontFamily": "Fraunces",
+                          "fontSize": 22,
+                          "letterSpacing": -0.5
+                        },
+                        {
+                          "type": "text",
+                          "id": "TCaiT",
+                          "name": "Excerpt",
+                          "fill": "$color-text-muted",
+                          "textGrowth": "fixed-width",
+                          "width": 348,
+                          "content": "Mauris sed ligula libero. Nulla blandit facilisis enim, id porta neque elementum sed.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "kHME3",
+                          "name": "Author",
+                          "fill": "$color-text-muted",
+                          "content": "by Storied Themes",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "3sXpH",
+                  "name": "Featured Card 3",
+                  "clip": true,
+                  "width": 388,
+                  "height": 540,
+                  "fill": "$color-surface",
+                  "cornerRadius": 20,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "$color-border"
+                  },
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "PGp26",
+                      "name": "Image Placeholder",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "bereumann",
+                        "link": "https://unsplash.com/@bereumann",
+                        "author": "Matthias Reumann"
+                      },
+                      "width": 388,
+                      "height": 280,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1589635531411-06affb8f782f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzQ1MTkwMDR8&ixlib=rb-4.1.0&q=80&w=1080",
+                        "mode": "fill"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "EYCIQ",
+                      "name": "Body",
+                      "width": 388,
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": 20,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "cSWqY",
+                          "name": "Meta",
+                          "gap": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "HJGBP",
+                              "name": "Date",
+                              "fill": "$color-text-muted",
+                              "content": "JAN 6, 2025",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "500",
+                              "letterSpacing": 0.5
+                            },
+                            {
+                              "type": "text",
+                              "id": "20AR3",
+                              "name": "dot",
+                              "fill": "$color-text-muted",
+                              "content": "—",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "ohXtW",
+                              "name": "Cat",
+                              "fill": "$color-primary",
+                              "content": "LIFESTYLE, TRAVEL",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "600",
+                              "letterSpacing": 0.5
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "nYdss",
+                          "name": "Title",
+                          "fill": "$color-text",
+                          "textGrowth": "fixed-width",
+                          "width": 348,
+                          "content": "The ultimate road trip guide with amazing views",
+                          "lineHeight": 1.2,
+                          "fontFamily": "Fraunces",
+                          "fontSize": 22,
+                          "letterSpacing": -0.5
+                        },
+                        {
+                          "type": "text",
+                          "id": "piWYF",
+                          "name": "Author",
+                          "fill": "$color-text-muted",
+                          "content": "by Storied Themes",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "2RiOj",
+          "name": "Check Out The Latest Section",
+          "width": 1440,
+          "fill": "$color-background",
+          "layout": "vertical",
+          "gap": 32,
+          "padding": [
+            0,
+            80,
+            48,
+            80
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "ctP19",
+              "name": "Latest Header",
+              "width": "fill_container",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "bYI8u",
+                  "name": "Title",
+                  "fill": "$color-text",
+                  "content": "Check out the latest",
+                  "fontFamily": "Fraunces",
+                  "fontSize": 32,
+                  "letterSpacing": -0.5
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "h2uZn",
+              "name": "Latest Grid",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "4D5Lf",
+                  "name": "Column 1",
+                  "width": 388,
+                  "layout": "vertical",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "lhSWK",
+                      "name": "Row Card A",
+                      "clip": true,
+                      "width": 388,
+                      "height": 200,
+                      "fill": "$color-surface",
+                      "cornerRadius": 16,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "$color-border"
+                      },
+                      "gap": 16,
+                      "padding": 16,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "KJt1B",
+                          "name": "Thumb",
+                          "metadata": {
+                            "type": "unsplash",
+                            "username": "jgrant1",
+                            "link": "https://unsplash.com/@jgrant1",
+                            "author": "Jason Grant"
+                          },
+                          "width": 120,
+                          "height": 168,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1632140573827-5892b95d71ff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzQ1MTkwMTB8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "fill"
+                          },
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "frame",
+                          "id": "sExgu",
+                          "name": "Body",
+                          "width": 220,
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "CC9ra",
+                              "name": "Meta",
+                              "gap": 6,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "LSLo7",
+                                  "name": "Date",
+                                  "fill": "$color-text-muted",
+                                  "content": "FEB 3, 2025",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 11,
+                                  "fontWeight": "500",
+                                  "letterSpacing": 0.3
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "BzpIV",
+                                  "name": "dot",
+                                  "fill": "$color-text-muted",
+                                  "content": "·",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 11,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "TC7h9",
+                                  "name": "Cat",
+                                  "fill": "$color-primary",
+                                  "content": "MORE",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 11,
+                                  "fontWeight": "600",
+                                  "letterSpacing": 0.3
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "Rtnjk",
+                              "name": "Title",
+                              "fill": "$color-text",
+                              "textGrowth": "fixed-width",
+                              "width": 220,
+                              "content": "Simple tips to run your next meeting like a boss",
+                              "lineHeight": 1.2,
+                              "fontFamily": "Fraunces",
+                              "fontSize": 16,
+                              "letterSpacing": -0.3
+                            },
+                            {
+                              "type": "text",
+                              "id": "ZEZbE",
+                              "name": "Author",
+                              "fill": "$color-text-muted",
+                              "content": "by Storied Themes, John Doe",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "pi16p",
+                      "name": "Row Card B",
+                      "clip": true,
+                      "width": 388,
+                      "height": 200,
+                      "fill": "$color-surface",
+                      "cornerRadius": 16,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "$color-border"
+                      },
+                      "gap": 16,
+                      "padding": 16,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "IrGzK",
+                          "name": "Thumb",
+                          "metadata": {
+                            "type": "unsplash",
+                            "username": "p_kuzovkova",
+                            "link": "https://unsplash.com/@p_kuzovkova",
+                            "author": "Polina Kuzovkova"
+                          },
+                          "width": 120,
+                          "height": 168,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1755603461859-9da81ff3afea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzQ1MTkwMTF8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "fill"
+                          },
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "frame",
+                          "id": "6QcUg",
+                          "name": "Body",
+                          "width": 220,
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "dKtx1",
+                              "name": "Meta",
+                              "gap": 6,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "vIRyw",
+                                  "name": "Date",
+                                  "fill": "$color-text-muted",
+                                  "content": "FEB 1, 2025",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 11,
+                                  "fontWeight": "500",
+                                  "letterSpacing": 0.3
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "n5hJp",
+                                  "name": "dot",
+                                  "fill": "$color-text-muted",
+                                  "content": "·",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 11,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "26mWs",
+                                  "name": "Cat",
+                                  "fill": "$color-primary",
+                                  "content": "FOOD",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 11,
+                                  "fontWeight": "600",
+                                  "letterSpacing": 0.3
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "pgZlV",
+                              "name": "Title",
+                              "fill": "$color-text",
+                              "textGrowth": "fixed-width",
+                              "width": 220,
+                              "content": "We review the book getting outside first thing in the morning",
+                              "lineHeight": 1.2,
+                              "fontFamily": "Fraunces",
+                              "fontSize": 16,
+                              "letterSpacing": -0.3
+                            },
+                            {
+                              "type": "text",
+                              "id": "2Bqfn",
+                              "name": "Author",
+                              "fill": "$color-text-muted",
+                              "content": "by Storied Themes",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ogo10",
+                  "name": "Column 2",
+                  "width": 388,
+                  "layout": "vertical",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "HGKO1",
+                      "name": "Row Card C",
+                      "clip": true,
+                      "width": 388,
+                      "height": 200,
+                      "fill": "$color-surface",
+                      "cornerRadius": 16,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "$color-border"
+                      },
+                      "gap": 16,
+                      "padding": 16,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "iauik",
+                          "name": "Thumb",
+                          "metadata": {
+                            "type": "unsplash",
+                            "username": "danist07",
+                            "link": "https://unsplash.com/@danist07",
+                            "author": "Danist Soh"
+                          },
+                          "width": 120,
+                          "height": 168,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1631263088750-38385a5a5124?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzQ1MTkwMTJ8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "fill"
+                          },
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ruP2C",
+                          "name": "Body",
+                          "width": 220,
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "iyYlu",
+                              "name": "Meta",
+                              "gap": 6,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "mTcHr",
+                                  "name": "Date",
+                                  "fill": "$color-text-muted",
+                                  "content": "JAN 28, 2025",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 11,
+                                  "fontWeight": "500",
+                                  "letterSpacing": 0.3
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "ouupq",
+                                  "name": "Cat",
+                                  "fill": "$color-primary",
+                                  "content": "LIFESTYLE",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 11,
+                                  "fontWeight": "600",
+                                  "letterSpacing": 0.3
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "hHs0F",
+                              "name": "Title",
+                              "fill": "$color-text",
+                              "textGrowth": "fixed-width",
+                              "width": 220,
+                              "content": "The benefits of getting outside first thing in the morning",
+                              "lineHeight": 1.2,
+                              "fontFamily": "Fraunces",
+                              "fontSize": 16,
+                              "letterSpacing": -0.3
+                            },
+                            {
+                              "type": "text",
+                              "id": "6Hs04",
+                              "name": "Author",
+                              "fill": "$color-text-muted",
+                              "content": "by Storied Themes",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "qdW4B",
+                      "name": "Row Card D",
+                      "clip": true,
+                      "width": 388,
+                      "height": 200,
+                      "fill": "$color-surface",
+                      "cornerRadius": 16,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "$color-border"
+                      },
+                      "gap": 16,
+                      "padding": 16,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "I3PFC",
+                          "name": "Thumb",
+                          "metadata": {
+                            "type": "unsplash",
+                            "username": "cathypham243",
+                            "link": "https://unsplash.com/@cathypham243",
+                            "author": "CATHY PHAM"
+                          },
+                          "width": 120,
+                          "height": 168,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1513221323698-800407ce0781?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzQ1MTkwMTN8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "fill"
+                          },
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "frame",
+                          "id": "uifCZ",
+                          "name": "Body",
+                          "width": 220,
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "Ojqsx",
+                              "name": "Meta",
+                              "gap": 6,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "mg1C9",
+                                  "name": "Date",
+                                  "fill": "$color-text-muted",
+                                  "content": "JAN 25, 2025",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 11,
+                                  "fontWeight": "500",
+                                  "letterSpacing": 0.3
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "e50Rk",
+                                  "name": "Cat",
+                                  "fill": "$color-primary",
+                                  "content": "FOOD",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 11,
+                                  "fontWeight": "600",
+                                  "letterSpacing": 0.3
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "ggJTQ",
+                              "name": "Title",
+                              "fill": "$color-text",
+                              "textGrowth": "fixed-width",
+                              "width": 220,
+                              "content": "The last cheeseburger recipe you'll ever need",
+                              "lineHeight": 1.2,
+                              "fontFamily": "Fraunces",
+                              "fontSize": 16,
+                              "letterSpacing": -0.3
+                            },
+                            {
+                              "type": "text",
+                              "id": "FfvrU",
+                              "name": "Author",
+                              "fill": "$color-text-muted",
+                              "content": "by John Doe",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "St9qa",
+                  "name": "Column 3 (via grid outer)",
+                  "width": 388,
+                  "layout": "vertical",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "WMsQG",
+                      "name": "Row Card E",
+                      "clip": true,
+                      "width": 388,
+                      "height": 200,
+                      "fill": "$color-surface",
+                      "cornerRadius": 16,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "$color-border"
+                      },
+                      "gap": 16,
+                      "padding": 16,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "vxyti",
+                          "name": "Thumb",
+                          "metadata": {
+                            "type": "unsplash",
+                            "username": "atelierbyvineeth",
+                            "link": "https://unsplash.com/@atelierbyvineeth",
+                            "author": "atelierbyvineeth ..."
+                          },
+                          "width": 120,
+                          "height": 168,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1769614552343-a86788218525?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzQ1MTkwMTR8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "fill"
+                          },
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "frame",
+                          "id": "uqAFN",
+                          "name": "Body",
+                          "width": 220,
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "jUdQk",
+                              "name": "Meta",
+                              "gap": 6,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "0p390",
+                                  "name": "Date",
+                                  "fill": "$color-text-muted",
+                                  "content": "JAN 22, 2025",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 11,
+                                  "fontWeight": "500",
+                                  "letterSpacing": 0.3
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "uWIjG",
+                                  "name": "Cat",
+                                  "fill": "$color-primary",
+                                  "content": "TRAVEL",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 11,
+                                  "fontWeight": "600",
+                                  "letterSpacing": 0.3
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "THAjg",
+                              "name": "Title",
+                              "fill": "$color-text",
+                              "textGrowth": "fixed-width",
+                              "width": 220,
+                              "content": "Tips to be more productive while working while traveling",
+                              "lineHeight": 1.2,
+                              "fontFamily": "Fraunces",
+                              "fontSize": 16,
+                              "letterSpacing": -0.3
+                            },
+                            {
+                              "type": "text",
+                              "id": "0gQww",
+                              "name": "Author",
+                              "fill": "$color-text-muted",
+                              "content": "by Storied Themes",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "2lbr8",
+                      "name": "Row Card F",
+                      "clip": true,
+                      "width": 388,
+                      "height": 200,
+                      "fill": "$color-surface",
+                      "cornerRadius": 16,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "$color-border"
+                      },
+                      "gap": 16,
+                      "padding": 16,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "1s94a",
+                          "name": "Thumb",
+                          "metadata": {
+                            "type": "unsplash",
+                            "username": "veroniquetrudel",
+                            "link": "https://unsplash.com/@veroniquetrudel",
+                            "author": "Véronique Trudel"
+                          },
+                          "width": 120,
+                          "height": 168,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1612366211377-357e2bc523cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzQ1MTkwMTR8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "fill"
+                          },
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "frame",
+                          "id": "vq1mA",
+                          "name": "Body",
+                          "width": 220,
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "B6VjI",
+                              "name": "Meta",
+                              "gap": 6,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "uEmO1",
+                                  "name": "Date",
+                                  "fill": "$color-text-muted",
+                                  "content": "JAN 6, 2025",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 11,
+                                  "fontWeight": "500",
+                                  "letterSpacing": 0.3
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "50iRb",
+                                  "name": "Cat",
+                                  "fill": "$color-primary",
+                                  "content": "LIFESTYLE, TRAVEL",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 11,
+                                  "fontWeight": "600",
+                                  "letterSpacing": 0.3
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "x8qyY",
+                              "name": "Title",
+                              "fill": "$color-text",
+                              "textGrowth": "fixed-width",
+                              "width": 220,
+                              "content": "How to create a truly organic living space that inspires",
+                              "lineHeight": 1.2,
+                              "fontFamily": "Fraunces",
+                              "fontSize": 16,
+                              "letterSpacing": -0.3
+                            },
+                            {
+                              "type": "text",
+                              "id": "eLHaR",
+                              "name": "Author",
+                              "fill": "$color-text-muted",
+                              "content": "by Storied Themes",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "hZZJq",
+          "name": "Footer",
+          "width": 1440,
+          "height": 320,
+          "fill": "$color-surface",
+          "stroke": {
+            "thickness": 1,
+            "fill": "$color-border"
+          },
+          "layout": "vertical",
+          "gap": 32,
+          "padding": [
+            48,
+            80,
+            32,
+            80
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "K4ces",
+              "name": "Footer Top",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "LCPaS",
+                  "name": "Brand Column",
+                  "width": 300,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Xi3Yr",
+                      "name": "Logo",
+                      "fill": "$color-text",
+                      "content": "Organic",
+                      "fontFamily": "Fraunces",
+                      "fontSize": 18,
+                      "letterSpacing": -0.5
+                    },
+                    {
+                      "type": "text",
+                      "id": "nh4JM",
+                      "name": "Tagline",
+                      "fill": "$color-text-muted",
+                      "textGrowth": "fixed-width",
+                      "width": 280,
+                      "content": "Organic is a minimal theme that will surely leave an impact on your audience.",
+                      "lineHeight": 1.5,
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "1T6fG",
+                      "name": "Footer Email Form",
+                      "fill": "$color-surface",
+                      "cornerRadius": 24,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "$color-border"
+                      },
+                      "gap": 8,
+                      "padding": [
+                        8,
+                        12
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "dwRAR",
+                          "name": "Input",
+                          "fill": "$color-text-subtle",
+                          "content": "Your email address",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "oRBxi",
+                          "name": "Submit",
+                          "fill": "$color-accent",
+                          "cornerRadius": 20,
+                          "padding": [
+                            8,
+                            16
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "SW29T",
+                              "name": "text",
+                              "fill": "#FFFFFF",
+                              "content": "Subscribe",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Kpba2",
+                  "name": "Footer Columns",
+                  "gap": 48,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "1iU2I",
+                      "name": "Col Social",
+                      "width": 100,
+                      "layout": "vertical",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "8HR9O",
+                          "name": "Title",
+                          "fill": "$color-text",
+                          "content": "Social",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Fqu0j",
+                          "name": "Instagram",
+                          "fill": "$color-text-muted",
+                          "content": "Instagram",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "IqFuq",
+                          "name": "Pinterest",
+                          "fill": "$color-text-muted",
+                          "content": "Pinterest",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "AJzdd",
+                          "name": "Facebook",
+                          "fill": "$color-text-muted",
+                          "content": "Facebook",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "zeC7X",
+                      "name": "Col Tags",
+                      "width": 100,
+                      "layout": "vertical",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "7rjDk",
+                          "name": "Title",
+                          "fill": "$color-text",
+                          "content": "Tags",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "LtIx6",
+                          "name": "Lifestyle",
+                          "fill": "$color-text-muted",
+                          "content": "Lifestyle",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "gUMiD",
+                          "name": "Health",
+                          "fill": "$color-text-muted",
+                          "content": "Health",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "0P1nX",
+                          "name": "Travel",
+                          "fill": "$color-text-muted",
+                          "content": "Travel",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "MU2T5",
+                      "name": "Col About",
+                      "width": 100,
+                      "layout": "vertical",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "YBgu9",
+                          "name": "Title",
+                          "fill": "$color-text",
+                          "content": "About",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "rOhSN",
+                          "name": "Authors",
+                          "fill": "$color-text-muted",
+                          "content": "Authors",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "uIcNl",
+                          "name": "Tags",
+                          "fill": "$color-text-muted",
+                          "content": "Tags",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "XcE0j",
+                          "name": "Subscribe",
+                          "fill": "$color-text-muted",
+                          "content": "Subscribe",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "gkgMj",
+              "name": "Copyright",
+              "fill": "$color-text-subtle",
+              "content": "© 2026 Organic. Published with autopublishai.com",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "UEBpD",
+      "x": 3120,
+      "y": 0,
+      "name": "Screen 2 — Desktop Tag Page: Lifestyle",
+      "width": 1440,
+      "fill": "$color-background",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "PiREJ",
+          "name": "Navbar",
+          "width": 1440,
+          "height": 72,
+          "fill": "$color-surface",
+          "stroke": {
+            "align": "outside",
+            "thickness": 1,
+            "fill": "$color-border"
+          },
+          "padding": [
+            0,
+            80
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "08Hvv",
+              "name": "Logo",
+              "fill": "$color-text",
+              "content": "Organic",
+              "fontFamily": "Fraunces",
+              "fontSize": 20,
+              "letterSpacing": -0.5
+            },
+            {
+              "type": "frame",
+              "id": "1kQkw",
+              "name": "Nav Center",
+              "gap": 32,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "E9kgJ",
+                  "name": "Link Lifestyle Active",
+                  "fill": "$color-accent",
+                  "content": "Lifestyle",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "text",
+                  "id": "proHC",
+                  "name": "Link Food",
+                  "fill": "$color-text",
+                  "content": "Food",
+                  "fontFamily": "Inter",
+                  "fontSize": 14
+                },
+                {
+                  "type": "text",
+                  "id": "22Bbm",
+                  "name": "Link Travel",
+                  "fill": "$color-text",
+                  "content": "Travel",
+                  "fontFamily": "Inter",
+                  "fontSize": 14
+                },
+                {
+                  "type": "text",
+                  "id": "57i8T",
+                  "name": "More",
+                  "fill": "$color-text-muted",
+                  "content": "More ↓",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "PLz5D",
+              "name": "Nav Right",
+              "gap": 16,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "20lGf",
+                  "name": "Search",
+                  "width": 32,
+                  "height": 32,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "3Tohl",
+                      "name": "icon",
+                      "fill": "$color-text-muted",
+                      "content": "⌕",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "8nHwg",
+                  "name": "Join Button",
+                  "fill": "$color-accent",
+                  "cornerRadius": 24,
+                  "padding": [
+                    10,
+                    24
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "OfdnT",
+                      "name": "text",
+                      "fill": "#FFFFFF",
+                      "content": "Join",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "bq1Gf",
+          "name": "Tag Hero",
+          "width": 1440,
+          "height": 200,
+          "fill": "$color-background",
+          "gap": 40,
+          "padding": [
+            0,
+            80
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "ptm6B",
+              "name": "Tag Image",
+              "metadata": {
+                "type": "unsplash",
+                "username": "dermanuskript",
+                "link": "https://unsplash.com/@dermanuskript",
+                "author": "Emanuel Haas"
+              },
+              "width": 96,
+              "height": 96,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "https://images.unsplash.com/photo-1761567551118-2dc9e58402fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzQ1MTkwMDl8&ixlib=rb-4.1.0&q=80&w=1080",
+                "mode": "fill"
+              },
+              "cornerRadius": 20
+            },
+            {
+              "type": "frame",
+              "id": "uKp6H",
+              "name": "Tag Info",
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "imlVW",
+                  "name": "Tag Title",
+                  "fill": "$color-text",
+                  "content": "Lifestyle",
+                  "fontFamily": "Fraunces",
+                  "fontSize": 40,
+                  "letterSpacing": -1
+                },
+                {
+                  "type": "text",
+                  "id": "4GTIp",
+                  "name": "Tag Description",
+                  "fill": "$color-text-muted",
+                  "textGrowth": "fixed-width",
+                  "width": 680,
+                  "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris semper rutrum nulla, eget blandit sem iaculis at.",
+                  "lineHeight": 1.5,
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "eEWTr",
+          "name": "Divider",
+          "width": 1440,
+          "height": 1,
+          "fill": "$color-border"
+        },
+        {
+          "type": "frame",
+          "id": "vpAmK",
+          "name": "Posts Count Label",
+          "width": 1440,
+          "height": 56,
+          "fill": "$color-background",
+          "padding": [
+            0,
+            80
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "CHCLU",
+              "name": "Label Text",
+              "fill": "$color-text-muted",
+              "content": "4 posts tagged in Lifestyle",
+              "fontFamily": "Inter",
+              "fontSize": 14
+            },
+            {
+              "type": "text",
+              "id": "81AEo",
+              "name": "Label Bold",
+              "fill": "$color-text",
+              "content": "Lifestyle",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "500"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "y3vSN",
+          "name": "Posts Grid",
+          "width": 1440,
+          "fill": "$color-background",
+          "layout": "vertical",
+          "gap": 32,
+          "padding": [
+            0,
+            80,
+            64,
+            80
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "E7K9g",
+              "name": "Row 1",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ln4su",
+                  "name": "Card 1",
+                  "clip": true,
+                  "width": 628,
+                  "height": 580,
+                  "fill": "$color-surface",
+                  "cornerRadius": 20,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "$color-border"
+                  },
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "jplXW",
+                      "name": "Img",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "serenatyrrell",
+                        "link": "https://unsplash.com/@serenatyrrell",
+                        "author": "Serena Tyrrell"
+                      },
+                      "width": 628,
+                      "height": 360,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1714859100417-112ec137df6c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzQ1MTkzNDZ8&ixlib=rb-4.1.0&q=80&w=1080",
+                        "mode": "fill"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Wlvbi",
+                      "name": "Body",
+                      "width": 628,
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "9pg6C",
+                          "name": "Meta",
+                          "gap": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "SJdfr",
+                              "name": "Date",
+                              "fill": "$color-text-muted",
+                              "content": "FEB 12, 2025",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "500",
+                              "letterSpacing": 0.5
+                            },
+                            {
+                              "type": "text",
+                              "id": "aCyNF",
+                              "name": "dash",
+                              "fill": "$color-text-muted",
+                              "content": "—",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "D5YzM",
+                              "name": "Cat",
+                              "fill": "$color-primary",
+                              "content": "LIFESTYLE",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "600",
+                              "letterSpacing": 0.5
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "CUZxG",
+                          "name": "Title",
+                          "fill": "$color-text",
+                          "textGrowth": "fixed-width",
+                          "width": 580,
+                          "content": "How to create a truly organic living space",
+                          "lineHeight": 1.2,
+                          "fontFamily": "Fraunces",
+                          "fontSize": 24,
+                          "letterSpacing": -0.5
+                        },
+                        {
+                          "type": "text",
+                          "id": "ELxnd",
+                          "name": "Excerpt",
+                          "fill": "$color-text-muted",
+                          "textGrowth": "fixed-width",
+                          "width": 580,
+                          "content": "Integer consequat scelerisque eros, in ultrices sem elementum tempor. Praesent pharetra tempor velit, sit amet efficitur leo blandit vel.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "p6jBL",
+                          "name": "Author",
+                          "fill": "$color-text-muted",
+                          "content": "by Storied Themes",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "oYZYL",
+                  "name": "Card 2",
+                  "clip": true,
+                  "width": 628,
+                  "height": 580,
+                  "fill": "$color-surface",
+                  "cornerRadius": 20,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "$color-border"
+                  },
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "FmVtz",
+                      "name": "Img",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "jhonkasalo",
+                        "link": "https://unsplash.com/@jhonkasalo",
+                        "author": "Joakim Honkasalo"
+                      },
+                      "width": 628,
+                      "height": 360,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1510488826999-456298dbb023?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzQ1MTkwMDZ8&ixlib=rb-4.1.0&q=80&w=1080",
+                        "mode": "fill"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "bzom1",
+                      "name": "Body",
+                      "width": 628,
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "BEKxI",
+                          "name": "Meta",
+                          "gap": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "jYgfg",
+                              "name": "Date",
+                              "fill": "$color-text-muted",
+                              "content": "JAN 19, 2025",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "500",
+                              "letterSpacing": 0.5
+                            },
+                            {
+                              "type": "text",
+                              "id": "vdVLQ",
+                              "name": "dash",
+                              "fill": "$color-text-muted",
+                              "content": "—",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "qkvXi",
+                              "name": "Cat",
+                              "fill": "$color-primary",
+                              "content": "LIFESTYLE",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "600",
+                              "letterSpacing": 0.5
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "VA5eu",
+                          "name": "Title",
+                          "fill": "$color-text",
+                          "textGrowth": "fixed-width",
+                          "width": 580,
+                          "content": "Skateboarding is a lesson in perseverance",
+                          "lineHeight": 1.2,
+                          "fontFamily": "Fraunces",
+                          "fontSize": 24,
+                          "letterSpacing": -0.5
+                        },
+                        {
+                          "type": "text",
+                          "id": "MNOgE",
+                          "name": "Excerpt",
+                          "fill": "$color-text-muted",
+                          "textGrowth": "fixed-width",
+                          "width": 580,
+                          "content": "Mauris sed ligula libero. Nulla blandit facilisis enim, id porta neque elementum sed. Morbi feugiat tincidunt mauris.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "D6hkh",
+                          "name": "Author",
+                          "fill": "$color-text-muted",
+                          "content": "by Storied Themes",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "zfKmQ",
+              "name": "Row 2",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ZIz2O",
+                  "name": "Card 3",
+                  "clip": true,
+                  "width": 628,
+                  "height": 580,
+                  "fill": "$color-surface",
+                  "cornerRadius": 20,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "$color-border"
+                  },
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "AB0x5",
+                      "name": "Img",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "nikita_pishchugin",
+                        "link": "https://unsplash.com/@nikita_pishchugin",
+                        "author": "Nikita Pishchugin"
+                      },
+                      "width": 628,
+                      "height": 360,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1771424779775-59cc49b24f40?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzQ1MTkzNDd8&ixlib=rb-4.1.0&q=80&w=1080",
+                        "mode": "fill"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "BUBY9",
+                      "name": "Body",
+                      "width": 628,
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "SdeAY",
+                          "name": "Meta",
+                          "gap": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "f9cIB",
+                              "name": "Date",
+                              "fill": "$color-text-muted",
+                              "content": "JAN 6, 2025",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "500",
+                              "letterSpacing": 0.5
+                            },
+                            {
+                              "type": "text",
+                              "id": "4wMzY",
+                              "name": "dash",
+                              "fill": "$color-text-muted",
+                              "content": "—",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "1egBO",
+                              "name": "Cat",
+                              "fill": "$color-primary",
+                              "content": "LIFESTYLE, TRAVEL",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "600",
+                              "letterSpacing": 0.5
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "emUfr",
+                          "name": "Title",
+                          "fill": "$color-text",
+                          "textGrowth": "fixed-width",
+                          "width": 580,
+                          "content": "The ultimate road trip guide with amazing views",
+                          "lineHeight": 1.2,
+                          "fontFamily": "Fraunces",
+                          "fontSize": 24,
+                          "letterSpacing": -0.5
+                        },
+                        {
+                          "type": "text",
+                          "id": "nahSU",
+                          "name": "Excerpt",
+                          "fill": "$color-text-muted",
+                          "textGrowth": "fixed-width",
+                          "width": 580,
+                          "content": "Curabitur purus enim, fermentum feugiat tincidunt scelerisque, molestie at nulla.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "MbpPn",
+                          "name": "Author",
+                          "fill": "$color-text-muted",
+                          "content": "by Storied Themes",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "K0QvQ",
+                  "name": "Card 4",
+                  "clip": true,
+                  "width": 628,
+                  "height": 580,
+                  "fill": "$color-surface",
+                  "cornerRadius": 20,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "$color-border"
+                  },
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "brmuH",
+                      "name": "Img",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "dibakar16roy",
+                        "link": "https://unsplash.com/@dibakar16roy",
+                        "author": "Dibakar Roy"
+                      },
+                      "width": 628,
+                      "height": 360,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1662404582616-41649fc63416?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzQ1MTkwMDh8&ixlib=rb-4.1.0&q=80&w=1080",
+                        "mode": "fill"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "KJBCx",
+                      "name": "Body",
+                      "width": 628,
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "7rydI",
+                          "name": "Meta",
+                          "gap": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "3G2W8",
+                              "name": "Date",
+                              "fill": "$color-text-muted",
+                              "content": "DEC 26, 2024",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "500",
+                              "letterSpacing": 0.5
+                            },
+                            {
+                              "type": "text",
+                              "id": "jtAny",
+                              "name": "dash",
+                              "fill": "$color-text-muted",
+                              "content": "—",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "M5PIR",
+                              "name": "Cat",
+                              "fill": "$color-primary",
+                              "content": "LIFESTYLE",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "600",
+                              "letterSpacing": 0.5
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "Ino5W",
+                          "name": "Title",
+                          "fill": "$color-text",
+                          "textGrowth": "fixed-width",
+                          "width": 580,
+                          "content": "How fast fashion can have a negative impact",
+                          "lineHeight": 1.2,
+                          "fontFamily": "Fraunces",
+                          "fontSize": 24,
+                          "letterSpacing": -0.5
+                        },
+                        {
+                          "type": "text",
+                          "id": "7jwqw",
+                          "name": "Excerpt",
+                          "fill": "$color-text-muted",
+                          "textGrowth": "fixed-width",
+                          "width": 580,
+                          "content": "Nullam arcu ante, pellentesque in dignissim vel, blandit sed turpis. Nam iaculis tincidunt lacus nec viverra. Quisque gravida odio fringilla.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "SGUFu",
+                          "name": "Author",
+                          "fill": "$color-text-muted",
+                          "content": "by Storied Themes",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Ax5ue",
+          "name": "Footer",
+          "width": 1440,
+          "height": 320,
+          "fill": "$color-surface",
+          "stroke": {
+            "thickness": 1,
+            "fill": "$color-border"
+          },
+          "layout": "vertical",
+          "gap": 32,
+          "padding": [
+            48,
+            80,
+            32,
+            80
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "kuvVj",
+              "name": "Footer Top",
+              "justifyContent": "space_between",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "EnApK",
+                  "name": "Brand Column",
+                  "width": 300,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "qJN0t",
+                      "name": "Logo",
+                      "fill": "$color-text",
+                      "content": "Organic",
+                      "fontFamily": "Fraunces",
+                      "fontSize": 18,
+                      "letterSpacing": -0.5
+                    },
+                    {
+                      "type": "text",
+                      "id": "HrALk",
+                      "name": "Tagline",
+                      "fill": "$color-text-muted",
+                      "textGrowth": "fixed-width",
+                      "width": 280,
+                      "content": "Organic is a minimal theme that will surely leave an impact on your audience.",
+                      "lineHeight": 1.5,
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "RB5ed",
+                  "name": "Footer Columns",
+                  "gap": 48,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "yhPGT",
+                      "name": "Social",
+                      "width": 100,
+                      "layout": "vertical",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "6XiNs",
+                          "name": "Title",
+                          "fill": "$color-text",
+                          "content": "Social",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Fh1fL",
+                          "name": "Instagram",
+                          "fill": "$color-text-muted",
+                          "content": "Instagram",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "N4Ack",
+                          "name": "Pinterest",
+                          "fill": "$color-text-muted",
+                          "content": "Pinterest",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Rz5fh",
+                      "name": "Tags",
+                      "width": 100,
+                      "layout": "vertical",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "qHFb1",
+                          "name": "Title",
+                          "fill": "$color-text",
+                          "content": "Tags",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "jcRxu",
+                          "name": "Lifestyle",
+                          "fill": "$color-text-muted",
+                          "content": "Lifestyle",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "J7vjl",
+                          "name": "Health",
+                          "fill": "$color-text-muted",
+                          "content": "Health",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Tjnx0",
+                      "name": "About",
+                      "width": 100,
+                      "layout": "vertical",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "AgSz7",
+                          "name": "Title",
+                          "fill": "$color-text",
+                          "content": "About",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "yrmsW",
+                          "name": "Authors",
+                          "fill": "$color-text-muted",
+                          "content": "Authors",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "IL1ey",
+                          "name": "Subscribe",
+                          "fill": "$color-text-muted",
+                          "content": "Subscribe",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "hPciM",
+              "name": "Copyright",
+              "fill": "$color-text-subtle",
+              "content": "© 2026 Organic. Published with autopublishai.com",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "YEyqC",
+      "x": 4640,
+      "y": 0,
+      "name": "Screen 3 — Mobile Homepage",
+      "width": 390,
+      "height": 2400,
+      "fill": "$color-background",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "t6GtB",
+          "name": "Navbar",
+          "width": 390,
+          "height": 56,
+          "fill": "$color-background",
+          "stroke": {
+            "thickness": 1,
+            "fill": "$color-border"
+          },
+          "padding": [
+            0,
+            20
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "lDSCe",
+              "name": "Logo",
+              "fill": "$color-text",
+              "content": "Organic",
+              "fontFamily": "Fraunces",
+              "fontSize": 20,
+              "letterSpacing": -0.5
+            },
+            {
+              "type": "frame",
+              "id": "jZdSq",
+              "name": "Icons",
+              "gap": 16,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "if3fm",
+                  "name": "Search",
+                  "fill": "$color-text-muted",
+                  "content": "⌕",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "nnbrB",
+                  "name": "Menu",
+                  "width": 24,
+                  "height": 16,
+                  "layout": "vertical",
+                  "gap": 5,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "1B0qH",
+                      "name": "l1",
+                      "width": 24,
+                      "height": 2,
+                      "fill": "$color-text"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "FMwnk",
+                      "name": "l2",
+                      "width": 24,
+                      "height": 2,
+                      "fill": "$color-text"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "NA1jH",
+                      "name": "l3",
+                      "width": 18,
+                      "height": 2,
+                      "fill": "$color-text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "HhBr7",
+          "name": "Hero",
+          "width": 390,
+          "fill": "$color-primary",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": [
+            40,
+            24
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "nb0E4",
+              "name": "Tag",
+              "fill": "#EEF3EF",
+              "content": "EDITORIAL BLOG THEME",
+              "fontFamily": "Inter",
+              "fontSize": 10,
+              "fontWeight": "600",
+              "letterSpacing": 1
+            },
+            {
+              "type": "text",
+              "id": "43RY7",
+              "name": "Title",
+              "fill": "#FFFFFF",
+              "textGrowth": "fixed-width",
+              "width": 342,
+              "content": "Stories worth reading, delivered weekly",
+              "lineHeight": 1.15,
+              "fontFamily": "Fraunces",
+              "fontSize": 34,
+              "letterSpacing": -1
+            },
+            {
+              "type": "text",
+              "id": "DztDv",
+              "name": "Subtitle",
+              "fill": "#FFFFFFB3",
+              "textGrowth": "fixed-width",
+              "width": 342,
+              "content": "Curated lifestyle, travel, and culture directly to your inbox.",
+              "lineHeight": 1.5,
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "BcOjt",
+              "name": "Form",
+              "clip": true,
+              "width": 342,
+              "height": 48,
+              "fill": "#FFFFFF",
+              "cornerRadius": 24,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Eoc1q",
+                  "name": "Input",
+                  "fill": "$color-text-muted",
+                  "content": "Your email address",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "YuD3B",
+                  "name": "Button",
+                  "width": 110,
+                  "height": 48,
+                  "fill": "$color-accent",
+                  "cornerRadius": 24,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "56mge",
+                      "name": "Label",
+                      "fill": "#FFFFFF",
+                      "content": "Subscribe",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "uLiGF",
+          "name": "Featured Section",
+          "width": 390,
+          "layout": "vertical",
+          "gap": 16,
+          "padding": [
+            32,
+            20,
+            24,
+            20
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "cvgQt",
+              "name": "Heading",
+              "width": 350,
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Kajdh",
+                  "name": "Label",
+                  "fill": "$color-text",
+                  "content": "Featured Posts",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "DQEFZ",
+                  "name": "See all",
+                  "fill": "$color-primary",
+                  "content": "See all →",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Pqe1b",
+              "name": "Featured Card",
+              "clip": true,
+              "width": 350,
+              "height": 420,
+              "fill": "$color-surface",
+              "cornerRadius": 16,
+              "stroke": {
+                "thickness": 1,
+                "fill": "$color-border"
+              },
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "rL54O",
+                  "name": "Img",
+                  "metadata": {
+                    "type": "unsplash",
+                    "username": "sannisahil",
+                    "link": "https://unsplash.com/@sannisahil",
+                    "author": "Sanni Sahil"
+                  },
+                  "width": 350,
+                  "height": 220,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "https://images.unsplash.com/photo-1655990913739-0d6461da2ae4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzQ1MTkwMDh8&ixlib=rb-4.1.0&q=80&w=1080",
+                    "mode": "fill"
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "X8HDl",
+                  "name": "Body",
+                  "width": 350,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "padding": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "dnPT9",
+                      "name": "Meta",
+                      "gap": 6,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "cnlJO",
+                          "name": "Date",
+                          "fill": "$color-text-muted",
+                          "content": "FEB 2, 2025",
+                          "fontFamily": "Inter",
+                          "fontSize": 10,
+                          "fontWeight": "500",
+                          "letterSpacing": 0.5
+                        },
+                        {
+                          "type": "text",
+                          "id": "2K5Xw",
+                          "name": "dash",
+                          "fill": "$color-text-muted",
+                          "content": "—",
+                          "fontFamily": "Inter",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "SY9NZ",
+                          "name": "Cat",
+                          "fill": "$color-primary",
+                          "content": "LIFESTYLE",
+                          "fontFamily": "Inter",
+                          "fontSize": 10,
+                          "fontWeight": "600",
+                          "letterSpacing": 0.5
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "0Wc9Z",
+                      "name": "Title",
+                      "fill": "$color-text",
+                      "textGrowth": "fixed-width",
+                      "width": 310,
+                      "content": "The Minimalist's guide to living with less and loving it",
+                      "lineHeight": 1.2,
+                      "fontFamily": "Fraunces",
+                      "fontSize": 22,
+                      "letterSpacing": -0.5
+                    },
+                    {
+                      "type": "text",
+                      "id": "5GCPg",
+                      "name": "Author",
+                      "fill": "$color-text-muted",
+                      "content": "by Storied Themes",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "4xkkf",
+          "name": "Latest Section",
+          "width": 390,
+          "fill": "$color-surface",
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "8eeHE",
+              "name": "Header",
+              "width": 390,
+              "height": 48,
+              "padding": [
+                0,
+                20
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "nsVnY",
+                  "name": "Label",
+                  "fill": "$color-text",
+                  "content": "Latest Articles",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "VEI0B",
+              "name": "Article Row 1",
+              "width": 390,
+              "height": 88,
+              "stroke": {
+                "thickness": 1,
+                "fill": "$color-border"
+              },
+              "gap": 14,
+              "padding": [
+                0,
+                20
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ZfHBU",
+                  "name": "Thumb",
+                  "metadata": {
+                    "type": "unsplash",
+                    "username": "maxime_dore",
+                    "link": "https://unsplash.com/@maxime_dore",
+                    "author": "Maxime Doré"
+                  },
+                  "width": 72,
+                  "height": 64,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "https://images.unsplash.com/photo-1760970277433-fc4153fcf020?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzQ1MTkwMTV8&ixlib=rb-4.1.0&q=80&w=1080",
+                    "mode": "fill"
+                  },
+                  "cornerRadius": 10
+                },
+                {
+                  "type": "frame",
+                  "id": "KcUKH",
+                  "name": "Info",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "C0Bw6",
+                      "name": "Cat",
+                      "fill": "$color-primary",
+                      "content": "LIFESTYLE",
+                      "fontFamily": "Inter",
+                      "fontSize": 10,
+                      "fontWeight": "600",
+                      "letterSpacing": 0.5
+                    },
+                    {
+                      "type": "text",
+                      "id": "0FWb3",
+                      "name": "Title",
+                      "fill": "$color-text",
+                      "textGrowth": "fixed-width",
+                      "width": 264,
+                      "content": "Skateboarding is a lesson in perseverance",
+                      "lineHeight": 1.2,
+                      "fontFamily": "Fraunces",
+                      "fontSize": 14
+                    },
+                    {
+                      "type": "text",
+                      "id": "NiAKF",
+                      "name": "Date",
+                      "fill": "$color-text-muted",
+                      "content": "JAN 19, 2025",
+                      "fontFamily": "Inter",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "90HPj",
+              "name": "Article Row 2",
+              "width": 390,
+              "height": 88,
+              "stroke": {
+                "thickness": 1,
+                "fill": "$color-border"
+              },
+              "gap": 14,
+              "padding": [
+                0,
+                20
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "cVUN8",
+                  "name": "Thumb",
+                  "metadata": {
+                    "type": "unsplash",
+                    "username": "peter_beke",
+                    "link": "https://unsplash.com/@peter_beke",
+                    "author": "Peter Beke"
+                  },
+                  "width": 72,
+                  "height": 64,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "https://images.unsplash.com/photo-1759163102796-6b3cc3f6ed7f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzQ1MTkwMTZ8&ixlib=rb-4.1.0&q=80&w=1080",
+                    "mode": "fill"
+                  },
+                  "cornerRadius": 10
+                },
+                {
+                  "type": "frame",
+                  "id": "601sa",
+                  "name": "Info",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "lPc3M",
+                      "name": "Cat",
+                      "fill": "$color-primary",
+                      "content": "TRAVEL",
+                      "fontFamily": "Inter",
+                      "fontSize": 10,
+                      "fontWeight": "600",
+                      "letterSpacing": 0.5
+                    },
+                    {
+                      "type": "text",
+                      "id": "EDnt4",
+                      "name": "Title",
+                      "fill": "$color-text",
+                      "textGrowth": "fixed-width",
+                      "width": 264,
+                      "content": "The ultimate road trip guide with amazing views",
+                      "lineHeight": 1.2,
+                      "fontFamily": "Fraunces",
+                      "fontSize": 14
+                    },
+                    {
+                      "type": "text",
+                      "id": "0XDRd",
+                      "name": "Date",
+                      "fill": "$color-text-muted",
+                      "content": "JAN 6, 2025",
+                      "fontFamily": "Inter",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "CpAOp",
+              "name": "Article Row 3",
+              "width": 390,
+              "height": 88,
+              "stroke": {
+                "thickness": 1,
+                "fill": "$color-border"
+              },
+              "gap": 14,
+              "padding": [
+                0,
+                20
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "mBlIl",
+                  "name": "Thumb",
+                  "metadata": {
+                    "type": "unsplash",
+                    "username": "soltanimedia",
+                    "link": "https://unsplash.com/@soltanimedia",
+                    "author": "Amirhossein Soltani"
+                  },
+                  "width": 72,
+                  "height": 64,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "https://images.unsplash.com/photo-1708234114248-ca1ec82405d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzQ1MTkwMTd8&ixlib=rb-4.1.0&q=80&w=1080",
+                    "mode": "fill"
+                  },
+                  "cornerRadius": 10
+                },
+                {
+                  "type": "frame",
+                  "id": "sPfpF",
+                  "name": "Info",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "OHQEo",
+                      "name": "Cat",
+                      "fill": "$color-primary",
+                      "content": "LIFESTYLE",
+                      "fontFamily": "Inter",
+                      "fontSize": 10,
+                      "fontWeight": "600",
+                      "letterSpacing": 0.5
+                    },
+                    {
+                      "type": "text",
+                      "id": "cjpMB",
+                      "name": "Title",
+                      "fill": "$color-text",
+                      "textGrowth": "fixed-width",
+                      "width": 264,
+                      "content": "How fast fashion can have a negative impact",
+                      "lineHeight": 1.2,
+                      "fontFamily": "Fraunces",
+                      "fontSize": 14
+                    },
+                    {
+                      "type": "text",
+                      "id": "uTrD8",
+                      "name": "Date",
+                      "fill": "$color-text-muted",
+                      "content": "DEC 26, 2024",
+                      "fontFamily": "Inter",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "UGX2H",
+          "name": "Tags Section",
+          "width": 390,
+          "fill": "$color-surface-muted",
+          "layout": "vertical",
+          "gap": 14,
+          "padding": [
+            28,
+            20
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "jcPBF",
+              "name": "Label",
+              "fill": "$color-text",
+              "content": "Explore Tags",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "600"
+            },
+            {
+              "type": "frame",
+              "id": "4USol",
+              "name": "Tags Row",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "PSGE5",
+                  "name": "Lifestyle",
+                  "fill": "$color-accent-light",
+                  "cornerRadius": 20,
+                  "padding": [
+                    6,
+                    14
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "TSEbl",
+                      "name": "l",
+                      "fill": "$color-accent",
+                      "content": "Lifestyle",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ZeHrL",
+                  "name": "Travel",
+                  "fill": "$color-accent-light",
+                  "cornerRadius": 20,
+                  "padding": [
+                    6,
+                    14
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "vjIMh",
+                      "name": "l",
+                      "fill": "$color-accent",
+                      "content": "Travel",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "eGy07",
+                  "name": "Food",
+                  "fill": "$color-accent-light",
+                  "cornerRadius": 20,
+                  "padding": [
+                    6,
+                    14
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "uHH7y",
+                      "name": "l",
+                      "fill": "$color-accent",
+                      "content": "Food & Drink",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "oiTMS",
+          "name": "Footer",
+          "width": 390,
+          "fill": "$color-surface",
+          "stroke": {
+            "thickness": 1,
+            "fill": "$color-border"
+          },
+          "layout": "vertical",
+          "gap": 20,
+          "padding": [
+            32,
+            20,
+            24,
+            20
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "I90oY",
+              "name": "Logo",
+              "fill": "$color-text",
+              "content": "Organic",
+              "fontFamily": "Fraunces",
+              "fontSize": 18,
+              "letterSpacing": -0.5
+            },
+            {
+              "type": "text",
+              "id": "Ek47R",
+              "name": "Tagline",
+              "fill": "$color-text-muted",
+              "content": "An editorial blog about living beautifully.",
+              "lineHeight": 1.5,
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "pZxoM",
+              "name": "Links",
+              "gap": 20,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "ALYNq",
+                  "name": "Home",
+                  "fill": "$color-text-muted",
+                  "content": "Home",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "5elfu",
+                  "name": "About",
+                  "fill": "$color-text-muted",
+                  "content": "About",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "vueRK",
+                  "name": "Tags",
+                  "fill": "$color-text-muted",
+                  "content": "Tags",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "CSPhs",
+              "name": "Copyright",
+              "fill": "$color-text-subtle",
+              "content": "© 2026 Organic — Published with autopublishai.com",
+              "fontFamily": "Inter",
+              "fontSize": 11,
+              "fontWeight": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "rHoLH",
+      "x": 5110,
+      "y": 0,
+      "name": "Screen 4 — Mobile Menu Overlay",
+      "width": 390,
+      "height": 844,
+      "fill": "$color-accent",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "IpSVf",
+          "name": "Header",
+          "width": 390,
+          "height": 56,
+          "padding": [
+            0,
+            20
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "SFG4k",
+              "name": "Logo",
+              "fill": "#FFFFFF",
+              "content": "Organic",
+              "fontFamily": "Fraunces",
+              "fontSize": 20,
+              "letterSpacing": -0.5
+            },
+            {
+              "type": "text",
+              "id": "2TH3E",
+              "name": "Close",
+              "fill": "#FFFFFF",
+              "content": "✕",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "jkv7v",
+          "name": "Divider",
+          "width": 390,
+          "height": 1,
+          "fill": "#FFFFFF26"
+        },
+        {
+          "type": "frame",
+          "id": "gqgK1",
+          "name": "Nav Links",
+          "width": 390,
+          "layout": "vertical",
+          "padding": [
+            32,
+            20,
+            0,
+            20
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "1YEZT",
+              "name": "Lifestyle",
+              "width": 350,
+              "height": 64,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#FFFFFF26"
+              },
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "NGB3q",
+                  "name": "text",
+                  "fill": "#FFFFFF",
+                  "content": "Lifestyle",
+                  "fontFamily": "Fraunces",
+                  "fontSize": 32,
+                  "letterSpacing": -0.5
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "CYYpx",
+              "name": "Food",
+              "width": 350,
+              "height": 64,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#FFFFFF26"
+              },
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "uX2oQ",
+                  "name": "text",
+                  "fill": "#FFFFFF",
+                  "content": "Food & Drink",
+                  "fontFamily": "Fraunces",
+                  "fontSize": 32,
+                  "letterSpacing": -0.5
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "miflT",
+              "name": "Travel",
+              "width": 350,
+              "height": 64,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#FFFFFF26"
+              },
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "rXwja",
+                  "name": "text",
+                  "fill": "#FFFFFF",
+                  "content": "Travel",
+                  "fontFamily": "Fraunces",
+                  "fontSize": 32,
+                  "letterSpacing": -0.5
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Zwv8h",
+              "name": "Health",
+              "width": 350,
+              "height": 64,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#FFFFFF26"
+              },
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "j5ZSK",
+                  "name": "text",
+                  "fill": "#FFFFFF",
+                  "content": "Health",
+                  "fontFamily": "Fraunces",
+                  "fontSize": 32,
+                  "letterSpacing": -0.5
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "uMcjr",
+              "name": "Authors",
+              "width": 350,
+              "height": 64,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#FFFFFF26"
+              },
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "0jnfy",
+                  "name": "text",
+                  "fill": "#FFFFFFB3",
+                  "content": "Authors",
+                  "fontFamily": "Fraunces",
+                  "fontSize": 32,
+                  "letterSpacing": -0.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "92px0",
+          "name": "Spacer",
+          "width": 390,
+          "height": 32
+        },
+        {
+          "type": "frame",
+          "id": "9kkx8",
+          "name": "Join Button",
+          "width": 192,
+          "height": 48,
+          "fill": "#FFFFFF",
+          "cornerRadius": 24,
+          "padding": [
+            0,
+            20
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "b8uzu",
+              "name": "Label",
+              "fill": "$color-accent",
+              "content": "Join Newsletter",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "600"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Jn378",
+          "name": "SocSpacer",
+          "width": 390,
+          "height": 40
+        },
+        {
+          "type": "frame",
+          "id": "1aGEe",
+          "name": "Social",
+          "width": 390,
+          "gap": 20,
+          "padding": [
+            0,
+            20
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "BZYwA",
+              "name": "Instagram",
+              "fill": "#FFFFFFB3",
+              "content": "Instagram",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "RDm6C",
+              "name": "Pinterest",
+              "fill": "#FFFFFFB3",
+              "content": "Pinterest",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "color-accent": {
+      "type": "color",
+      "value": "#3D5A45"
+    },
+    "color-accent-light": {
+      "type": "color",
+      "value": "#EEF3EF"
+    },
+    "color-background": {
+      "type": "color",
+      "value": "#FAF8F5"
+    },
+    "color-border": {
+      "type": "color",
+      "value": "#E8E4DF"
+    },
+    "color-error": {
+      "type": "color",
+      "value": "#EF4444"
+    },
+    "color-primary": {
+      "type": "color",
+      "value": "#7C9082"
+    },
+    "color-primary-dark": {
+      "type": "color",
+      "value": "#5E7264"
+    },
+    "color-success": {
+      "type": "color",
+      "value": "#22C55E"
+    },
+    "color-surface": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "color-surface-muted": {
+      "type": "color",
+      "value": "#F5F3EF"
+    },
+    "color-text": {
+      "type": "color",
+      "value": "#2D2D2D"
+    },
+    "color-text-muted": {
+      "type": "color",
+      "value": "#8A8A8A"
+    },
+    "color-text-subtle": {
+      "type": "color",
+      "value": "#ADADAD"
+    },
+    "color-warning": {
+      "type": "color",
+      "value": "#F59E0B"
+    }
+  }
+}

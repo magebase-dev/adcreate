@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none" role="img" aria-label="Problem visualization showing disconnected tools, faded content, and a stressed operator">
+  <defs>
+    <linearGradient id="painBg" x1="112" y1="86" x2="1088" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FBFBFD"/>
+      <stop offset="1" stop-color="#F4F6FA"/>
+    </linearGradient>
+    <radialGradient id="painGlowGray" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(278 184) rotate(18) scale(260 200)">
+      <stop offset="0" stop-color="#94A3B8" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#94A3B8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="painGlowRed" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(942 208) rotate(-22) scale(230 180)">
+      <stop offset="0" stop-color="#F87171" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#F87171" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="painDots" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#111827" fill-opacity="0.06"/>
+    </pattern>
+    <filter id="painShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="20" stdDeviation="20" flood-color="#111827" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="630" rx="40" fill="url(#painBg)"/>
+  <rect width="1200" height="630" rx="40" fill="url(#painGlowGray)"/>
+  <rect width="1200" height="630" rx="40" fill="url(#painGlowRed)"/>
+  <rect width="1200" height="630" rx="40" fill="url(#painDots)" opacity="0.5"/>
+
+  <g opacity="0.36">
+    <path d="M132 98H1068" stroke="#94A3B8" stroke-width="1" stroke-dasharray="2 10"/>
+    <path d="M132 532H1068" stroke="#94A3B8" stroke-width="1" stroke-dasharray="2 10"/>
+  </g>
+
+  <g filter="url(#painShadow)">
+    <rect x="138" y="120" width="332" height="266" rx="28" fill="#FFFFFF"/>
+    <rect x="138.75" y="120.75" width="330.5" height="264.5" rx="27.25" stroke="#D7DCE6" stroke-width="1.5"/>
+    <text x="168" y="160" font-family="Space Grotesk, system-ui, sans-serif" font-size="30" font-weight="700" fill="#111827">Core System</text>
+    <rect x="168" y="186" width="184" height="16" rx="8" fill="#DCE2EA"/>
+    <rect x="168" y="212" width="134" height="16" rx="8" fill="#DCE2EA"/>
+    <rect x="168" y="238" width="152" height="16" rx="8" fill="#DCE2EA"/>
+    <rect x="168" y="286" width="186" height="58" rx="18" fill="#F1F5F9"/>
+    <text x="190" y="320" font-family="Space Mono, monospace" font-size="10" font-weight="700" letter-spacing="0.22em" fill="#64748B">MISC TOOLS</text>
+    <circle cx="384" cy="262" r="30" fill="#EEF2F7"/>
+    <rect x="374" y="252" width="20" height="20" rx="6" fill="#CBD5E1"/>
+    <line x1="380" y1="239" x2="380" y2="231" stroke="#94A3B8" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <g filter="url(#painShadow)">
+    <rect x="520" y="168" width="382" height="228" rx="28" fill="#FFFFFF"/>
+    <rect x="520.75" y="168.75" width="380.5" height="226.5" rx="27.25" stroke="#D7DCE6" stroke-width="1.5"/>
+    <text x="548" y="206" font-family="Space Grotesk, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111827">Legacy System - Maintained</text>
+    <rect x="770" y="186" width="104" height="28" rx="14" fill="#FEE2E2"/>
+    <text x="822" y="205" text-anchor="middle" font-family="Space Mono, monospace" font-size="10" font-weight="700" letter-spacing="0.18em" fill="#B91C1C">FADED - STALLED</text>
+    <rect x="548" y="236" width="126" height="102" rx="18" fill="#F8FAFC"/>
+    <text x="570" y="268" font-family="Space Grotesk, system-ui, sans-serif" font-size="17" font-weight="700" fill="#111827">Expired Domain.co</text>
+    <path d="M560 300L596 288L626 296L662 282L684 300" stroke="#C64F4F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M560 314L590 314" stroke="#CBD5E1" stroke-width="6" stroke-linecap="round"/>
+    <rect x="548" y="354" width="126" height="20" rx="10" fill="#FEE2E2"/>
+    <text x="611" y="368" text-anchor="middle" font-family="Space Mono, monospace" font-size="9" font-weight="700" letter-spacing="0.18em" fill="#B91C1C">BROKEN</text>
+
+    <rect x="692" y="236" width="122" height="102" rx="18" fill="#FBFBFB"/>
+    <text x="714" y="268" font-family="Space Grotesk, system-ui, sans-serif" font-size="17" font-weight="700" fill="#111827">Content Fading</text>
+    <path d="M706 298L740 292L770 304L806 288" stroke="#FCA5A5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="706" y="312" width="72" height="8" rx="4" fill="#E5E7EB"/>
+    <rect x="706" y="324" width="56" height="8" rx="4" fill="#E5E7EB"/>
+    <rect x="706" y="338" width="90" height="8" rx="4" fill="#E5E7EB"/>
+
+    <rect x="834" y="236" width="50" height="102" rx="18" fill="#F8FAFC"/>
+    <text x="846" y="268" font-family="Space Grotesk, system-ui, sans-serif" font-size="15" font-weight="700" fill="#94A3B8">Old</text>
+    <path d="M846 300L874 292L876 312" stroke="#FCA5A5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="860" cy="340" r="6" fill="#FCA5A5"/>
+  </g>
+
+  <g filter="url(#painShadow)" transform="translate(866 286)">
+    <ellipse cx="110" cy="246" rx="78" ry="18" fill="#111827" fill-opacity="0.10"/>
+    <circle cx="118" cy="52" r="30" fill="#F3C7A3"/>
+    <path d="M88 50C92 24 112 12 134 12C156 12 172 28 172 52V64H88V50Z" fill="#111827"/>
+    <circle cx="108" cy="58" r="3" fill="#111827"/>
+    <circle cx="130" cy="58" r="3" fill="#111827"/>
+    <path d="M108 74C114 80 124 80 132 74" stroke="#111827" stroke-width="3" stroke-linecap="round"/>
+    <path d="M74 90C74 62 96 40 124 40H146C174 40 196 62 196 90V176H74V90Z" fill="#FFFFFF"/>
+    <path d="M74 90C74 62 96 40 124 40H146C174 40 196 62 196 90V176H74V90Z" stroke="#D7DCE6" stroke-width="1.5"/>
+    <rect x="92" y="114" width="70" height="36" rx="18" fill="#E11D48"/>
+    <rect x="92" y="186" width="24" height="84" rx="12" fill="#F3C7A3"/>
+    <rect x="132" y="186" width="24" height="84" rx="12" fill="#F3C7A3"/>
+    <rect x="84" y="270" width="42" height="10" rx="5" fill="#FCA5A5"/>
+    <rect x="130" y="270" width="42" height="10" rx="5" fill="#FCA5A5"/>
+    <path d="M44 134C44 124 52 116 62 116H66" stroke="#C7CAD6" stroke-width="6" stroke-linecap="round"/>
+    <path d="M22 112C12 102 8 90 10 76" stroke="#F87171" stroke-width="5" stroke-linecap="round"/>
+    <path d="M22 76L14 70M24 70L18 62M30 68L32 58" stroke="#F87171" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <g opacity="0.75">
+    <circle cx="980" cy="126" r="18" fill="#F87171" fill-opacity="0.18"/>
+    <circle cx="118" cy="198" r="14" fill="#F87171" fill-opacity="0.18"/>
+    <circle cx="980" cy="504" r="14" fill="#F87171" fill-opacity="0.18"/>
+  </g>
+
+  <path d="M438 250C474 240 510 236 546 236" stroke="#CBD5E1" stroke-width="6" stroke-linecap="round" stroke-dasharray="10 14"/>
+  <path d="M448 322C486 340 518 350 546 352" stroke="#CBD5E1" stroke-width="6" stroke-linecap="round" stroke-dasharray="10 14"/>
+</svg>

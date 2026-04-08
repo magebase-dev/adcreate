@@ -1,0 +1,95 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+script_dir="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+path_without_wrapper="${PATH#"$script_dir":}"
+
+if [[ "$path_without_wrapper" == "$PATH" ]]; then
+  path_without_wrapper="$PATH"
+fi
+
+real_npm_bin="$(PATH="$path_without_wrapper" command -v npm)"
+
+if [[ -z "$real_npm_bin" ]]; then
+  echo "Could not resolve the real npm executable" >&2
+  exit 1
+fi
+
+kill_port_listeners() {
+  local port="$1"
+  local pids=""
+
+  if pids="$(lsof -tiTCP:"$port" -sTCP:LISTEN -n -P)"; then
+    if [[ -n "$pids" ]]; then
+      kill -9 $pids
+    fi
+  else
+    status=$?
+
+    if [[ $status -ne 1 ]]; then
+      echo "failed to inspect TCP port $port" >&2
+      exit "$status"
+    fi
+  fi
+}
+
+kill_processes_matching() {
+  local pattern="$1"
+
+  mapfile -t pids < <(pgrep -f "$pattern" || true)
+
+  for pid in "${pids[@]}"; do
+    if [[ "$pid" != "$$" ]]; then
+      if ! kill -9 "$pid" 2>/dev/null; then
+        if kill -0 "$pid" 2>/dev/null; then
+          echo "failed to kill process $pid matching $pattern" >&2
+          exit 1
+        fi
+      fi
+    fi
+  done
+}
+
+wait_for_port_release() {
+  local port="$1"
+  local attempts=20
+
+  while (( attempts > 0 )); do
+    local listeners=""
+
+    if listeners="$(lsof -tiTCP:"$port" -sTCP:LISTEN -n -P 2>/dev/null)"; then
+      if [[ -z "$listeners" ]]; then
+        return 0
+      fi
+    else
+      status=$?
+
+      if [[ $status -ne 1 ]]; then
+        echo "failed to inspect TCP port $port" >&2
+        exit "$status"
+      fi
+
+      return 0
+    fi
+
+    sleep 0.05
+    ((attempts--))
+  done
+
+  echo "TCP port $port is still listening after waiting for release" >&2
+  exit 1
+}
+
+if [[ "${1:-}" == "run" && "${2:-}" == "dev" && "${3:-}" == "--" && "${4:-}" == "--port" && "${5:-}" == "4100" ]]; then
+  if [[ -e ".next/dev/lock" ]]; then
+    rm -f ".next/dev/lock"
+  fi
+
+  kill_processes_matching "npm run dev -- --port 4100"
+  kill_processes_matching "next dev --port 4100"
+  kill_processes_matching "next-server"
+  kill_port_listeners 4100
+  wait_for_port_release 4100
+fi
+
+exec "$real_npm_bin" "$@"

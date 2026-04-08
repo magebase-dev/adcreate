@@ -1,0 +1,145 @@
+.tab-bar {
+  margin-bottom: var(--space-6);
+}
+
+.card {
+  max-width: var(--measure-card-xl);
+}
+
+.card--wide {
+  max-width: var(--measure-card-xl);
+}
+
+.card--medium {
+  max-width: var(--measure-card-lg);
+}
+
+.card--compact {
+  max-width: var(--measure-card-md);
+}
+
+.state-card {
+  margin-top: var(--space-4);
+}
+
+.state-card--inset {
+  margin: var(--space-4) 0 0;
+}
+
+.theme-grid {
+  margin-bottom: var(--space-6);
+}
+
+.theme-card {
+  cursor: pointer;
+}
+
+.theme-card__preview {
+  height: var(--space-20);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: calc(var(--radius-sm) + var(--space-0-5));
+}
+
+.theme-card__preview--organic {
+  background: #faf8f5;
+  border: 2px solid #3d5a45;
+}
+
+.theme-card__preview--highway {
+  background: #0d1117;
+  border: 2px solid #f97316;
+}
+
+.card--mb-16 {
+  margin-bottom: var(--space-4);
+}
+
+.card--mb-20 {
+  margin-bottom: var(--space-5);
+}
+
+.field-hint {
+  margin-bottom: var(--space-2);
+}
+
+.actions-row {
+  display: flex;
+  gap: var(--space-3);
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.table-empty {
+  margin-top: var(--space-4);
+}
+
+.pre-wrap {
+  white-space: pre-wrap;
+}
+
+.card-grid--mt-24 {
+  margin-top: var(--space-6);
+}
+
+.card--mt-24 {
+  margin-top: var(--space-6);
+}
+
+.yt-create-card {
+  margin-bottom: var(--space-4);
+}
+
+.yt-workbench {
+  margin-bottom: var(--space-4);
+}
+
+.flag-icon-sm {
+  --CountryFlagIcon-height: 0.9rem;
+}
+
+.article-editor-shell {
+  margin-top: var(--space-6);
+  min-height: 60vh;
+}
+
+.table-empty--sm {
+  margin-top: var(--space-4);
+}
+
+.bar-list {
+  padding: var(--space-4);
+  display: grid;
+  gap: var(--space-4);
+}
+
+.bar-fill {
+  width: var(--bar-width);
+  height: 100%;
+  background: var(--bar-color);
+}
+
+.bar-row {
+  display: grid;
+  gap: var(--space-1-5);
+}
+
+.bar-track {
+  height: var(--space-2);
+  background: var(--bg-alt);
+  border-radius: var(--radius-xs);
+  overflow: hidden;
+}
+
+.info-banner--mt-16 {
+  margin-top: var(--space-4);
+}
+
+.help-text {
+  font-size: 0.8rem;
+}
+
+.card--form {
+  max-width: var(--measure-card-lg);
+}

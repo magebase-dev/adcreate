@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<%
+  meta =
+    case Map.get(assigns, :meta) do
+      %{} = meta -> meta
+      _other -> AutopublishAiWeb.SEO.build_meta(assigns)
+    end
+%>
+<html lang={meta.lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="csrf-token" content={get_csrf_token()} />
+    <meta name="description" content={meta.description} />
+    <meta :if={meta.robots} name="robots" content={meta.robots} />
+    <meta name="theme-color" content="#111111" />
+    <meta property="og:title" content={meta.og.title} />
+    <meta property="og:description" content={meta.og.description} />
+    <meta property="og:type" content={meta.og.type} />
+    <meta property="og:site_name" content={meta.og.site_name} />
+    <meta property="og:url" content={meta.og.url} />
+    <meta property="og:image" content={meta.og.image} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={meta.twitter.title} />
+    <meta name="twitter:description" content={meta.twitter.description} />
+    <meta name="twitter:image" content={meta.twitter.image} />
+    <link rel="canonical" href={meta.canonical_url} />
+    <title><%= meta.title %></title>
+    <link rel="icon" type="image/svg+xml" href={~p"/assets/favicon.svg"} />
+    <link rel="apple-touch-icon" href={~p"/assets/apple-touch-icon.png"} sizes="180x180" />
+    <link rel="manifest" href={~p"/assets/manifest.webmanifest"} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+    <link phx-track-static rel="stylesheet" href={~p"/assets/app.css"} />
+    <%= for schema <- meta.json_ld do %>
+      <script type="application/ld+json"><%= raw(Jason.encode!(schema)) %></script>
+    <% end %>
+  </head>
+  <body class="app-shell type-body">
+    <%= @inner_content %>
+    <script defer phx-track-static type="module" src={~p"/assets/app.js"}></script>
+  </body>
+</html>

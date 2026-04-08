@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 580" width="600" height="580" role="img" aria-label="AutoPublish AI dashboard showing keyword research, article drafts, and publish queue">
+  <defs>
+    <linearGradient id="appBg" x1="56" y1="44" x2="544" y2="536" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F8FBFF"/>
+      <stop offset="1" stop-color="#F4F7FC"/>
+    </linearGradient>
+    <radialGradient id="appGlowBlue" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(156 108) rotate(20) scale(170 120)">
+      <stop offset="0" stop-color="#3B82F6" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="appGlowLime" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(470 430) rotate(-18) scale(180 120)">
+      <stop offset="0" stop-color="#C4F82A" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#C4F82A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="appGlowViolet" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(500 112) rotate(12) scale(120 100)">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="appDots" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.95" fill="#0F172A" fill-opacity="0.08"/>
+    </pattern>
+    <filter id="appShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#0F172A" flood-opacity="0.14"/>
+    </filter>
+    <filter id="appSoftShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#0F172A" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <g id="background">
+    <rect x="28" y="26" width="544" height="520" rx="28" fill="url(#appBg)"/>
+    <rect x="28" y="26" width="544" height="520" rx="28" fill="url(#appGlowBlue)"/>
+    <rect x="28" y="26" width="544" height="520" rx="28" fill="url(#appGlowLime)"/>
+    <rect x="28" y="26" width="544" height="520" rx="28" fill="url(#appGlowViolet)"/>
+    <rect x="28" y="26" width="544" height="520" rx="28" fill="url(#appDots)" opacity="0.5"/>
+    <path d="M468 74C510 74 544 106 544 146C544 188 510 218 466 218C422 218 392 184 392 146C392 108 424 74 468 74Z" fill="#E9F1FF"/>
+    <path d="M140 418C196 418 242 460 242 516C242 526 240 536 236 546H56C42 522 36 498 36 474C36 440 68 418 140 418Z" fill="#EEF8CF"/>
+  </g>
+
+  <g id="dashboard" filter="url(#appShadow)">
+    <rect x="184" y="94" width="302" height="238" rx="24" fill="#FFFFFF"/>
+    <rect x="184.75" y="94.75" width="300.5" height="236.5" rx="23.25" stroke="#D8E1EE" stroke-width="1.5"/>
+    <rect x="184" y="94" width="302" height="46" rx="24" fill="#0F172A"/>
+    <path d="M184 116c0-12.15 9.85-22 22-22h258c12.15 0 22 9.85 22 22v24H184v-24Z" fill="#13213D"/>
+    <circle cx="212" cy="116" r="4" fill="#F59E0B"/>
+    <circle cx="228" cy="116" r="4" fill="#FCD34D"/>
+    <circle cx="244" cy="116" r="4" fill="#C4F82A"/>
+    <rect x="388" y="106" width="72" height="20" rx="10" fill="#EAF6C7"/>
+    <text x="424" y="119" text-anchor="middle" font-family="Space Grotesk, system-ui, sans-serif" font-size="8" font-weight="700" fill="#0F172A">8 sites live</text>
+
+    <rect x="206" y="158" width="84" height="148" rx="18" fill="#FFFFFF" stroke="#E1E7F0" stroke-width="1.5"/>
+    <text x="222" y="180" font-family="Space Mono, monospace" font-size="8" font-weight="700" letter-spacing="0.18em" fill="#6B7280">QUEUE</text>
+    <text x="222" y="206" font-family="Space Grotesk, system-ui, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Today</text>
+    <rect x="222" y="222" width="48" height="8" rx="4" fill="#E8EEF6"/>
+    <rect x="222" y="238" width="42" height="8" rx="4" fill="#E8EEF6"/>
+    <rect x="222" y="254" width="56" height="8" rx="4" fill="#E8EEF6"/>
+    <rect x="222" y="276" width="50" height="22" rx="11" fill="#0F172A"/>
+    <text x="247" y="290" text-anchor="middle" font-family="Space Grotesk, system-ui, sans-serif" font-size="9" font-weight="700" fill="#C4F82A">Ship</text>
+
+    <rect x="304" y="158" width="160" height="70" rx="18" fill="#EEF4FF"/>
+    <text x="320" y="180" font-family="Space Mono, monospace" font-size="8" font-weight="700" letter-spacing="0.18em" fill="#3B82F6">RANKING</text>
+    <path d="M322 208C338 206 352 198 366 186C380 174 392 166 406 160C420 154 434 152 450 152" stroke="#3B82F6" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="450" cy="152" r="6" fill="#C4F82A"/>
+
+    <rect x="304" y="238" width="96" height="68" rx="18" fill="#FFF6DD"/>
+    <text x="320" y="260" font-family="Space Mono, monospace" font-size="8" font-weight="700" letter-spacing="0.18em" fill="#B45309">SCORE</text>
+    <path d="M340 288a18 18 0 1 1 36 0" stroke="#E6ECF6" stroke-width="6" stroke-linecap="round"/>
+    <path d="M340 288a18 18 0 0 1 28-14" stroke="#8B5CF6" stroke-width="6" stroke-linecap="round"/>
+    <text x="358" y="286" text-anchor="middle" font-family="Space Grotesk, system-ui, sans-serif" font-size="14" font-weight="800" fill="#0F172A">97</text>
+
+    <rect x="410" y="238" width="54" height="68" rx="18" fill="#EAF6C7"/>
+    <rect x="424" y="272" width="8" height="18" rx="4" fill="#A3E635"/>
+    <rect x="438" y="258" width="8" height="32" rx="4" fill="#3B82F6"/>
+    <rect x="452" y="246" width="8" height="44" rx="4" fill="#8B5CF6"/>
+  </g>
+
+  <g id="floating-cards">
+    <g filter="url(#appSoftShadow)">
+      <rect x="74" y="116" width="120" height="76" rx="18" fill="#FFFFFF"/>
+      <rect x="74.75" y="116.75" width="118.5" height="74.5" rx="17.25" stroke="#D8E1EE" stroke-width="1.5"/>
+    </g>
+    <text x="92" y="138" font-family="Space Mono, monospace" font-size="7" font-weight="700" letter-spacing="0.16em" fill="#8B5CF6">BRIEF</text>
+    <text x="92" y="162" font-family="Space Grotesk, system-ui, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Fresh topics</text>
+    <rect x="92" y="170" width="42" height="14" rx="7" fill="#DBEAFE"/>
+    <rect x="140" y="170" width="38" height="14" rx="7" fill="#EAF6C7"/>
+
+    <g filter="url(#appSoftShadow)">
+      <rect x="420" y="362" width="128" height="74" rx="18" fill="#0F172A"/>
+    </g>
+    <text x="438" y="386" font-family="Space Mono, monospace" font-size="7" font-weight="700" letter-spacing="0.16em" fill="#C4F82A">AUTOPILOT</text>
+    <text x="438" y="412" font-family="Space Grotesk, system-ui, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">3 drafts ready</text>
+    <rect x="438" y="420" width="76" height="8" rx="4" fill="#24324F"/>
+
+    <g filter="url(#appSoftShadow)">
+      <rect x="402" y="74" width="136" height="86" rx="18" fill="#FFFFFF"/>
+      <rect x="402.75" y="74.75" width="134.5" height="84.5" rx="17.25" stroke="#D8E1EE" stroke-width="1.5"/>
+    </g>
+    <text x="420" y="98" font-family="Space Mono, monospace" font-size="7" font-weight="700" letter-spacing="0.16em" fill="#16A34A">GROWTH</text>
+    <text x="420" y="126" font-family="Space Grotesk, system-ui, sans-serif" font-size="16" font-weight="700" fill="#0F172A">+31% traffic</text>
+  </g>
+
+  <g id="character-primary" filter="url(#appSoftShadow)" transform="translate(88 278)">
+    <ellipse cx="78" cy="206" rx="64" ry="14" fill="#0F172A" fill-opacity="0.08"/>
+    <rect x="14" y="102" width="18" height="78" rx="9" fill="#F3C7A3"/>
+    <rect x="132" y="94" width="18" height="84" rx="9" transform="rotate(-16 132 94)" fill="#F3C7A3"/>
+    <circle cx="84" cy="24" r="24" fill="#F3C7A3"/>
+    <path d="M60 22C64 8 76 0 90 0h8c15 0 28 8 34 22v16H60V22Z" fill="#0F172A"/>
+    <circle cx="77" cy="30" r="2.8" fill="#0F172A"/>
+    <circle cx="93" cy="30" r="2.8" fill="#0F172A"/>
+    <path d="M77 42C82 46 90 46 95 42" stroke="#0F172A" stroke-width="3" stroke-linecap="round"/>
+    <path d="M36 56C36 40 48 28 64 28H104C120 28 132 40 132 56V136C132 148 122 158 110 158H58C46 158 36 148 36 136V56Z" fill="#3B82F6"/>
+    <rect x="52" y="92" width="64" height="34" rx="17" fill="#2F64E6"/>
+    <rect x="50" y="152" width="16" height="72" rx="8" fill="#0F172A"/>
+    <rect x="84" y="152" width="16" height="72" rx="8" fill="#0F172A"/>
+    <rect x="44" y="220" width="24" height="10" rx="5" fill="#3B82F6"/>
+    <rect x="80" y="220" width="24" height="10" rx="5" fill="#3B82F6"/>
+    <rect x="102" y="122" width="34" height="24" rx="10" fill="#EAF6C7" stroke="#D8E1EE" stroke-width="1"/>
+  </g>
+
+  <g id="character-secondary" filter="url(#appSoftShadow)" transform="translate(420 234)">
+    <ellipse cx="64" cy="212" rx="56" ry="14" fill="#0F172A" fill-opacity="0.08"/>
+    <rect x="2" y="102" width="18" height="78" rx="9" fill="#D9A47C"/>
+    <rect x="132" y="94" width="18" height="84" rx="9" transform="rotate(16 132 94)" fill="#D9A47C"/>
+    <circle cx="76" cy="30" r="24" fill="#D9A47C"/>
+    <path d="M52 28C56 12 68 4 82 4h8c14 0 26 8 32 22v16H52V28Z" fill="#0F172A"/>
+    <circle cx="69" cy="36" r="2.8" fill="#0F172A"/>
+    <circle cx="85" cy="36" r="2.8" fill="#0F172A"/>
+    <path d="M69 48C74 52 80 52 85 48" stroke="#0F172A" stroke-width="3" stroke-linecap="round"/>
+    <path d="M30 58C30 42 42 30 58 30H96C112 30 124 42 124 58V136C124 148 114 158 102 158H54C42 158 30 148 30 136V58Z" fill="#8B5CF6"/>
+    <rect x="46" y="96" width="60" height="34" rx="17" fill="#7C3AED"/>
+    <rect x="46" y="152" width="16" height="72" rx="8" fill="#0F172A"/>
+    <rect x="80" y="152" width="16" height="72" rx="8" fill="#0F172A"/>
+    <rect x="38" y="220" width="24" height="10" rx="5" fill="#C4F82A"/>
+    <rect x="74" y="220" width="24" height="10" rx="5" fill="#C4F82A"/>
+    <rect x="104" y="124" width="34" height="24" rx="10" fill="#FFFFFF" stroke="#D8E1EE" stroke-width="1"/>
+  </g>
+
+  <g id="connectors" opacity="0.38">
+    <path d="M194 154C216 150 236 150 254 160" stroke="#8B5CF6" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 8"/>
+    <path d="M466 136C440 130 420 128 402 130" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 8"/>
+    <path d="M422 400C384 380 352 352 330 322" stroke="#0F172A" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 8"/>
+  </g>
+</svg>

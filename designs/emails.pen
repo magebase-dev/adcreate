@@ -1,0 +1,3179 @@
+{
+  "version": "2.9",
+  "children": [
+    {
+      "type": "frame",
+      "id": "7b0YO",
+      "x": 0,
+      "y": 0,
+      "name": "Screen 1 — Welcome",
+      "width": 700,
+      "height": 820,
+      "fill": "#f0f0f3",
+      "layout": "vertical",
+      "padding": [
+        40,
+        50
+      ],
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "frame",
+          "id": "nvXwC",
+          "name": "EmailCard",
+          "width": 600,
+          "fill": "#ffffff",
+          "cornerRadius": 16,
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "yMAfL",
+              "name": "Header",
+              "width": "fill_container",
+              "height": 80,
+              "fill": "#111114",
+              "padding": [
+                0,
+                32
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "DpIHu",
+                  "name": "Logo",
+                  "fill": "#ffffff",
+                  "content": "AutoPublish AI",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 16,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "frame",
+                  "id": "0JSzS",
+                  "name": "BadgePill",
+                  "fill": "#1e1b2e",
+                  "cornerRadius": 20,
+                  "gap": 6,
+                  "padding": [
+                    5,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "akk4t",
+                      "name": "Dot",
+                      "width": 6,
+                      "height": 6,
+                      "fill": "#c4f82a",
+                      "cornerRadius": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "SVukK",
+                      "name": "Label",
+                      "fill": "#9ca3af",
+                      "content": "TRANSACTIONAL",
+                      "fontFamily": "Space Mono",
+                      "fontSize": 9,
+                      "fontWeight": "600",
+                      "letterSpacing": 1.5
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "6sJxQ",
+              "name": "HeroStrip",
+              "width": "fill_container",
+              "height": 200,
+              "fill": "#0f0f14",
+              "layout": "vertical",
+              "gap": 12,
+              "padding": [
+                0,
+                40
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "MIRnk",
+                  "name": "IconRing",
+                  "width": 64,
+                  "height": 64,
+                  "fill": "#1e1b2e",
+                  "cornerRadius": 32,
+                  "layout": "vertical",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "N6TjR",
+                      "name": "Star",
+                      "fill": "#c4f82a",
+                      "content": "✦",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 28,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "pU4R3",
+                  "name": "HeroTitle",
+                  "fill": "#ffffff",
+                  "content": "Welcome aboard, Sarah 👋",
+                  "lineHeight": 1.2,
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 26,
+                  "fontWeight": "800"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "6uw6j",
+              "name": "Body",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 20,
+              "padding": 32,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "wGO3v",
+                  "name": "Subline",
+                  "fill": "#444444",
+                  "content": "Your workspace Acme Blog is ready. Here's what you unlock from day one:",
+                  "lineHeight": 1.6,
+                  "fontFamily": "Manrope",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "NMIsc",
+                  "name": "FeatureList",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "OVS23",
+                      "name": "Feat1",
+                      "width": "fill_container",
+                      "fill": "#f7f4ff",
+                      "cornerRadius": 10,
+                      "gap": 12,
+                      "padding": [
+                        12,
+                        14
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "OxXRm",
+                          "name": "Icon",
+                          "content": "🔍",
+                          "fontFamily": "Manrope",
+                          "fontSize": 18,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "i9abo",
+                          "name": "Text",
+                          "fill": "#111111",
+                          "content": "Keyword research + brief generation",
+                          "fontFamily": "Manrope",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "evGoX",
+                      "name": "Feat2",
+                      "width": "fill_container",
+                      "fill": "#f7f4ff",
+                      "cornerRadius": 10,
+                      "gap": 12,
+                      "padding": [
+                        12,
+                        14
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "izDGf",
+                          "name": "Icon",
+                          "content": "✍️",
+                          "fontFamily": "Manrope",
+                          "fontSize": 18,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "rp3uz",
+                          "name": "Text",
+                          "fill": "#111111",
+                          "content": "AI-drafted articles in minutes",
+                          "fontFamily": "Manrope",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Oragc",
+                      "name": "Feat3",
+                      "width": "fill_container",
+                      "fill": "#f7f4ff",
+                      "cornerRadius": 10,
+                      "gap": 12,
+                      "padding": [
+                        12,
+                        14
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ndSEI",
+                          "name": "Icon",
+                          "content": "🚀",
+                          "fontFamily": "Manrope",
+                          "fontSize": 18,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "dVY6Z",
+                          "name": "Text",
+                          "fill": "#111111",
+                          "content": "Auto-publish to your managed blog",
+                          "fontFamily": "Manrope",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "MqxKe",
+                  "name": "CTAButton",
+                  "width": "fill_container",
+                  "height": 52,
+                  "fill": "#6D28D9",
+                  "cornerRadius": 10,
+                  "layout": "vertical",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "9gNX7",
+                      "name": "CTALabel",
+                      "fill": "#ffffff",
+                      "content": "Open Dashboard →",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 16,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "LM7uX",
+                  "name": "Divider",
+                  "width": "fill_container",
+                  "height": 1,
+                  "fill": "#e2e2e4"
+                },
+                {
+                  "type": "frame",
+                  "id": "2hFUJ",
+                  "name": "Footer",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ePZL2",
+                      "name": "FooterText",
+                      "fill": "#aaaaaa",
+                      "content": "© 2026 AutoPublish AI · Unsubscribe",
+                      "fontFamily": "Manrope",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "mT4jz",
+                      "name": "FooterSub",
+                      "fill": "#cccccc",
+                      "content": "hello@autopublishai.com",
+                      "fontFamily": "Manrope",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "wTPm5",
+      "x": 760,
+      "y": 0,
+      "name": "Screen 2 — Password Reset",
+      "width": 700,
+      "height": 720,
+      "fill": "#f0f0f3",
+      "layout": "vertical",
+      "padding": [
+        40,
+        50
+      ],
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "frame",
+          "id": "rNmU2",
+          "name": "EmailCard",
+          "width": 600,
+          "fill": "#ffffff",
+          "cornerRadius": 16,
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "1sb2y",
+              "name": "Header",
+              "width": "fill_container",
+              "height": 80,
+              "fill": "#111114",
+              "padding": [
+                0,
+                32
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "3kEvv",
+                  "name": "Logo",
+                  "fill": "#ffffff",
+                  "content": "AutoPublish AI",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 16,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "frame",
+                  "id": "OpaKG",
+                  "name": "BadgePill",
+                  "fill": "#1e1b2e",
+                  "cornerRadius": 20,
+                  "gap": 6,
+                  "padding": [
+                    5,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Muk5s",
+                      "name": "Dot",
+                      "width": 6,
+                      "height": 6,
+                      "fill": "#f59e0b",
+                      "cornerRadius": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "yasvF",
+                      "name": "Label",
+                      "fill": "#9ca3af",
+                      "content": "SECURITY",
+                      "fontFamily": "Space Mono",
+                      "fontSize": 9,
+                      "fontWeight": "600",
+                      "letterSpacing": 1.5
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "nf87U",
+              "name": "HeroStrip",
+              "width": "fill_container",
+              "height": 180,
+              "fill": "#111827",
+              "layout": "vertical",
+              "gap": 10,
+              "padding": [
+                0,
+                40
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "uJ4N3",
+                  "name": "IconRing",
+                  "width": 64,
+                  "height": 64,
+                  "fill": "#1c1917",
+                  "cornerRadius": 32,
+                  "layout": "vertical",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Nqo9m",
+                      "name": "LockIcon",
+                      "content": "🔒",
+                      "fontFamily": "Manrope",
+                      "fontSize": 26,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "kIYp3",
+                  "name": "HeroTitle",
+                  "fill": "#ffffff",
+                  "content": "Reset your password",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 24,
+                  "fontWeight": "800"
+                },
+                {
+                  "type": "text",
+                  "id": "0Gl7W",
+                  "name": "HeroSub",
+                  "fill": "#9ca3af",
+                  "content": "This link expires in 60 minutes",
+                  "fontFamily": "Manrope",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "HpbKP",
+              "name": "Body",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 20,
+              "padding": 32,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "WK6RQ",
+                  "name": "Greeting",
+                  "fill": "#111111",
+                  "content": "Hi Sarah,",
+                  "fontFamily": "Manrope",
+                  "fontSize": 15,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "lMYUJ",
+                  "name": "BodyCopy",
+                  "fill": "#444444",
+                  "content": "We received a request to reset your password. Click the button below to choose a new one. If you didn't request this, you can safely ignore this email — your account is still secure.",
+                  "lineHeight": 1.6,
+                  "fontFamily": "Manrope",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "PRN5s",
+                  "name": "CTAButton",
+                  "width": "fill_container",
+                  "height": 52,
+                  "fill": "#2563eb",
+                  "cornerRadius": 10,
+                  "layout": "vertical",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ZbSEu",
+                      "name": "CTALabel",
+                      "fill": "#ffffff",
+                      "content": "Reset Password →",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 16,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ZGhGN",
+                  "name": "AlertBox",
+                  "width": "fill_container",
+                  "fill": "#fffbeb",
+                  "cornerRadius": 8,
+                  "gap": 10,
+                  "padding": [
+                    14,
+                    16
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ymPQN",
+                      "name": "AlertIcon",
+                      "content": "⚠️",
+                      "fontFamily": "Manrope",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "jYghy",
+                      "name": "AlertText",
+                      "fill": "#92400e",
+                      "content": "Link expires in 60 minutes. Do not share this with anyone.",
+                      "lineHeight": 1.5,
+                      "fontFamily": "Manrope",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Zy8zV",
+                  "name": "Divider",
+                  "width": "fill_container",
+                  "height": 1,
+                  "fill": "#e2e2e4"
+                },
+                {
+                  "type": "frame",
+                  "id": "cV6JT",
+                  "name": "Footer",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "VAcv5",
+                      "name": "FooterText",
+                      "fill": "#aaaaaa",
+                      "content": "© 2026 AutoPublish AI Security Team",
+                      "fontFamily": "Manrope",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ynVAT",
+                      "name": "FooterSub",
+                      "fill": "#cccccc",
+                      "content": "If you did not request this, contact hello@autopublishai.com",
+                      "fontFamily": "Manrope",
+                      "fontSize": 11,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "Zk58m",
+      "x": 1520,
+      "y": 0,
+      "name": "Screen 3 — Billing Receipt",
+      "width": 700,
+      "height": 760,
+      "fill": "#f0f0f3",
+      "layout": "vertical",
+      "padding": [
+        40,
+        50
+      ],
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "frame",
+          "id": "KfFqg",
+          "name": "EmailCard",
+          "width": 600,
+          "fill": "#ffffff",
+          "cornerRadius": 16,
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "ogzfW",
+              "name": "Header",
+              "width": "fill_container",
+              "height": 80,
+              "fill": "#111114",
+              "padding": [
+                0,
+                32
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "k58g6",
+                  "name": "Logo",
+                  "fill": "#ffffff",
+                  "content": "AutoPublish AI",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 16,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "frame",
+                  "id": "oTvav",
+                  "name": "BadgePill",
+                  "fill": "#1e1b2e",
+                  "cornerRadius": 20,
+                  "gap": 6,
+                  "padding": [
+                    5,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "i3XUJ",
+                      "name": "Dot",
+                      "width": 6,
+                      "height": 6,
+                      "fill": "#c4f82a",
+                      "cornerRadius": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "6sWXj",
+                      "name": "Label",
+                      "fill": "#9ca3af",
+                      "content": "BILLING",
+                      "fontFamily": "Space Mono",
+                      "fontSize": 9,
+                      "fontWeight": "600",
+                      "letterSpacing": 1.5
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "KvzaG",
+              "name": "HeroStrip",
+              "width": "fill_container",
+              "height": 160,
+              "fill": "#0f172a",
+              "layout": "vertical",
+              "gap": 8,
+              "padding": [
+                0,
+                40
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "4hSFK",
+                  "name": "IconRing",
+                  "width": 56,
+                  "height": 56,
+                  "fill": "#1e293b",
+                  "cornerRadius": 28,
+                  "layout": "vertical",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "JcO2a",
+                      "name": "Icon",
+                      "content": "🧾",
+                      "fontFamily": "Manrope",
+                      "fontSize": 24,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "CuAqn",
+                  "name": "HeroTitle",
+                  "fill": "#ffffff",
+                  "content": "Payment confirmed",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 24,
+                  "fontWeight": "800"
+                },
+                {
+                  "type": "text",
+                  "id": "f6nP1",
+                  "name": "HeroSub",
+                  "fill": "#64748b",
+                  "content": "March 27, 2026",
+                  "fontFamily": "Manrope",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "gsM50",
+              "name": "Body",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 20,
+              "padding": 32,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "nr7HB",
+                  "name": "Greeting",
+                  "fill": "#444444",
+                  "content": "Hi Sarah — thank you for your payment.",
+                  "lineHeight": 1.6,
+                  "fontFamily": "Manrope",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "n0DCG",
+                  "name": "ReceiptBox",
+                  "width": "fill_container",
+                  "fill": "#f8fafc",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "GoAMH",
+                      "name": "Row1",
+                      "width": "fill_container",
+                      "padding": [
+                        14,
+                        20
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Su9qj",
+                          "name": "LabelPlan",
+                          "fill": "#555555",
+                          "content": "Plan",
+                          "fontFamily": "Manrope",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "SxA3n",
+                          "name": "ValPlan",
+                          "fill": "#111111",
+                          "content": "Growth · $99/mo",
+                          "fontFamily": "Manrope",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "S3phd",
+                      "name": "RowDiv1",
+                      "width": "fill_container",
+                      "height": 1,
+                      "fill": "#e2e2e4"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "kz5J5",
+                      "name": "Row2",
+                      "width": "fill_container",
+                      "padding": [
+                        14,
+                        20
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "02FZo",
+                          "name": "LabelDate",
+                          "fill": "#555555",
+                          "content": "Billing date",
+                          "fontFamily": "Manrope",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Xfbfe",
+                          "name": "ValDate",
+                          "fill": "#111111",
+                          "content": "March 27, 2026",
+                          "fontFamily": "Manrope",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Rekfv",
+                      "name": "RowDiv2",
+                      "width": "fill_container",
+                      "height": 1,
+                      "fill": "#e2e2e4"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "YQwo4",
+                      "name": "Row3",
+                      "width": "fill_container",
+                      "padding": [
+                        14,
+                        20
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "OftP7",
+                          "name": "LabelInvoice",
+                          "fill": "#555555",
+                          "content": "Invoice #",
+                          "fontFamily": "Manrope",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Hl177",
+                          "name": "ValInvoice",
+                          "fill": "#6D28D9",
+                          "content": "INV-20260327-001",
+                          "fontFamily": "Space Mono",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Tavhf",
+                      "name": "TotalDiv",
+                      "width": "fill_container",
+                      "height": 2,
+                      "fill": "#111114"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ESTEu",
+                      "name": "RowTotal",
+                      "width": "fill_container",
+                      "fill": "#111114",
+                      "padding": [
+                        16,
+                        20
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "HClw8",
+                          "name": "LabelTotal",
+                          "fill": "#9ca3af",
+                          "content": "Total charged",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "cTgQd",
+                          "name": "ValTotal",
+                          "fill": "#c4f82a",
+                          "content": "$99.00",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 22,
+                          "fontWeight": "800"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "sayrM",
+                  "name": "Divider",
+                  "width": "fill_container",
+                  "height": 1,
+                  "fill": "#e2e2e4"
+                },
+                {
+                  "type": "frame",
+                  "id": "gCq45",
+                  "name": "Footer",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "3TSIh",
+                      "name": "FooterText",
+                      "fill": "#aaaaaa",
+                      "content": "© 2026 AutoPublish AI · Manage Billing",
+                      "fontFamily": "Manrope",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "OY8UK",
+                      "name": "FooterSub",
+                      "fill": "#cccccc",
+                      "content": "billing@autopublishai.com",
+                      "fontFamily": "Manrope",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "lQZoW",
+      "x": 2280,
+      "y": 0,
+      "name": "Screen 4 — Trial Ending",
+      "width": 700,
+      "height": 680,
+      "fill": "#f0f0f3",
+      "layout": "vertical",
+      "padding": [
+        40,
+        50
+      ],
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "frame",
+          "id": "cr7Xo",
+          "name": "EmailCard",
+          "width": 600,
+          "fill": "#ffffff",
+          "cornerRadius": 16,
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "BfxQA",
+              "name": "Header",
+              "width": "fill_container",
+              "height": 80,
+              "fill": "#111114",
+              "padding": [
+                0,
+                32
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "0ZWOd",
+                  "name": "Logo",
+                  "fill": "#ffffff",
+                  "content": "AutoPublish AI",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 16,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "frame",
+                  "id": "U9tHA",
+                  "name": "BadgePill",
+                  "fill": "#2d1a00",
+                  "cornerRadius": 20,
+                  "gap": 6,
+                  "padding": [
+                    5,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ypaXc",
+                      "name": "Dot",
+                      "width": 6,
+                      "height": 6,
+                      "fill": "#f97316",
+                      "cornerRadius": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "hjM7h",
+                      "name": "Label",
+                      "fill": "#f97316",
+                      "content": "TRIAL",
+                      "fontFamily": "Space Mono",
+                      "fontSize": 9,
+                      "fontWeight": "600",
+                      "letterSpacing": 1.5
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "7tYnm",
+              "name": "HeroStrip",
+              "width": "fill_container",
+              "height": 180,
+              "fill": "#1a0a00",
+              "layout": "vertical",
+              "gap": 10,
+              "padding": [
+                0,
+                40
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "XuZ8G",
+                  "name": "IconRing",
+                  "width": 64,
+                  "height": 64,
+                  "fill": "#2d1a0a",
+                  "cornerRadius": 32,
+                  "layout": "vertical",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "PLQxI",
+                      "name": "Icon",
+                      "content": "⏰",
+                      "fontFamily": "Manrope",
+                      "fontSize": 26,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "thGBZ",
+                  "name": "HeroTitle",
+                  "fill": "#ffffff",
+                  "content": "Your trial ends in 3 days",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 24,
+                  "fontWeight": "800"
+                },
+                {
+                  "type": "text",
+                  "id": "lYzSR",
+                  "name": "HeroCountdown",
+                  "fill": "#f97316",
+                  "content": "Ending April 1, 2026",
+                  "fontFamily": "Space Mono",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "letterSpacing": 1
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "c02Hy",
+              "name": "Body",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 20,
+              "padding": 32,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "sCYp7",
+                  "name": "BodyCopy",
+                  "fill": "#444444",
+                  "content": "Your trial gives you access to 5 articles and Standard AI. Upgrade before it ends to keep your automation running without interruption.",
+                  "lineHeight": 1.6,
+                  "fontFamily": "Manrope",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "NJJ9t",
+                  "name": "PlanHighlight",
+                  "width": "fill_container",
+                  "fill": "#fff7ed",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "T9Px0",
+                      "name": "PlanTitleRow",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "4yYIM",
+                          "name": "PlanName",
+                          "fill": "#111111",
+                          "content": "Starter Plan",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 16,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "h3wHp",
+                          "name": "PlanPrice",
+                          "fill": "#f97316",
+                          "content": "$29/mo",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 20,
+                          "fontWeight": "800"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "QSvOZ",
+                      "name": "PlanDesc",
+                      "fill": "#555555",
+                      "content": "Custom domain · 100 articles/mo · Standard AI",
+                      "lineHeight": 1.5,
+                      "fontFamily": "Manrope",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "YtQjK",
+                  "name": "CTAButton",
+                  "width": "fill_container",
+                  "height": 52,
+                  "fill": "#f97316",
+                  "cornerRadius": 10,
+                  "layout": "vertical",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "mF1QT",
+                      "name": "CTALabel",
+                      "fill": "#ffffff",
+                      "content": "Upgrade Now →",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 16,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "VR2Fz",
+                  "name": "Divider",
+                  "width": "fill_container",
+                  "height": 1,
+                  "fill": "#e2e2e4"
+                },
+                {
+                  "type": "frame",
+                  "id": "0RkA8",
+                  "name": "Footer",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "yorMq",
+                      "name": "FooterText",
+                      "fill": "#aaaaaa",
+                      "content": "© 2026 AutoPublish AI · Unsubscribe",
+                      "fontFamily": "Manrope",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "TxlxE",
+      "x": 3040,
+      "y": 0,
+      "name": "Screen 5 — Publish Success",
+      "width": 700,
+      "height": 700,
+      "fill": "#f0f0f3",
+      "layout": "vertical",
+      "padding": [
+        40,
+        50
+      ],
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "frame",
+          "id": "KXC88",
+          "name": "EmailCard",
+          "width": 600,
+          "fill": "#ffffff",
+          "cornerRadius": 16,
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "DyVcv",
+              "name": "Header",
+              "width": "fill_container",
+              "height": 80,
+              "fill": "#111114",
+              "padding": [
+                0,
+                32
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "3lGwC",
+                  "name": "Logo",
+                  "fill": "#ffffff",
+                  "content": "AutoPublish AI",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 16,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "frame",
+                  "id": "DioPt",
+                  "name": "BadgePill",
+                  "fill": "#052e16",
+                  "cornerRadius": 20,
+                  "gap": 6,
+                  "padding": [
+                    5,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ZUdcT",
+                      "name": "Dot",
+                      "width": 6,
+                      "height": 6,
+                      "fill": "#16a34a",
+                      "cornerRadius": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "wRR93",
+                      "name": "Label",
+                      "fill": "#16a34a",
+                      "content": "PUBLISHED",
+                      "fontFamily": "Space Mono",
+                      "fontSize": 9,
+                      "fontWeight": "600",
+                      "letterSpacing": 1.5
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "vFT5b",
+              "name": "HeroStrip",
+              "width": "fill_container",
+              "height": 180,
+              "fill": "#052e16",
+              "layout": "vertical",
+              "gap": 10,
+              "padding": [
+                0,
+                40
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ontVl",
+                  "name": "CheckRing",
+                  "width": 64,
+                  "height": 64,
+                  "fill": "#14532d",
+                  "cornerRadius": 32,
+                  "layout": "vertical",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "BZZLS",
+                      "name": "Icon",
+                      "fill": "#c4f82a",
+                      "content": "✓",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 30,
+                      "fontWeight": "800"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "JWBxu",
+                  "name": "HeroTitle",
+                  "fill": "#ffffff",
+                  "content": "Your article is live!",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 24,
+                  "fontWeight": "800"
+                },
+                {
+                  "type": "text",
+                  "id": "pDvUf",
+                  "name": "HeroSub",
+                  "fill": "#4ade80",
+                  "content": "Auto-published by AutoPublish AI",
+                  "fontFamily": "Manrope",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "wj15h",
+              "name": "Body",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 20,
+              "padding": 32,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "HUket",
+                  "name": "ArticleCard",
+                  "width": "fill_container",
+                  "fill": "#f8fafc",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 10,
+                  "padding": 20,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "NeB1w",
+                      "name": "ArticleLabel",
+                      "fill": "#6D28D9",
+                      "content": "PUBLISHED ARTICLE",
+                      "fontFamily": "Space Mono",
+                      "fontSize": 9,
+                      "fontWeight": "600",
+                      "letterSpacing": 1.5
+                    },
+                    {
+                      "type": "text",
+                      "id": "vcFRw",
+                      "name": "ArticleTitle",
+                      "fill": "#111111",
+                      "content": "10 AI Writing Strategies That Actually Rank in 2026",
+                      "lineHeight": 1.3,
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 17,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "vLsS4",
+                      "name": "MetaRow",
+                      "width": "fill_container",
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "S7Mic",
+                          "name": "Slug",
+                          "fill": "#9ca3af",
+                          "content": "slug: ai-writing-strategies-2026",
+                          "fontFamily": "Space Mono",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "sCrRu",
+                          "name": "Words",
+                          "fill": "#9ca3af",
+                          "content": "1,840 words",
+                          "fontFamily": "Manrope",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Jv681",
+                  "name": "CTAButton",
+                  "width": "fill_container",
+                  "height": 52,
+                  "fill": "#16a34a",
+                  "cornerRadius": 10,
+                  "layout": "vertical",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "iT3BI",
+                      "name": "CTALabel",
+                      "fill": "#ffffff",
+                      "content": "View Live Post →",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 16,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ecMXx",
+                  "name": "StatsRow",
+                  "width": "fill_container",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "gS2VR",
+                      "name": "Stat1",
+                      "width": "fill_container",
+                      "fill": "#f0fdf4",
+                      "cornerRadius": 10,
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": [
+                        14,
+                        16
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "DJIRS",
+                          "name": "StatVal",
+                          "fill": "#16a34a",
+                          "content": "#12",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 18,
+                          "fontWeight": "800"
+                        },
+                        {
+                          "type": "text",
+                          "id": "BjSGU",
+                          "name": "StatLabel",
+                          "fill": "#555555",
+                          "content": "Keyword rank",
+                          "fontFamily": "Manrope",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Vm3B0",
+                      "name": "Stat2",
+                      "width": "fill_container",
+                      "fill": "#f0fdf4",
+                      "cornerRadius": 10,
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": [
+                        14,
+                        16
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ygR0u",
+                          "name": "StatVal",
+                          "fill": "#16a34a",
+                          "content": "94",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 18,
+                          "fontWeight": "800"
+                        },
+                        {
+                          "type": "text",
+                          "id": "9Y8sa",
+                          "name": "StatLabel",
+                          "fill": "#555555",
+                          "content": "SEO score",
+                          "fontFamily": "Manrope",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "YBeiz",
+                      "name": "Stat3",
+                      "width": "fill_container",
+                      "fill": "#f0fdf4",
+                      "cornerRadius": 10,
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": [
+                        14,
+                        16
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "pmM9k",
+                          "name": "StatVal",
+                          "fill": "#16a34a",
+                          "content": "3 min",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 18,
+                          "fontWeight": "800"
+                        },
+                        {
+                          "type": "text",
+                          "id": "W9gsM",
+                          "name": "StatLabel",
+                          "fill": "#555555",
+                          "content": "Gen time",
+                          "fontFamily": "Manrope",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "E04A5",
+                  "name": "Divider",
+                  "width": "fill_container",
+                  "height": 1,
+                  "fill": "#e2e2e4"
+                },
+                {
+                  "type": "frame",
+                  "id": "3RKlB",
+                  "name": "Footer",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "XAT9p",
+                      "name": "FooterText",
+                      "fill": "#aaaaaa",
+                      "content": "© 2026 AutoPublish AI · Manage Articles",
+                      "fontFamily": "Manrope",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "Bphrd",
+      "x": 3800,
+      "y": 0,
+      "name": "Screen 6 — Weekly Digest",
+      "width": 700,
+      "height": 860,
+      "fill": "#f0f0f3",
+      "layout": "vertical",
+      "padding": [
+        40,
+        50
+      ],
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "frame",
+          "id": "jlrww",
+          "name": "EmailCard",
+          "width": 600,
+          "fill": "#ffffff",
+          "cornerRadius": 16,
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "e00sZ",
+              "name": "Header",
+              "width": "fill_container",
+              "height": 80,
+              "fill": "#111114",
+              "padding": [
+                0,
+                32
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "lJHiV",
+                  "name": "Logo",
+                  "fill": "#ffffff",
+                  "content": "AutoPublish AI",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 16,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "frame",
+                  "id": "a6R1x",
+                  "name": "BadgePill",
+                  "fill": "#1e1b2e",
+                  "cornerRadius": 20,
+                  "gap": 6,
+                  "padding": [
+                    5,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "XPC4j",
+                      "name": "Dot",
+                      "width": 6,
+                      "height": 6,
+                      "fill": "#c4f82a",
+                      "cornerRadius": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "ENcKx",
+                      "name": "Label",
+                      "fill": "#9ca3af",
+                      "content": "WEEKLY DIGEST",
+                      "fontFamily": "Space Mono",
+                      "fontSize": 9,
+                      "fontWeight": "600",
+                      "letterSpacing": 1.5
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "A1k7g",
+              "name": "HeroStrip",
+              "width": "fill_container",
+              "height": 160,
+              "fill": "#0f0f14",
+              "layout": "vertical",
+              "gap": 8,
+              "padding": [
+                0,
+                40
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "j2TUi",
+                  "name": "WeekLabel",
+                  "fill": "#6D28D9",
+                  "content": "WEEK OF MARCH 24 – 30, 2026",
+                  "fontFamily": "Space Mono",
+                  "fontSize": 10,
+                  "fontWeight": "600",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "fTvFS",
+                  "name": "HeroTitle",
+                  "fill": "#ffffff",
+                  "content": "Your weekly performance digest",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 22,
+                  "fontWeight": "800"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "A5GUy",
+              "name": "Body",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 20,
+              "padding": 32,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "mA1jM",
+                  "name": "StatsGrid",
+                  "width": "fill_container",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "xhrZq",
+                      "name": "GridStat1",
+                      "width": "fill_container",
+                      "fill": "#f4f4f6",
+                      "cornerRadius": 12,
+                      "layout": "vertical",
+                      "gap": 6,
+                      "padding": 16,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "YAqH5",
+                          "name": "Val",
+                          "fill": "#111111",
+                          "content": "24",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 28,
+                          "fontWeight": "800"
+                        },
+                        {
+                          "type": "text",
+                          "id": "LZmyt",
+                          "name": "Label",
+                          "fill": "#555555",
+                          "content": "articles published",
+                          "fontFamily": "Manrope",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "bzt3H",
+                      "name": "GridStat2",
+                      "width": "fill_container",
+                      "fill": "#f4f4f6",
+                      "cornerRadius": 12,
+                      "layout": "vertical",
+                      "gap": 6,
+                      "padding": 16,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "zMaIo",
+                          "name": "Val",
+                          "fill": "#6D28D9",
+                          "content": "87",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 28,
+                          "fontWeight": "800"
+                        },
+                        {
+                          "type": "text",
+                          "id": "KEpLm",
+                          "name": "Label",
+                          "fill": "#555555",
+                          "content": "AI visibility score",
+                          "fontFamily": "Manrope",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "X6R1A",
+                      "name": "GridStat3",
+                      "width": "fill_container",
+                      "fill": "#f4f4f6",
+                      "cornerRadius": 12,
+                      "layout": "vertical",
+                      "gap": 6,
+                      "padding": 16,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "JlWdw",
+                          "name": "Val",
+                          "fill": "#c4f82a",
+                          "content": "+2.4k",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 28,
+                          "fontWeight": "800"
+                        },
+                        {
+                          "type": "text",
+                          "id": "dcYsR",
+                          "name": "Label",
+                          "fill": "#555555",
+                          "content": "organic impressions",
+                          "fontFamily": "Manrope",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "gKfwF",
+                  "name": "SectionLabel",
+                  "fill": "#6D28D9",
+                  "content": "TOP PERFORMING KEYWORD",
+                  "fontFamily": "Space Mono",
+                  "fontSize": 10,
+                  "fontWeight": "600",
+                  "letterSpacing": 1.5
+                },
+                {
+                  "type": "frame",
+                  "id": "blbjl",
+                  "name": "KeywordBar",
+                  "width": "fill_container",
+                  "fill": "#f7f4ff",
+                  "cornerRadius": 12,
+                  "gap": 12,
+                  "padding": [
+                    16,
+                    20
+                  ],
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Q30z2",
+                      "name": "KwLeft",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "2TuPx",
+                          "name": "KwTerm",
+                          "fill": "#111111",
+                          "content": "autonomous blogging platform",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 15,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "l4Rgn",
+                          "name": "KwMeta",
+                          "fill": "#9ca3af",
+                          "content": "Volume 2,400/mo · Difficulty 38",
+                          "fontFamily": "Manrope",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "EUwja",
+                      "name": "RankPill",
+                      "fill": "#6D28D9",
+                      "cornerRadius": 20,
+                      "layout": "vertical",
+                      "padding": [
+                        6,
+                        14
+                      ],
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "QIZfQ",
+                          "name": "RankLabel",
+                          "fill": "#ffffff",
+                          "content": "Rank #4",
+                          "fontFamily": "Space Mono",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "QkVGO",
+                  "name": "SectionLabel2",
+                  "fill": "#6D28D9",
+                  "content": "THIS WEEK'S PUBLISHED ARTICLES",
+                  "fontFamily": "Space Mono",
+                  "fontSize": 10,
+                  "fontWeight": "600",
+                  "letterSpacing": 1.5
+                },
+                {
+                  "type": "frame",
+                  "id": "aNZGm",
+                  "name": "ArticleList",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "agUGK",
+                      "name": "Art1",
+                      "width": "fill_container",
+                      "fill": "#f8fafc",
+                      "cornerRadius": 10,
+                      "gap": 10,
+                      "padding": [
+                        14,
+                        16
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Ypznz",
+                          "name": "ArtTitle",
+                          "fill": "#111111",
+                          "content": "10 AI Writing Strategies That Actually Rank",
+                          "fontFamily": "Manrope",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "jojFH",
+                          "name": "ArtScore",
+                          "fill": "#16a34a",
+                          "content": "94 ↑",
+                          "fontFamily": "Space Mono",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "BjP4A",
+                      "name": "Art2",
+                      "width": "fill_container",
+                      "fill": "#f8fafc",
+                      "cornerRadius": 10,
+                      "gap": 10,
+                      "padding": [
+                        14,
+                        16
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "sLs5V",
+                          "name": "ArtTitle",
+                          "fill": "#111111",
+                          "content": "How to Rank on ChatGPT Search in 2026",
+                          "fontFamily": "Manrope",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "GPuOm",
+                          "name": "ArtScore",
+                          "fill": "#16a34a",
+                          "content": "91 ↑",
+                          "fontFamily": "Space Mono",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Q4lyV",
+                  "name": "Divider",
+                  "width": "fill_container",
+                  "height": 1,
+                  "fill": "#e2e2e4"
+                },
+                {
+                  "type": "frame",
+                  "id": "9Dzrg",
+                  "name": "Footer",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "NZ1Ro",
+                      "name": "FooterText",
+                      "fill": "#aaaaaa",
+                      "content": "© 2026 AutoPublish AI · Manage Digest Preferences",
+                      "fontFamily": "Manrope",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "uVZ2M",
+      "x": 4560,
+      "y": 0,
+      "name": "Screen 7 — Feature Announcement",
+      "width": 700,
+      "height": 740,
+      "fill": "#f0f0f3",
+      "layout": "vertical",
+      "padding": [
+        40,
+        50
+      ],
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "frame",
+          "id": "7Rj0a",
+          "name": "EmailCard",
+          "width": 600,
+          "fill": "#ffffff",
+          "cornerRadius": 16,
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "P16uU",
+              "name": "Header",
+              "width": "fill_container",
+              "height": 80,
+              "fill": "#111114",
+              "padding": [
+                0,
+                32
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "zUYW7",
+                  "name": "Logo",
+                  "fill": "#ffffff",
+                  "content": "AutoPublish AI",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 16,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "frame",
+                  "id": "dHyLI",
+                  "name": "BadgePill",
+                  "fill": "#4c1d95",
+                  "cornerRadius": 20,
+                  "gap": 6,
+                  "padding": [
+                    5,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "N9m8a",
+                      "name": "Dot",
+                      "width": 6,
+                      "height": 6,
+                      "fill": "#c4f82a",
+                      "cornerRadius": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "wjpjq",
+                      "name": "Label",
+                      "fill": "#ddd6fe",
+                      "content": "NEW FEATURE",
+                      "fontFamily": "Space Mono",
+                      "fontSize": 9,
+                      "fontWeight": "600",
+                      "letterSpacing": 1.5
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "WLLBX",
+              "name": "HeroStrip",
+              "width": "fill_container",
+              "height": 200,
+              "fill": "#3b0764",
+              "layout": "vertical",
+              "gap": 12,
+              "padding": [
+                0,
+                40
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "FrbeA",
+                  "name": "NewBadge",
+                  "fill": "#c4f82a",
+                  "content": "✦ JUST LAUNCHED",
+                  "fontFamily": "Space Mono",
+                  "fontSize": 10,
+                  "fontWeight": "600",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "UxpK1",
+                  "name": "HeroTitle",
+                  "fill": "#ffffff",
+                  "content": "AI Auto-Blogging is here",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 26,
+                  "fontWeight": "800"
+                },
+                {
+                  "type": "text",
+                  "id": "m3cBL",
+                  "name": "HeroSub",
+                  "fill": "#c4b5fd",
+                  "content": "Set a keyword list. Let the AI handle the rest.",
+                  "lineHeight": 1.5,
+                  "fontFamily": "Manrope",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "NbLM3",
+              "name": "Body",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 20,
+              "padding": 32,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "qnLnM",
+                  "name": "BodyCopy",
+                  "fill": "#444444",
+                  "content": "New automation features are now available. Auto-blogging lets you define a keyword schedule, and AutoPublish AI will research, draft, optimize, and publish articles automatically — no manual steps.",
+                  "lineHeight": 1.6,
+                  "fontFamily": "Manrope",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "XBsim",
+                  "name": "FeatRow",
+                  "width": "fill_container",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "NsZne",
+                      "name": "FC1",
+                      "width": "fill_container",
+                      "fill": "#faf5ff",
+                      "cornerRadius": 12,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "padding": 16,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "bRAw3",
+                          "name": "Icon",
+                          "content": "⚙️",
+                          "fontFamily": "Manrope",
+                          "fontSize": 22,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "SzIXm",
+                          "name": "Title",
+                          "fill": "#111111",
+                          "content": "Auto-schedule",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 14,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "AujvB",
+                          "name": "Desc",
+                          "fill": "#666666",
+                          "content": "Set keyword schedule, AI publishes on time.",
+                          "lineHeight": 1.4,
+                          "fontFamily": "Manrope",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "mVulP",
+                      "name": "FC2",
+                      "width": "fill_container",
+                      "fill": "#faf5ff",
+                      "cornerRadius": 12,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "padding": 16,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "4wbz4",
+                          "name": "Icon",
+                          "content": "📈",
+                          "fontFamily": "Manrope",
+                          "fontSize": 22,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "CxMQK",
+                          "name": "Title",
+                          "fill": "#111111",
+                          "content": "SEO-optimized drafts",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 14,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Lqn0H",
+                          "name": "Desc",
+                          "fill": "#666666",
+                          "content": "Every article gets entity coverage + schema.",
+                          "lineHeight": 1.4,
+                          "fontFamily": "Manrope",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "jq719",
+                  "name": "CTAButton",
+                  "width": "fill_container",
+                  "height": 52,
+                  "fill": "#6D28D9",
+                  "cornerRadius": 10,
+                  "layout": "vertical",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "5bhwG",
+                      "name": "CTALabel",
+                      "fill": "#ffffff",
+                      "content": "Try Auto-Blogging →",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 16,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "lHPa5",
+                  "name": "Divider",
+                  "width": "fill_container",
+                  "height": 1,
+                  "fill": "#e2e2e4"
+                },
+                {
+                  "type": "frame",
+                  "id": "f8Zqi",
+                  "name": "Footer",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ZYUx1",
+                      "name": "FooterText",
+                      "fill": "#aaaaaa",
+                      "content": "© 2026 AutoPublish AI · Unsubscribe from updates",
+                      "fontFamily": "Manrope",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "3mbSb",
+      "x": 5320,
+      "y": 0,
+      "name": "Screen 8 — Plan Upgrade Offer",
+      "width": 700,
+      "height": 780,
+      "fill": "#f0f0f3",
+      "layout": "vertical",
+      "padding": [
+        40,
+        50
+      ],
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "frame",
+          "id": "jVswt",
+          "name": "EmailCard",
+          "width": 600,
+          "fill": "#ffffff",
+          "cornerRadius": 16,
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "rKYrj",
+              "name": "Header",
+              "width": "fill_container",
+              "height": 80,
+              "fill": "#111114",
+              "padding": [
+                0,
+                32
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "oxW08",
+                  "name": "Logo",
+                  "fill": "#ffffff",
+                  "content": "AutoPublish AI",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 16,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "frame",
+                  "id": "tvJRC",
+                  "name": "BadgePill",
+                  "fill": "#4c1d95",
+                  "cornerRadius": 20,
+                  "gap": 6,
+                  "padding": [
+                    5,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "VDQeN",
+                      "name": "Dot",
+                      "width": 6,
+                      "height": 6,
+                      "fill": "#c4f82a",
+                      "cornerRadius": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "96XSh",
+                      "name": "Label",
+                      "fill": "#ddd6fe",
+                      "content": "MARKETING",
+                      "fontFamily": "Space Mono",
+                      "fontSize": 9,
+                      "fontWeight": "600",
+                      "letterSpacing": 1.5
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ONisN",
+              "name": "HeroStrip",
+              "width": "fill_container",
+              "height": 200,
+              "fill": "#0f0f14",
+              "layout": "vertical",
+              "gap": 12,
+              "padding": [
+                0,
+                40
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "UJYL0",
+                  "name": "EyeBrow",
+                  "fill": "#c4f82a",
+                  "content": "SCALE YOUR AGENCY",
+                  "fontFamily": "Space Mono",
+                  "fontSize": 10,
+                  "fontWeight": "600",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "8gQ8K",
+                  "name": "HeroTitle",
+                  "fill": "#ffffff",
+                  "content": "Unlock Growth — \n$20/client site",
+                  "lineHeight": 1.2,
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 26,
+                  "fontWeight": "800"
+                },
+                {
+                  "type": "text",
+                  "id": "XK4wd",
+                  "name": "HeroSub",
+                  "fill": "#9ca3af",
+                  "content": "5 sites · 500 articles · Advanced AI",
+                  "fontFamily": "Manrope",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ScwCf",
+              "name": "Body",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 20,
+              "padding": 32,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "BXio7",
+                  "name": "BodyCopy",
+                  "fill": "#444444",
+                  "content": "You're on Starter. Agencies using our Growth plan average $800/month in retained revenue from managed blogs — the plan costs $99. That's an 8× return before lunch.",
+                  "lineHeight": 1.6,
+                  "fontFamily": "Manrope",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "G302B",
+                  "name": "PlanGrid",
+                  "width": "fill_container",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "4p99s",
+                      "name": "PlanStarter",
+                      "width": "fill_container",
+                      "fill": "#f4f4f6",
+                      "cornerRadius": 12,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "padding": 16,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "GoVC7",
+                          "name": "PlanLabel",
+                          "fill": "#9ca3af",
+                          "content": "CURRENT",
+                          "fontFamily": "Space Mono",
+                          "fontSize": 9,
+                          "fontWeight": "600",
+                          "letterSpacing": 1.5
+                        },
+                        {
+                          "type": "text",
+                          "id": "aXHy2",
+                          "name": "PlanName",
+                          "fill": "#111111",
+                          "content": "Starter",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 16,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "aD6Tl",
+                          "name": "PlanPrice",
+                          "fill": "#555555",
+                          "content": "$29/mo",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 22,
+                          "fontWeight": "800"
+                        },
+                        {
+                          "type": "text",
+                          "id": "KqvXk",
+                          "name": "PlanFeats",
+                          "fill": "#777777",
+                          "content": "1 site · 100 articles",
+                          "fontFamily": "Manrope",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "crcmh",
+                      "name": "PlanGrowth",
+                      "width": "fill_container",
+                      "fill": "#111114",
+                      "cornerRadius": 12,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "padding": 16,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "vXF4v",
+                          "name": "PlanLabel",
+                          "fill": "#c4f82a",
+                          "content": "UPGRADE TO",
+                          "fontFamily": "Space Mono",
+                          "fontSize": 9,
+                          "fontWeight": "600",
+                          "letterSpacing": 1.5
+                        },
+                        {
+                          "type": "text",
+                          "id": "Ci7ar",
+                          "name": "PlanName",
+                          "fill": "#ffffff",
+                          "content": "Growth",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 16,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "oRXLG",
+                          "name": "PlanPrice",
+                          "fill": "#c4f82a",
+                          "content": "$99/mo",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 22,
+                          "fontWeight": "800"
+                        },
+                        {
+                          "type": "text",
+                          "id": "w9rhj",
+                          "name": "PlanFeats",
+                          "fill": "#9ca3af",
+                          "content": "5 sites · 500 articles · +$15/site",
+                          "fontFamily": "Manrope",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "h8xuS",
+                  "name": "CTAButton",
+                  "width": "fill_container",
+                  "height": 52,
+                  "fill": "#6D28D9",
+                  "cornerRadius": 10,
+                  "layout": "vertical",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "1QTDx",
+                      "name": "CTALabel",
+                      "fill": "#ffffff",
+                      "content": "Upgrade to Growth →",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 16,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Z3rmq",
+                  "name": "Divider",
+                  "width": "fill_container",
+                  "height": 1,
+                  "fill": "#e2e2e4"
+                },
+                {
+                  "type": "frame",
+                  "id": "4CTpL",
+                  "name": "Footer",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ht3bd",
+                      "name": "FooterText",
+                      "fill": "#aaaaaa",
+                      "content": "© 2026 AutoPublish AI · Unsubscribe from offers",
+                      "fontFamily": "Manrope",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "huJaI",
+      "x": 6080,
+      "y": 0,
+      "name": "Screen 9 — SEO Playbook",
+      "width": 700,
+      "height": 720,
+      "fill": "#f0f0f3",
+      "layout": "vertical",
+      "padding": [
+        40,
+        50
+      ],
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "frame",
+          "id": "PSlfo",
+          "name": "EmailCard",
+          "width": 600,
+          "fill": "#ffffff",
+          "cornerRadius": 16,
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "ouZJU",
+              "name": "Header",
+              "width": "fill_container",
+              "height": 80,
+              "fill": "#111114",
+              "padding": [
+                0,
+                32
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "4lEbt",
+                  "name": "Logo",
+                  "fill": "#ffffff",
+                  "content": "AutoPublish AI",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 16,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "frame",
+                  "id": "7Saxx",
+                  "name": "BadgePill",
+                  "fill": "#1e1b2e",
+                  "cornerRadius": 20,
+                  "gap": 6,
+                  "padding": [
+                    5,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "yic91",
+                      "name": "Dot",
+                      "width": 6,
+                      "height": 6,
+                      "fill": "#3b82f6",
+                      "cornerRadius": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "jPwtu",
+                      "name": "Label",
+                      "fill": "#9ca3af",
+                      "content": "AI VISIBILITY",
+                      "fontFamily": "Space Mono",
+                      "fontSize": 9,
+                      "fontWeight": "600",
+                      "letterSpacing": 1.5
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "12vDs",
+              "name": "HeroStrip",
+              "width": "fill_container",
+              "height": 180,
+              "fill": "#0f172a",
+              "layout": "vertical",
+              "gap": 10,
+              "padding": [
+                0,
+                40
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "OEG3X",
+                  "name": "IconRing",
+                  "width": 64,
+                  "height": 64,
+                  "fill": "#1e293b",
+                  "cornerRadius": 32,
+                  "layout": "vertical",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "wXVaR",
+                      "name": "Icon",
+                      "content": "📊",
+                      "fontFamily": "Manrope",
+                      "fontSize": 26,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "yA5Ue",
+                  "name": "HeroTitle",
+                  "fill": "#ffffff",
+                  "content": "Your SEO Playbook is ready",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 24,
+                  "fontWeight": "800"
+                },
+                {
+                  "type": "text",
+                  "id": "pdMm2",
+                  "name": "HeroSub",
+                  "fill": "#60a5fa",
+                  "content": "AI Search Visibility Playbook",
+                  "fontFamily": "Manrope",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "SyWbZ",
+              "name": "Body",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 20,
+              "padding": 32,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "70Or7",
+                  "name": "BodyCopy",
+                  "fill": "#444444",
+                  "content": "Your requested playbook is ready. Use this guide to improve content structure, entity coverage, and schema depth so your articles rank in both Google and AI-powered search engines like ChatGPT Browse and Perplexity.",
+                  "lineHeight": 1.6,
+                  "fontFamily": "Manrope",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "0ZYET",
+                  "name": "PlaybookCard",
+                  "width": "fill_container",
+                  "fill": "#eff6ff",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 20,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Rc7qz",
+                      "name": "CardLabel",
+                      "fill": "#1d4ed8",
+                      "content": "AI SEARCH VISIBILITY PLAYBOOK",
+                      "fontFamily": "Space Mono",
+                      "fontSize": 9,
+                      "fontWeight": "600",
+                      "letterSpacing": 1.5
+                    },
+                    {
+                      "type": "text",
+                      "id": "aiqUm",
+                      "name": "CardTitle",
+                      "fill": "#111111",
+                      "content": "How to appear in ChatGPT, Perplexity & Google AI Overviews",
+                      "lineHeight": 1.3,
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "BCjg4",
+                      "name": "ChapterList",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "cEG4q",
+                          "name": "Ch1",
+                          "width": "fill_container",
+                          "fill": "#ffffff",
+                          "cornerRadius": 8,
+                          "gap": 10,
+                          "padding": [
+                            10,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "BJ6eK",
+                              "name": "Num",
+                              "fill": "#3b82f6",
+                              "content": "01",
+                              "fontFamily": "Space Mono",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "0wW6k",
+                              "name": "Title",
+                              "fill": "#111111",
+                              "content": "Entity coverage & topic authority",
+                              "fontFamily": "Manrope",
+                              "fontSize": 13,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "9u0jl",
+                          "name": "Ch2",
+                          "width": "fill_container",
+                          "fill": "#ffffff",
+                          "cornerRadius": 8,
+                          "gap": 10,
+                          "padding": [
+                            10,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "2mqkS",
+                              "name": "Num",
+                              "fill": "#3b82f6",
+                              "content": "02",
+                              "fontFamily": "Space Mono",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "PRnAn",
+                              "name": "Title",
+                              "fill": "#111111",
+                              "content": "Schema markup for AI discovery",
+                              "fontFamily": "Manrope",
+                              "fontSize": 13,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "REjwR",
+                          "name": "Ch3",
+                          "width": "fill_container",
+                          "fill": "#ffffff",
+                          "cornerRadius": 8,
+                          "gap": 10,
+                          "padding": [
+                            10,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "2p9fV",
+                              "name": "Num",
+                              "fill": "#3b82f6",
+                              "content": "03",
+                              "fontFamily": "Space Mono",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "fmrzy",
+                              "name": "Title",
+                              "fill": "#111111",
+                              "content": "Internal linking structure",
+                              "fontFamily": "Manrope",
+                              "fontSize": 13,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "2nnf0",
+                  "name": "CTAButton",
+                  "width": "fill_container",
+                  "height": 52,
+                  "fill": "#1d4ed8",
+                  "cornerRadius": 10,
+                  "layout": "vertical",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "4R0R5",
+                      "name": "CTALabel",
+                      "fill": "#ffffff",
+                      "content": "View Full Playbook →",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 16,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "xB9pd",
+                  "name": "Divider",
+                  "width": "fill_container",
+                  "height": 1,
+                  "fill": "#e2e2e4"
+                },
+                {
+                  "type": "frame",
+                  "id": "H38Ce",
+                  "name": "Footer",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "NsMtJ",
+                      "name": "FooterText",
+                      "fill": "#aaaaaa",
+                      "content": "© 2026 AutoPublish AI · AI Visibility Suite",
+                      "fontFamily": "Manrope",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "KRas3",
+                      "name": "FooterSub",
+                      "fill": "#cccccc",
+                      "content": "hello@autopublishai.com · Unsubscribe",
+                      "fontFamily": "Manrope",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,441 @@
+name: Deploy
+
+'on':
+  pull_request:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  FLY_APP_NAME: autopublishai
+  PRIMARY_HOST: autopublishai.com
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      MIX_ENV: test
+    services:
+      postgres:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: autopublish_ai_test
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd="pg_isready -U postgres"
+          --health-interval=10s
+          --health-timeout=5s
+          --health-retries=5
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6.0.2
+
+      - name: Setup Elixir and OTP
+        uses: erlef/setup-beam@v1
+        with:
+          elixir-version: 1.17.3
+          otp-version: 27.0
+
+      - name: Setup Node
+        uses: actions/setup-node@v6.3.0
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: |
+            assets/package-lock.json
+            infra/cloudflare/takumi-og-worker/package-lock.json
+
+      - name: Cache frontend node_modules
+        id: cache-assets-node-modules
+        uses: actions/cache@v5.0.4
+        with:
+          path: assets/node_modules
+          key: ${{ runner.os }}-assets-node-modules-${{ hashFiles('assets/package-lock.json') }}
+          restore-keys: |
+            ${{ runner.os }}-assets-node-modules-
+
+      - name: Cache Mix deps and build
+        uses: actions/cache@v5.0.4
+        with:
+          path: |
+            vendor/deps
+            _build
+          key: ${{ runner.os }}-mix-${{ hashFiles('mix.lock') }}
+          restore-keys: |
+            ${{ runner.os }}-mix-
+
+      - name: Install Elixir dependencies
+        run: mix deps.get
+
+      - name: Patch AshStateMachine metadata
+        run: elixir scripts/patch_ash_state_machine.exs
+
+      - name: Install frontend dependencies
+        if: steps.cache-assets-node-modules.outputs.cache-hit != 'true'
+        run: npm ci --include=dev --prefix assets
+
+      - name: Install Takumi OG worker dependencies
+        run: npm ci --prefix infra/cloudflare/takumi-og-worker
+
+      - name: Run edge deployment tests
+        run: node --test scripts/cloudflare/*.test.mjs infra/cloudflare/worker/src/*.test.mjs
+
+      - name: Run Takumi OG worker tests
+        run: npm test --prefix infra/cloudflare/takumi-og-worker
+
+      - name: Build Takumi OG worker
+        run: npm run build --prefix infra/cloudflare/takumi-og-worker
+
+      - name: Check formatting
+        run: mix format --check-formatted
+
+      - name: Compile
+        run: mix compile --warnings-as-errors
+
+      - name: Build frontend assets
+        run: mix assets.build
+
+      - name: Run tests with coverage
+        run: bash scripts/coverage-check.sh
+
+  release:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      MIX_ENV: prod
+      NODE_ENV: production
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6.0.2
+
+      - name: Setup Elixir and OTP
+        uses: erlef/setup-beam@v1
+        with:
+          elixir-version: 1.17.3
+          otp-version: 27.0
+
+      - name: Setup Node
+        uses: actions/setup-node@v6.3.0
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: |
+            assets/package-lock.json
+            infra/cloudflare/takumi-og-worker/package-lock.json
+
+      - name: Cache frontend node_modules
+        id: cache-assets-node-modules
+        uses: actions/cache@v5.0.4
+        with:
+          path: assets/node_modules
+          key: ${{ runner.os }}-assets-node-modules-${{ hashFiles('assets/package-lock.json') }}
+          restore-keys: |
+            ${{ runner.os }}-assets-node-modules-
+
+      - name: Cache Mix deps and build
+        uses: actions/cache@v5.0.4
+        with:
+          path: |
+            vendor/deps
+            _build
+          key: ${{ runner.os }}-mix-${{ hashFiles('mix.lock') }}
+          restore-keys: |
+            ${{ runner.os }}-mix-
+
+      - name: Install Elixir dependencies
+        run: mix deps.get --only prod
+
+      - name: Patch AshStateMachine metadata
+        run: elixir scripts/patch_ash_state_machine.exs
+
+      - name: Install frontend dependencies
+        if: steps.cache-assets-node-modules.outputs.cache-hit != 'true'
+        run: npm ci --include=dev --prefix assets
+
+      - name: Build release assets
+        run: mix assets.deploy
+
+      - name: Compile release
+        run: mix compile --warnings-as-errors
+
+      - name: Build Elixir release
+        run: mix release
+
+      - name: Validate release secrets
+        env:
+          DATABASE_URL: ${{ secrets.GH_ACTIONS_DATABASE_URL }}
+          SECRET_KEY_BASE: ${{ secrets.SECRET_KEY_BASE }}
+          CLOAK_KEY: ${{ secrets.CLOAK_KEY }}
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+        run: |
+          set -eu
+
+          required_vars=(
+            DATABASE_URL
+            SECRET_KEY_BASE
+            CLOAK_KEY
+            BREVO_API_KEY
+          )
+
+          for name in "${required_vars[@]}"; do
+            if [ -z "${!name:-}" ]; then
+              echo "::error::$name is required for release migrations"
+              exit 1
+            fi
+          done
+
+      - name: Run database migrations
+        env:
+          DATABASE_URL: ${{ secrets.GH_ACTIONS_DATABASE_URL }}
+          SECRET_KEY_BASE: ${{ secrets.SECRET_KEY_BASE }}
+          CLOAK_KEY: ${{ secrets.CLOAK_KEY }}
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          POOL_SIZE: "2"
+        run: mix ecto.migrate
+
+  deploy_fly:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: release
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      fly_ipv4: ${{ steps.capture_fly_ips.outputs.fly_ipv4 }}
+      fly_ipv6: ${{ steps.capture_fly_ips.outputs.fly_ipv6 }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6.0.2
+
+      - name: Setup Node
+        uses: actions/setup-node@v6.3.0
+        with:
+          node-version: 22
+
+      - name: Install Fly CLI
+        run: |
+          set -eu
+          curl -L https://fly.io/install.sh | sh
+          if [ -x "$HOME/.fly/bin/fly" ] && [ ! -e "$HOME/.fly/bin/flyctl" ]; then
+            ln -s "$HOME/.fly/bin/fly" "$HOME/.fly/bin/flyctl"
+          fi
+          if [ -x "$HOME/.fly/bin/flyctl" ] && [ ! -e "$HOME/.fly/bin/fly" ]; then
+            ln -s "$HOME/.fly/bin/flyctl" "$HOME/.fly/bin/fly"
+          fi
+          echo "$HOME/.fly/bin" >> "$GITHUB_PATH"
+
+      - name: Validate deploy secrets
+        env:
+          FLY_API_TOKEN: ${{ secrets.FLY_API_TOKEN }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          GH_ACTIONS_DATABASE_URL: ${{ secrets.GH_ACTIONS_DATABASE_URL }}
+          SECRET_KEY_BASE: ${{ secrets.SECRET_KEY_BASE }}
+          CLOAK_KEY: ${{ secrets.CLOAK_KEY }}
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_ZONE_ID: ${{ secrets.CLOUDFLARE_ZONE_ID }}
+          CLOUDFLARE_R2_BUCKET: ${{ secrets.CLOUDFLARE_R2_BUCKET }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+        run: |
+          set -eu
+
+          required_vars=(
+            FLY_API_TOKEN
+            DATABASE_URL
+            GH_ACTIONS_DATABASE_URL
+            SECRET_KEY_BASE
+            CLOAK_KEY
+            BREVO_API_KEY
+            CLOUDFLARE_API_TOKEN
+            CLOUDFLARE_ACCOUNT_ID
+            CLOUDFLARE_ZONE_ID
+            CLOUDFLARE_R2_BUCKET
+            R2_ACCESS_KEY_ID
+            R2_SECRET_ACCESS_KEY
+          )
+
+          for name in "${required_vars[@]}"; do
+            if [ -z "${!name:-}" ]; then
+              echo "::error::$name is required for deploy"
+              exit 1
+            fi
+          done
+
+      - name: Verify Fly app exists
+        run: flyctl status -a "$FLY_APP_NAME" > /dev/null
+        env:
+          FLY_API_TOKEN: ${{ secrets.FLY_API_TOKEN }}
+
+      - name: Ensure R2 bucket exists
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_R2_BUCKET: ${{ secrets.CLOUDFLARE_R2_BUCKET }}
+        run: |
+          set -eu
+
+          if npx --yes wrangler@4.78.0 r2 bucket info "$CLOUDFLARE_R2_BUCKET" >/dev/null 2>&1; then
+            exit 0
+          fi
+
+          npx --yes wrangler@4.78.0 r2 bucket create "$CLOUDFLARE_R2_BUCKET"
+
+      - name: Sync Fly runtime secrets
+        env:
+          FLY_API_TOKEN: ${{ secrets.FLY_API_TOKEN }}
+          GH_ACTIONS_DATABASE_URL: ${{ secrets.GH_ACTIONS_DATABASE_URL }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          POOL_SIZE: "2"
+          CLOAK_KEY: ${{ secrets.CLOAK_KEY }}
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_ZONE_ID: ${{ secrets.CLOUDFLARE_ZONE_ID }}
+          CLOUDFLARE_R2_BUCKET: ${{ secrets.CLOUDFLARE_R2_BUCKET }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          LEMONSQUEEZY_VARIANTS: ${{ secrets.LEMONSQUEEZY_VARIANTS }}
+        run: |
+          set -eu
+
+          secrets=(
+            "DATABASE_URL=$GH_ACTIONS_DATABASE_URL"
+            "POOL_SIZE=$POOL_SIZE"
+            "CLOAK_KEY=$CLOAK_KEY"
+            "BREVO_API_KEY=$BREVO_API_KEY"
+            "CLOUDFLARE_ACCOUNT_ID=$CLOUDFLARE_ACCOUNT_ID"
+            "CLOUDFLARE_ZONE_ID=$CLOUDFLARE_ZONE_ID"
+            "CLOUDFLARE_R2_BUCKET=$CLOUDFLARE_R2_BUCKET"
+            "R2_ACCESS_KEY_ID=$R2_ACCESS_KEY_ID"
+            "R2_SECRET_ACCESS_KEY=$R2_SECRET_ACCESS_KEY"
+          )
+
+          optional_names=(
+            OPENAI_API_KEY
+            OPENROUTER_API_KEY
+            LEMONSQUEEZY_VARIANTS
+          )
+
+          for name in "${optional_names[@]}"; do
+            value="${!name:-}"
+
+            if [ -n "$value" ]; then
+              secrets+=("$name=$value")
+            fi
+          done
+
+          flyctl secrets set -a "$FLY_APP_NAME" "${secrets[@]}"
+
+      - name: Ensure Fly anycast IPs
+        run: |
+          set -eu
+
+          flyctl ips list --json -a "$FLY_APP_NAME" > fly_ips.json
+
+          if ! node -e 'const fs = require("fs"); const ips = JSON.parse(fs.readFileSync("fly_ips.json", "utf8")); process.exit(ips.some((ip) => ip.Type === "v4" || ip.Type === "shared_v4") ? 0 : 1);'; then
+            flyctl ips allocate-v4 --shared -a "$FLY_APP_NAME"
+          fi
+
+          flyctl ips list --json -a "$FLY_APP_NAME" > fly_ips.json
+
+          if ! node -e 'const fs = require("fs"); const ips = JSON.parse(fs.readFileSync("fly_ips.json", "utf8")); process.exit(ips.some((ip) => ip.Type === "v6") ? 0 : 1);'; then
+            flyctl ips allocate-v6 -a "$FLY_APP_NAME"
+          fi
+        env:
+          FLY_API_TOKEN: ${{ secrets.FLY_API_TOKEN }}
+
+      - name: Deploy release to Fly
+        run: flyctl deploy --config fly.toml --remote-only --strategy immediate --skip-release-command -a "$FLY_APP_NAME"
+        env:
+          FLY_API_TOKEN: ${{ secrets.FLY_API_TOKEN }}
+
+      - name: Clamp Fly machine count
+        run: flyctl scale count 1 -a "$FLY_APP_NAME" -y
+        env:
+          FLY_API_TOKEN: ${{ secrets.FLY_API_TOKEN }}
+
+      - name: Capture Fly IPs
+        id: capture_fly_ips
+        run: |
+          set -eu
+
+          flyctl ips list --json -a "$FLY_APP_NAME" > fly_ips.json
+
+          node -e 'const fs = require("fs"); const ips = JSON.parse(fs.readFileSync("fly_ips.json", "utf8")); const v4 = ips.find((ip) => ip.Type === "v4" || ip.Type === "shared_v4"); if (!v4 || !v4.Address) { throw new Error("Fly IPv4 address is required"); } const v6 = ips.find((ip) => ip.Type === "v6"); process.stdout.write(`fly_ipv4=${v4.Address}\n`); if (v6 && v6.Address) { process.stdout.write(`fly_ipv6=${v6.Address}\n`); }' >> "$GITHUB_OUTPUT"
+        env:
+          FLY_API_TOKEN: ${{ secrets.FLY_API_TOKEN }}
+
+  provision_cloudflare_dns:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: deploy_fly
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6.0.2
+
+      - name: Setup Node
+        uses: actions/setup-node@v6.3.0
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: infra/cloudflare/takumi-og-worker/package-lock.json
+
+      - name: Install Takumi OG worker dependencies
+        run: npm ci --prefix infra/cloudflare/takumi-og-worker
+
+      - name: Deploy Cloudflare worker
+        run: ./infra/cloudflare/takumi-og-worker/node_modules/.bin/wrangler deploy --config infra/cloudflare/worker/wrangler.toml
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+
+      - name: Deploy Takumi OG worker
+        run: npm run deploy --prefix infra/cloudflare/takumi-og-worker
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+
+      - name: Ensure Cloudflare DNS records
+        run: node scripts/cloudflare/ensure_dns_records.mjs
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ZONE_ID: ${{ secrets.CLOUDFLARE_ZONE_ID }}
+          CLOUDFLARE_DOMAIN: ${{ env.PRIMARY_HOST }}
+          CLOUDFLARE_ROOT_CNAME_TARGET: autopublishai.fly.dev
+          CLOUDFLARE_VALIDATE_ZONE: "true"
+          CLOUDFLARE_DNS_MAX_CREATE_ATTEMPTS: "8"
+          CLOUDFLARE_ENABLE_WILDCARD_RECORD: "true"
+
+  verify_public_domains:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: provision_cloudflare_dns
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6.0.2
+
+      - name: Wait for public domains to return 200
+        run: bash scripts/deploy/check-public-domains.sh
+        env:
+          PRIMARY_HOST: ${{ env.PRIMARY_HOST }}

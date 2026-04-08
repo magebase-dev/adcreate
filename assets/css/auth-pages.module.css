@@ -1,0 +1,60 @@
+.align-self-center {
+  align-self: center;
+}
+
+.form-contents {
+  display: contents;
+}
+
+.icon-outer {
+  align-self: center;
+}
+
+.email-tag {
+  align-self: center;
+}
+
+.primary-link {
+  text-decoration: none;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+}
+
+.error-banner {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.resend-btn {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2-5);
+}
+
+.security-tip {
+  display: flex;
+  gap: var(--space-2-5);
+  align-items: flex-start;
+}
+
+.security-tip-icon {
+  flex-shrink: 0;
+}
+
+.icon-area {
+  align-self: center;
+}
+
+.oauth-section {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.back-row {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}

@@ -1,0 +1,15 @@
+.tab-bar {
+  margin-bottom: var(--space-6);
+}
+
+.card {
+  max-width: var(--measure-card-lg);
+}
+
+.status-pill {
+  width: fit-content;
+}
+
+.integration-card {
+  margin-bottom: var(--space-6);
+}

@@ -1,0 +1,11 @@
+<%= if @page_assigns.page == :landing do %>
+	<div hidden aria-hidden="true">
+		<img src={@page_assigns.visual["image_src"]} alt="" loading="eager" />
+
+		<%= for item <- @page_assigns.hero_highlights do %>
+			<svg class={"lucide lucide-#{item.icon}"} aria-hidden="true"></svg>
+		<% end %>
+	</div>
+<% end %>
+
+<%= AutopublishAiWeb.PublicPageHTML.render_page(@page_assigns) %>

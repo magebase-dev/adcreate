@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 480" width="390" height="480" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="pm-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f1021"/>
+      <stop offset="55%" stop-color="#171735"/>
+      <stop offset="100%" stop-color="#23155a"/>
+    </linearGradient>
+    <radialGradient id="pm-lime" cx="25%" cy="18%" r="60%">
+      <stop offset="0%" stop-color="#c4f82a" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#c4f82a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pm-violet" cx="82%" cy="82%" r="60%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="pm-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#04050b" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <rect width="390" height="480" fill="url(#pm-bg)"/>
+  <rect width="390" height="480" fill="url(#pm-lime)"/>
+  <rect width="390" height="480" fill="url(#pm-violet)"/>
+  <g opacity="0.08" stroke="#ffffff" stroke-width="1">
+    <path d="M0 92H390"/>
+    <path d="M0 184H390"/>
+    <path d="M0 276H390"/>
+    <path d="M0 368H390"/>
+    <path d="M65 0V480"/>
+    <path d="M130 0V480"/>
+    <path d="M195 0V480"/>
+    <path d="M260 0V480"/>
+    <path d="M325 0V480"/>
+  </g>
+
+  <g filter="url(#pm-shadow)">
+    <rect x="28" y="34" width="334" height="72" rx="22" fill="rgba(255,255,255,0.92)"/>
+    <text x="52" y="63" fill="#111111" font-family="Space Grotesk, Arial, sans-serif" font-size="14" font-weight="700">Scale economics</text>
+    <text x="52" y="91" fill="#5b6070" font-family="Manrope, Arial, sans-serif" font-size="13">$25/site across 10 sites, then $25/site after that.</text>
+    <rect x="286" y="50" width="52" height="40" rx="14" fill="#c4f82a"/>
+    <text x="312" y="75" text-anchor="middle" fill="#0b0d12" font-family="Space Grotesk, Arial, sans-serif" font-size="18" font-weight="800">10</text>
+  </g>
+
+  <g filter="url(#pm-shadow)">
+    <rect x="42" y="132" width="306" height="74" rx="20" fill="rgba(255,255,255,0.9)"/>
+    <text x="64" y="158" fill="#7b8090" font-family="Manrope, Arial, sans-serif" font-size="11" font-weight="700">FREE</text>
+    <text x="64" y="188" fill="#111111" font-family="Space Grotesk, Arial, sans-serif" font-size="24" font-weight="800">$0</text>
+    <text x="150" y="187" fill="#596171" font-family="Manrope, Arial, sans-serif" font-size="13">1 site · 5 AI posts</text>
+  </g>
+
+  <g filter="url(#pm-shadow)">
+    <rect x="42" y="222" width="306" height="84" rx="22" fill="rgba(255,255,255,0.94)" stroke="#c4f82a" stroke-width="2"/>
+    <rect x="56" y="236" width="88" height="24" rx="12" fill="#c4f82a"/>
+    <text x="100" y="252" text-anchor="middle" fill="#0b0d12" font-family="Manrope, Arial, sans-serif" font-size="10" font-weight="800">MOST POPULAR</text>
+    <text x="64" y="282" fill="#111111" font-family="Space Grotesk, Arial, sans-serif" font-size="28" font-weight="800">Pro $99</text>
+    <text x="64" y="304" fill="#4d5566" font-family="Manrope, Arial, sans-serif" font-size="13">1 site · 100 AI posts · GPT-5.4 and Claude Sonnet 4.6</text>
+  </g>
+
+  <g filter="url(#pm-shadow)">
+    <rect x="42" y="324" width="306" height="104" rx="24" fill="rgba(16,19,36,0.92)" stroke="rgba(196,248,42,0.32)"/>
+    <text x="64" y="354" fill="#d7ff69" font-family="Manrope, Arial, sans-serif" font-size="11" font-weight="800">SCALE</text>
+    <text x="64" y="386" fill="#ffffff" font-family="Space Grotesk, Arial, sans-serif" font-size="30" font-weight="800">$399</text>
+    <text x="170" y="386" fill="#c7cad6" font-family="Manrope, Arial, sans-serif" font-size="13">10 sites · 20 seats</text>
+    <rect x="64" y="398" width="262" height="10" rx="5" fill="rgba(255,255,255,0.1)"/>
+    <rect x="64" y="398" width="208" height="10" rx="5" fill="#c4f82a"/>
+    <text x="64" y="422" fill="#c7cad6" font-family="Manrope, Arial, sans-serif" font-size="13">+$25/site adds 100 AI posts and +2 seats</text>
+  </g>
+</svg>
